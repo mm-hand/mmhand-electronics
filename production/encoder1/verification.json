@@ -27,29 +27,29 @@
     0.0,
     0.0
   ],
-  "pcb_sha256": "1d05a4719988f5d0cfc25e77f23a02484d9913f5d2baec40dbff18267782e6ab",
+  "pcb_sha256": "68e21e27231da8fb75ab0101e1c21a2d34890ffcc5f605dcd4aa6bf9ee0cae22",
   "artifacts_sha256": {
-    "encoder1.step": "30f34f54bbf17ae746719a1c2fdfcbe27f59fe94c1e986f08cac191c10521e4f",
-    "BOM-AS5047_encoder.csv": "f20ad0c9794d9616a681dd2279ec963b05c32afad14ff66ab8d3e9274d97c314",
-    "CPL-AS5047_encoder.csv": "2960c6c5ad6fec663594945e03785d8e904ace9f85f11120709d546b35521243",
-    "GERBER-AS5047_encoder.zip": "d537907ad21b7892bf21647770ce870cc894045a4b67907e737b042698bae93b",
-    "netlist.ipc": "98cc6dee7bbd1c423f2c04d79295a22d80a5d67f2509886f03e0f0a1b177c900"
+    "encoder1.step": "4100dc42c43aee4ef948ac7f5f045e127e5fc7603c5df5423f7c7cfc9257b097",
+    "BOM-encoder1.csv": "f20ad0c9794d9616a681dd2279ec963b05c32afad14ff66ab8d3e9274d97c314",
+    "CPL-encoder1.csv": "2960c6c5ad6fec663594945e03785d8e904ace9f85f11120709d546b35521243",
+    "GERBER-encoder1.zip": "6ea0c197a778ddb821259fddefadfba409c75ba93f769889f1ea4677ab43b81d",
+    "netlist.ipc": "b530f6cbc7c6a1de3e4a6b0a3510352d18a1858b2cbdd76b50c4668e4a8b2c41"
   },
   "gerber": {
     "members": [
-      "AS5047_encoder-CuBottom.gbr",
-      "AS5047_encoder-CuTop.gbr",
-      "AS5047_encoder-EdgeCuts.gbr",
-      "AS5047_encoder-MaskBottom.gbr",
-      "AS5047_encoder-MaskTop.gbr",
-      "AS5047_encoder-NPTH-drl_map.pdf",
-      "AS5047_encoder-NPTH.drl",
-      "AS5047_encoder-PTH-drl_map.pdf",
-      "AS5047_encoder-PTH.drl",
-      "AS5047_encoder-PasteBottom.gbr",
-      "AS5047_encoder-PasteTop.gbr",
-      "AS5047_encoder-SilkBottom.gbr",
-      "AS5047_encoder-SilkTop.gbr"
+      "encoder1-CuBottom.gbr",
+      "encoder1-CuTop.gbr",
+      "encoder1-EdgeCuts.gbr",
+      "encoder1-MaskBottom.gbr",
+      "encoder1-MaskTop.gbr",
+      "encoder1-NPTH-drl_map.pdf",
+      "encoder1-NPTH.drl",
+      "encoder1-PTH-drl_map.pdf",
+      "encoder1-PTH.drl",
+      "encoder1-PasteBottom.gbr",
+      "encoder1-PasteTop.gbr",
+      "encoder1-SilkBottom.gbr",
+      "encoder1-SilkTop.gbr"
     ],
     "matched_artwork": [
       "CuTop",
@@ -57,8 +57,8 @@
       "CuBottom"
     ],
     "drill_coordinate_records": {
-      "AS5047_encoder-NPTH.drl": 0,
-      "AS5047_encoder-PTH.drl": 25
+      "encoder1-NPTH.drl": 0,
+      "encoder1-PTH.drl": 25
     }
   },
   "model_refs_unassigned": [],

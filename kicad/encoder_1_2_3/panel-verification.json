@@ -1,0 +1,344 @@
+{
+  "instances": [
+    {
+      "type": "encoder1",
+      "instance": 1,
+      "column": 1,
+      "row": 1,
+      "rotation": 180,
+      "references": {
+        "U1": "U101",
+        "U4": "U104",
+        "C4": "C104",
+        "D1": "D101",
+        "R1": "R101",
+        "C2": "C102",
+        "J4": "J104"
+      },
+      "translation_mm": [
+        -82.75139868099633,
+        -86.3
+      ]
+    },
+    {
+      "type": "encoder1",
+      "instance": 2,
+      "column": 1,
+      "row": 2,
+      "rotation": 180,
+      "references": {
+        "U1": "U201",
+        "U4": "U204",
+        "C4": "C204",
+        "D1": "D201",
+        "R1": "R201",
+        "C2": "C202",
+        "J4": "J204"
+      },
+      "translation_mm": [
+        -82.75139868099633,
+        -71.6
+      ]
+    },
+    {
+      "type": "encoder1",
+      "instance": 3,
+      "column": 1,
+      "row": 3,
+      "rotation": 180,
+      "references": {
+        "U1": "U301",
+        "U4": "U304",
+        "C4": "C304",
+        "D1": "D301",
+        "R1": "R301",
+        "C2": "C302",
+        "J4": "J304"
+      },
+      "translation_mm": [
+        -82.75139868099633,
+        -56.9
+      ]
+    },
+    {
+      "type": "encoder1",
+      "instance": 4,
+      "column": 1,
+      "row": 4,
+      "rotation": 180,
+      "references": {
+        "U1": "U401",
+        "U4": "U404",
+        "C4": "C404",
+        "D1": "D401",
+        "R1": "R401",
+        "C2": "C402",
+        "J4": "J404"
+      },
+      "translation_mm": [
+        -82.75139868099633,
+        -42.2
+      ]
+    },
+    {
+      "type": "encoder1",
+      "instance": 5,
+      "column": 1,
+      "row": 5,
+      "rotation": 180,
+      "references": {
+        "U1": "U501",
+        "U4": "U504",
+        "C4": "C504",
+        "D1": "D501",
+        "R1": "R501",
+        "C2": "C502",
+        "J4": "J504"
+      },
+      "translation_mm": [
+        -82.75139868099633,
+        -27.5
+      ]
+    },
+    {
+      "type": "encoder2",
+      "instance": 6,
+      "column": 2,
+      "row": 1,
+      "rotation": 0,
+      "references": {
+        "U4": "U604",
+        "C4": "C604",
+        "D1": "D601",
+        "R1": "R601",
+        "J4": "J604",
+        "J1": "J601"
+      },
+      "translation_mm": [
+        -33.55,
+        -87.65
+      ]
+    },
+    {
+      "type": "encoder2",
+      "instance": 7,
+      "column": 2,
+      "row": 2,
+      "rotation": 0,
+      "references": {
+        "U4": "U704",
+        "C4": "C704",
+        "D1": "D701",
+        "R1": "R701",
+        "J4": "J704",
+        "J1": "J701"
+      },
+      "translation_mm": [
+        -33.55,
+        -72.95
+      ]
+    },
+    {
+      "type": "encoder2",
+      "instance": 8,
+      "column": 2,
+      "row": 3,
+      "rotation": 0,
+      "references": {
+        "U4": "U804",
+        "C4": "C804",
+        "D1": "D801",
+        "R1": "R801",
+        "J4": "J804",
+        "J1": "J801"
+      },
+      "translation_mm": [
+        -33.55,
+        -58.25
+      ]
+    },
+    {
+      "type": "encoder2",
+      "instance": 9,
+      "column": 2,
+      "row": 4,
+      "rotation": 0,
+      "references": {
+        "U4": "U904",
+        "C4": "C904",
+        "D1": "D901",
+        "R1": "R901",
+        "J4": "J904",
+        "J1": "J901"
+      },
+      "translation_mm": [
+        -33.55,
+        -43.550000000000004
+      ]
+    },
+    {
+      "type": "encoder2",
+      "instance": 10,
+      "column": 2,
+      "row": 5,
+      "rotation": 0,
+      "references": {
+        "U4": "U1004",
+        "C4": "C1004",
+        "D1": "D1001",
+        "R1": "R1001",
+        "J4": "J1004",
+        "J1": "J1001"
+      },
+      "translation_mm": [
+        -33.55,
+        -28.849999999999994
+      ]
+    },
+    {
+      "type": "encoder3",
+      "instance": 11,
+      "column": 3,
+      "row": 1,
+      "rotation": 0,
+      "references": {
+        "R2": "R1102",
+        "U4": "U1104",
+        "C4": "C1104",
+        "D1": "D1101",
+        "R1": "R1101",
+        "J1": "J1101",
+        "J4": "J1104"
+      },
+      "translation_mm": [
+        -6.501398680996331,
+        -86.3
+      ]
+    },
+    {
+      "type": "encoder3",
+      "instance": 12,
+      "column": 3,
+      "row": 2,
+      "rotation": 0,
+      "references": {
+        "R2": "R1202",
+        "U4": "U1204",
+        "C4": "C1204",
+        "D1": "D1201",
+        "R1": "R1201",
+        "J1": "J1201",
+        "J4": "J1204"
+      },
+      "translation_mm": [
+        -6.501398680996331,
+        -71.6
+      ]
+    },
+    {
+      "type": "encoder3",
+      "instance": 13,
+      "column": 3,
+      "row": 3,
+      "rotation": 0,
+      "references": {
+        "R2": "R1302",
+        "U4": "U1304",
+        "C4": "C1304",
+        "D1": "D1301",
+        "R1": "R1301",
+        "J1": "J1301",
+        "J4": "J1304"
+      },
+      "translation_mm": [
+        -6.501398680996331,
+        -56.9
+      ]
+    },
+    {
+      "type": "encoder3",
+      "instance": 14,
+      "column": 3,
+      "row": 4,
+      "rotation": 0,
+      "references": {
+        "R2": "R1402",
+        "U4": "U1404",
+        "C4": "C1404",
+        "D1": "D1401",
+        "R1": "R1401",
+        "J1": "J1401",
+        "J4": "J1404"
+      },
+      "translation_mm": [
+        -6.501398680996331,
+        -42.2
+      ]
+    },
+    {
+      "type": "encoder3",
+      "instance": 15,
+      "column": 3,
+      "row": 5,
+      "rotation": 0,
+      "references": {
+        "R2": "R1502",
+        "U4": "U1504",
+        "C4": "C1504",
+        "D1": "D1501",
+        "R1": "R1501",
+        "J1": "J1501",
+        "J4": "J1504"
+      },
+      "translation_mm": [
+        -6.501398680996331,
+        -27.5
+      ]
+    },
+    {
+      "type": "encoder3",
+      "instance": 16,
+      "column": 3,
+      "row": 6,
+      "rotation": 0,
+      "references": {
+        "R2": "R1602",
+        "U4": "U1604",
+        "C4": "C1604",
+        "D1": "D1601",
+        "R1": "R1601",
+        "J1": "J1601",
+        "J4": "J1604"
+      },
+      "translation_mm": [
+        -6.501398680996331,
+        -11.5
+      ]
+    }
+  ],
+  "panel_mm": [
+    110,
+    100
+  ],
+  "finished_thickness_mm": 0.8,
+  "vcut_horizontal_mm": [
+    18.2,
+    32.9,
+    47.6,
+    62.3,
+    77,
+    93
+  ],
+  "vcut_vertical_mm": [
+    48.5,
+    80
+  ],
+  "verified_designators": 101,
+  "assembly_sides": {
+    "top": 95,
+    "bottom": 6
+  },
+  "closest_copper_to_vcut_mm": 0.4600019999999958,
+  "closest_drill_edge_to_vcut_mm": 0.6465999999999952,
+  "approved_for_cam_review": true
+}

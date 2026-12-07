@@ -1,17 +1,18 @@
-﻿# MMHand Electronics v1.5
+# MMHand Electronics v1.5
 
-MMHand 灵巧手电路。此分支以原 `电路设计v9` 为基准；不包含 V10 改版或拼板。
+MMHand 灵巧手电路。此分支以原 `电路设计v9` 为基准；编码器单板统一为 0.80 mm，拼板参考 V10 的分板方式，电路仍来自 V9。
 
 | 板卡 | 原设计 | KiCad 工程 |
 |---|---|---|
-| 编码器 1 | KiCad · v8d5 | [AS5047_encoder](kicad/encoder1/AS5047_encoder.kicad_pro) |
-| 编码器 2 | KiCad · v8d5 | [AS5047_encoder](kicad/encoder2/AS5047_encoder.kicad_pro) |
-| 编码器 3 | KiCad · v8d5 | [AS5047_encoder](kicad/encoder3/AS5047_encoder.kicad_pro) |
-| 手掌主控板 | KiCad · single-11 | [single-11](kicad/palm_board/single-11.kicad_pro) |
-| 电机控制板 | KiCad · motor1 | [motor1](kicad/motor_control_board/motor1.kicad_pro) |
-| 12 V 电机电源板 | KiCad · MOTOR-12V | [MOTOR-12V](kicad/power_board/MOTOR-12V.kicad_pro) |
+| 编码器 1 | KiCad · v8d5 | [encoder1](kicad/encoder1/encoder1.kicad_pro) |
+| 编码器 2 | KiCad · v8d5 | [encoder2](kicad/encoder2/encoder2.kicad_pro) |
+| 编码器 3 | KiCad · v8d5 | [encoder3](kicad/encoder3/encoder3.kicad_pro) |
+| 手掌主控板 | KiCad · single-11 | [palm_board](kicad/palm_board/palm_board.kicad_pro) |
+| 电机控制板 | KiCad · motor1 | [motor_control_board](kicad/motor_control_board/motor_control_board.kicad_pro) |
+| 12 V 电机电源板 | KiCad · MOTOR-12V | [power_board](kicad/power_board/power_board.kicad_pro) |
 | 编码器 1 → 2 FPC | PADS / Altium Designer · V12 | [fpc_encoder1_to_encoder2](kicad/fpc_encoder1_to_encoder2/fpc_encoder1_to_encoder2.kicad_pro) |
 | 编码器 2 → 3 FPC | PADS / Altium Designer · V13 | [fpc_encoder2_to_encoder3](kicad/fpc_encoder2_to_encoder3/fpc_encoder2_to_encoder3.kicad_pro) |
+| 编码器 1／2／3 合拼 | V9 单板，V10 的贯穿 V-Cut＋锣槽方式 | [encoder_1_2_3](kicad/encoder_1_2_3/encoder_1_2_3.kicad_pro) · [拼板说明](kicad/encoder_1_2_3/README.md) |
 
 ## 目录
 

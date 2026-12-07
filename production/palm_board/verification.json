@@ -27,31 +27,31 @@
     99.63436,
     115.617
   ],
-  "pcb_sha256": "7841406717f4797ed7ab5542d4eb4358137a84b0c1aeb683804f5515a836af3c",
+  "pcb_sha256": "8b0fed4afde32199642f8f5e734976ea528e56c74bc91b585abfdea42fa9c97b",
   "artifacts_sha256": {
-    "palm_board.step": "263be5ec03f1223f7b50dd4d7611d8156bef9d4a2e13006a81ef2e89379936fb",
-    "BOM-single-11.csv": "ebd935777b54ef345168329a5237eba66d64ab2fb1b395eb629a51d162ca3f3d",
-    "CPL-single-11.csv": "8733bfdbdc2323a3717982cf8930ddf8007012377cfc35963526eead50a286ad",
-    "GERBER-single-11.zip": "9c8de29af43b76a9a9ffbbe33b698031b178746e9afdc11446de9c09ff06ba01",
-    "netlist.ipc": "f82ae54c6b7fc722fa0cc8e097cac8721dffa590b615b3776f4105f40cba5bd3"
+    "palm_board.step": "5ecc28e45c9c7b6ee28e3b294cb5137cf484f79d84ff2659ee120644d8002a58",
+    "BOM-palm_board.csv": "ebd935777b54ef345168329a5237eba66d64ab2fb1b395eb629a51d162ca3f3d",
+    "CPL-palm_board.csv": "8733bfdbdc2323a3717982cf8930ddf8007012377cfc35963526eead50a286ad",
+    "GERBER-palm_board.zip": "913e21ecabdc1a80f66fe1a43a3848a95948cddfd5639d7bec66f0123ce0eddf",
+    "netlist.ipc": "ec0b4169b6c6ae3ec066ec5630265b48345b010dad73a7eda0d34e9d981913ba"
   },
   "gerber": {
     "members": [
-      "single-11-CuBottom.gbr",
-      "single-11-CuIn1.gbr",
-      "single-11-CuIn2.gbr",
-      "single-11-CuTop.gbr",
-      "single-11-EdgeCuts.gbr",
-      "single-11-MaskBottom.gbr",
-      "single-11-MaskTop.gbr",
-      "single-11-NPTH-drl_map.pdf",
-      "single-11-NPTH.drl",
-      "single-11-PTH-drl_map.pdf",
-      "single-11-PTH.drl",
-      "single-11-PasteBottom.gbr",
-      "single-11-PasteTop.gbr",
-      "single-11-SilkBottom.gbr",
-      "single-11-SilkTop.gbr"
+      "palm_board-CuBottom.gbr",
+      "palm_board-CuIn1.gbr",
+      "palm_board-CuIn2.gbr",
+      "palm_board-CuTop.gbr",
+      "palm_board-EdgeCuts.gbr",
+      "palm_board-MaskBottom.gbr",
+      "palm_board-MaskTop.gbr",
+      "palm_board-NPTH-drl_map.pdf",
+      "palm_board-NPTH.drl",
+      "palm_board-PTH-drl_map.pdf",
+      "palm_board-PTH.drl",
+      "palm_board-PasteBottom.gbr",
+      "palm_board-PasteTop.gbr",
+      "palm_board-SilkBottom.gbr",
+      "palm_board-SilkTop.gbr"
     ],
     "matched_artwork": [
       "CuTop",
@@ -61,8 +61,8 @@
       "CuIn2"
     ],
     "drill_coordinate_records": {
-      "single-11-NPTH.drl": 0,
-      "single-11-PTH.drl": 237
+      "palm_board-NPTH.drl": 0,
+      "palm_board-PTH.drl": 237
     }
   },
   "model_refs_unassigned": [

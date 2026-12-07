@@ -1,0 +1,6 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "encoder1_Library")(type "KiCad")(uri "${KIPRJMOD}/encoder1_Library.pretty")(options "")(descr ""))
+  (lib (name "encoder2_Library")(type "KiCad")(uri "${KIPRJMOD}/encoder2_Library.pretty")(options "")(descr ""))
+  (lib (name "encoder3_Library")(type "KiCad")(uri "${KIPRJMOD}/encoder3_Library.pretty")(options "")(descr ""))
+)
