@@ -1,0 +1,845 @@
+(footprint "TSOT-23-8_L2.9-W1.6-P0.65-LS2.8-BR"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 4.052 1.345 180)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "d14e546a-eab0-4a49-92e1-32518cf87683")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.1524)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Value" "MP2225GJ-Z"
+		(at 107.442 -120.20169 180)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "cf74893f-79d9-47ec-afda-88ff449467dd")
+		(effects
+			(font
+				(size 1.524 1.524)
+				(thickness 0.254)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "aaf01d40-dec8-457f-9151-bca8b8501e20")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "功能类型:降压型;输出类型:可调;工作电压:4.5V~18V;输出电压:600mV~18V;输出电流:5A;"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ad5d8c82-9072-464e-8eaf-93b2517974f1")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "SYMBOL" "MP2225GJ-Z"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9d57fc44-e8b6-4888-8900-20ec4686ed54")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "DEVICE" "MP2225GJ-Z_C133066"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9c966a7d-d3cf-43bd-a2e2-9da0e5a9a413")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "REUSE BLOCK" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0530d593-1391-4674-a882-4ab51b2f2cc9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "GROUP ID" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "01e9dc01-a6e4-448f-9d21-c7560b63a62c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "CHANNEL ID" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "012273c4-4baf-41e7-a005-28d4107a4fd9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "LCSC PART NAME" "高效率5A 18V同步降压转换器"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "43500439-dad2-4ce6-962a-4bd02d93db86")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "SUPPLIERPART" "C133066"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "376ce164-1533-4053-bcbd-2a24bd9e32cd")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MANUFACTURER" "MPS(芯源)"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b93dc9ac-778e-4f40-a7a8-260c01f13846")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MANUFACTURERPART" "MP2225GJ-Z"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f78a95aa-aeff-435b-bbf5-df4ae7d9da69")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "SUPPLIER FOOTPRINT" "TSOT-23-8"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d05c53ce-92e3-4bcb-9837-16994937ee5d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "JLCPCB PART CLASS" "扩展库"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "05699f3c-b1bc-4da8-bae6-098e5662ad14")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "DATASHEET" "https://atta.szlcsc.com/upload/public/pdf/source/20240315/DE01001F1E5BE5D21C887012CE3070B7.pdf"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "72253ee0-890e-49d2-aa82-dfc4b889c780")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "SUPPLIER" "LCSC"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "736e02c3-c590-4c2b-9ae3-cd966d404c55")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "ADDINBOM" "yes"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d2296c97-235f-4a33-a939-b1ba28e4136e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "CONVERTTOPCB" "yes"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1039d407-1724-4763-b3a2-8c710eb71cd6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "FOOTPRINTNAME" "TSOT-23-8_L2.9-W1.6-P0.65-LS2.8-BR"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8bbdbe53-b004-4e2d-914a-6cef4e673df1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MODELID" "a4a866e84c1d4e21a00dbb6d6e7ebbb6"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "95d2297b-7a4f-4234-8aa7-91b2e4125cad")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MODELNAME" "TSOT-23-8_L2.9-W1.6-P0.65-LS2.8-BR"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "412e1910-01fe-4215-9af6-7865b76e4a16")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MODELTRANSFORM" "110.45568,114.173,0,180,0,0,0,0,0"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "122c51f0-1c8c-472c-bd33-261b9fcb3568")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "FUNCTION" "降压型"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1799df7c-f601-47dd-becf-7087561c481a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "OUTPUT TYPE" "可调"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "61a136b4-11c9-4779-bc3c-d31e35e6d87f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "VOLTAGE - SUPPLY" "4.5V~18V"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f795aeed-4e1f-4ebe-b5bf-c53f2cda99ae")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "OUTPUT VOLTAGE" "600mV~18V"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fc33cbc8-6a7e-42b1-acf9-4eb7cee7fbca")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "OUTPUT CURRENT" "5A"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9edf2c30-8e37-4b2d-8297-56b2190c4aea")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "FREQUENCY - SWITCHING" "500kHz"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b70424f5-7c54-4197-a04e-bb81aff8e52f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "OPERATING TEMPERATURE" "-40℃~+125℃@(TJ)"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d62621c3-3aea-4edb-9a96-276ce183427f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "SYNCHRONOUS RECTIFIER" "是"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4884eae3-5220-4f12-bb4d-a14bc51d7bb8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "NUMBER OF OUTPUTS" "1"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "eebd2457-fa47-4c0a-bb77-321300b50169")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "TOPOLOGY" "降压式"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fdf28627-9264-4dcf-85e6-db8ddc4388e5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "QUIESCENT CURRENT" "320uA"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b4c7e7e2-ca99-4016-9a96-a6f756854dd6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "SWITCH TUBE (BUILT-IN/EXTERNAL)" "内置"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d2d950ae-871e-4c68-b410-8af9dcfe909c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "DESCRIPTION" "功能类型:降压型;输出类型:可调;工作电压:4.5V~18V;输出电压:600mV~18V;输出电流:5A;"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1d70923d-c829-4838-9ce8-f1f6594b733d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -0.3714 -1.52621)
+		(end -0.3714 1.52621)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6e6c8abf-23ce-44d4-9cd7-e2a9891902d1")
+	)
+	(fp_line
+		(start 0.3714 -1.52621)
+		(end -0.3714 -1.52621)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c77a98c7-817b-4011-8015-4c002ca55070")
+	)
+	(fp_line
+		(start 0.3714 -1.52621)
+		(end 0.3714 1.52621)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c2022f25-313a-4df3-9df1-7af6206c6a8e")
+	)
+	(fp_line
+		(start 0.3714 1.52621)
+		(end -0.3714 1.52621)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "fc9e5eee-d98c-4974-aa23-fcb648e04e74")
+	)
+	(fp_circle
+		(center 1.21107 1.60934)
+		(end 1.21107 1.75945)
+		(stroke
+			(width 0.3)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "a51e6853-2841-4d49-a150-b65a36c4416f")
+	)
+	(fp_circle
+		(center 1.8001 0.97511)
+		(end 1.8001 1.12522)
+		(stroke
+			(width 0.3)
+			(type solid)
+		)
+		(fill no)
+		(layer "User.2")
+		(uuid "30540b81-0fb3-4c86-9361-78466eaa9698")
+	)
+	(fp_line
+		(start -0.8 -1.45001)
+		(end -0.8 1.45001)
+		(stroke
+			(width 0.0508)
+			(type solid)
+		)
+		(layer "User.5")
+		(uuid "d23ce05a-0ad3-48ad-bf53-d40a5dc9b5f5")
+	)
+	(fp_line
+		(start 0.8 -1.45001)
+		(end -0.8 -1.45001)
+		(stroke
+			(width 0.0508)
+			(type solid)
+		)
+		(layer "User.5")
+		(uuid "81531e21-4b45-4efb-aa8a-f29c551f8230")
+	)
+	(fp_line
+		(start 0.8 -1.45001)
+		(end 0.8 1.45001)
+		(stroke
+			(width 0.0508)
+			(type solid)
+		)
+		(layer "User.5")
+		(uuid "4671fa14-391d-4c08-80aa-0e9cc4c1b080")
+	)
+	(fp_line
+		(start 0.8 1.45001)
+		(end -0.8 1.45001)
+		(stroke
+			(width 0.0508)
+			(type solid)
+		)
+		(layer "User.5")
+		(uuid "d963331b-586d-4a3a-8cb2-a8e930d2d19e")
+	)
+	(fp_poly
+		(pts
+			(xy -1.01001 -0.82499) (xy -0.78999 -0.82499) (xy -0.78999 -1.12499) (xy -1.01001 -1.12499)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "User.6")
+		(uuid "1f9f56ea-5455-436a-9ddd-d07b98a56fd2")
+	)
+	(fp_poly
+		(pts
+			(xy -1.01001 -0.17501) (xy -0.78999 -0.17501) (xy -0.78999 -0.475) (xy -1.01001 -0.475)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "User.6")
+		(uuid "547f8163-ba73-49f3-9fc9-31eeda88789e")
+	)
+	(fp_poly
+		(pts
+			(xy -1.01001 0.47501) (xy -0.78999 0.47501) (xy -0.78999 0.17501) (xy -1.01001 0.17501)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "User.6")
+		(uuid "2a8cb507-acb1-4848-ae3e-5679c41a1889")
+	)
+	(fp_poly
+		(pts
+			(xy -1.01001 1.12499) (xy -0.78999 1.12499) (xy -0.78999 0.82499) (xy -1.01001 0.82499)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "User.6")
+		(uuid "a577d3a5-9afe-4cee-93b4-b3409c0ccdcd")
+	)
+	(fp_poly
+		(pts
+			(xy 1.01001 -0.82499) (xy 0.78999 -0.82499) (xy 0.78999 -1.12499) (xy 1.01001 -1.12499)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "User.6")
+		(uuid "86bf1746-750d-41c6-a63d-b0e442a4ffcc")
+	)
+	(fp_poly
+		(pts
+			(xy 1.01001 -0.17501) (xy 0.78999 -0.17501) (xy 0.78999 -0.475) (xy 1.01001 -0.475)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "User.6")
+		(uuid "8d95e25f-2a93-4906-9ad9-fba04f46e7ac")
+	)
+	(fp_poly
+		(pts
+			(xy 1.01001 0.47501) (xy 0.78999 0.47501) (xy 0.78999 0.17501) (xy 1.01001 0.17501)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "User.6")
+		(uuid "032b6b14-55c0-4cd6-bae7-47d36249fb42")
+	)
+	(fp_poly
+		(pts
+			(xy 1.01001 1.12499) (xy 0.78999 1.12499) (xy 0.78999 0.82499) (xy 1.01001 0.82499)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "User.6")
+		(uuid "5d2e7cf3-02a3-4824-ab7b-8a34a2740c97")
+	)
+	(fp_poly
+		(pts
+			(arc
+				(start 1.34008 1.45009)
+				(mid 1.40005 1.39012)
+				(end 1.46002 1.45009)
+			)
+			(arc
+				(start 1.46002 1.45009)
+				(mid 1.40005 1.51006)
+				(end 1.34008 1.45009)
+			)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "User.7")
+		(uuid "9b32ed84-2b1f-4e8d-b95b-b560d5761599")
+	)
+	(fp_poly
+		(pts
+			(xy -1.4 -0.82499) (xy -1 -0.82499) (xy -1 -1.12499) (xy -1.4 -1.12499)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "User.8")
+		(uuid "e9648098-3e5a-4d8b-896f-c3e5a1296ea2")
+	)
+	(fp_poly
+		(pts
+			(xy -1.4 -0.17501) (xy -1 -0.17501) (xy -1 -0.475) (xy -1.4 -0.475)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "User.8")
+		(uuid "6ac629f6-9709-49b9-a097-0adefed140b6")
+	)
+	(fp_poly
+		(pts
+			(xy -1.4 0.47501) (xy -1 0.47501) (xy -1 0.17501) (xy -1.4 0.17501)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "User.8")
+		(uuid "55da8c25-25da-4cdb-bbdc-68ce4f243680")
+	)
+	(fp_poly
+		(pts
+			(xy -1.4 1.12499) (xy -1 1.12499) (xy -1 0.82499) (xy -1.4 0.82499)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "User.8")
+		(uuid "18c90824-1e4b-4fe6-8170-7dbf86969ab2")
+	)
+	(fp_poly
+		(pts
+			(xy 1.4 -0.82499) (xy 1 -0.82499) (xy 1 -1.12499) (xy 1.4 -1.12499)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "User.8")
+		(uuid "533fa090-1863-48a6-b544-8479172004a9")
+	)
+	(fp_poly
+		(pts
+			(xy 1.4 -0.17501) (xy 1 -0.17501) (xy 1 -0.475) (xy 1.4 -0.475)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "User.8")
+		(uuid "33d8dbc5-bbf3-48e1-b9d5-0177d34448c0")
+	)
+	(fp_poly
+		(pts
+			(xy 1.4 0.47501) (xy 1 0.47501) (xy 1 0.17501) (xy 1.4 0.17501)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "User.8")
+		(uuid "724f7f17-7094-4e59-8986-25784353721c")
+	)
+	(fp_poly
+		(pts
+			(xy 1.4 1.12499) (xy 1 1.12499) (xy 1 0.82499) (xy 1.4 0.82499)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "User.8")
+		(uuid "a27468ac-ee27-47f6-b19f-6eb5644b9020")
+	)
+	(pad "1" smd oval
+		(at 1.21107 0.97511)
+		(size 1.22199 0.36401)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_paste_margin 0.0508)
+		(uuid "66aab7ba-de2e-44d5-9602-8fd3d88b97e4")
+	)
+	(pad "2" smd oval
+		(at 1.21107 0.32512)
+		(size 1.22199 0.36401)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_paste_margin 0.0508)
+		(uuid "22cdab51-3df3-4680-aae3-0f6cc523a753")
+	)
+	(pad "3" smd oval
+		(at 1.21107 -0.32487)
+		(size 1.22199 0.36401)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_paste_margin 0.0508)
+		(uuid "49af829a-9e9d-4930-a592-7e5cc2a397b1")
+	)
+	(pad "4" smd oval
+		(at 1.21107 -0.97511)
+		(size 1.22199 0.36401)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_paste_margin 0.0508)
+		(uuid "35a6519b-fbb7-4473-96ca-2eaefb742225")
+	)
+	(pad "5" smd oval
+		(at -1.21107 -0.97511)
+		(size 1.22199 0.36401)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_paste_margin 0.0508)
+		(uuid "8191b3e8-41b6-4cd4-aa9b-21a22855b8f2")
+	)
+	(pad "6" smd oval
+		(at -1.21107 -0.32487)
+		(size 1.22199 0.36401)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_paste_margin 0.0508)
+		(uuid "b8bb8f82-1034-478d-842f-199d6bb4e833")
+	)
+	(pad "7" smd oval
+		(at -1.21107 0.32512)
+		(size 1.22199 0.36401)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_paste_margin 0.0508)
+		(uuid "f5f7ec00-ac9c-40f3-9777-5e5ffd6464fa")
+	)
+	(pad "8" smd oval
+		(at -1.21107 0.97511)
+		(size 1.22199 0.36401)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_paste_margin 0.0508)
+		(uuid "3bee1121-83ed-47bb-8962-4c7794831df8")
+	)
+	(embedded_fonts no)
+)

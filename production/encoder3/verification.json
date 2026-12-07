@@ -1,0 +1,74 @@
+{
+  "board": "encoder3",
+  "plugin": "Bouni JLCPCB Tools 2026.04.03",
+  "kicad_version": "10.0.8",
+  "check_results": {
+    "erc": {
+      "counts": {
+        "warning": 2
+      },
+      "types": {
+        "lib_symbol_mismatch": 2
+      }
+    },
+    "drc": {
+      "counts": {
+        "warning": 1
+      },
+      "types": {
+        "lib_footprint_mismatch": 1
+      }
+    },
+    "unconnected": {
+      "counts": {},
+      "types": {}
+    },
+    "parity": {
+      "counts": {},
+      "types": {}
+    }
+  },
+  "bom_references": 6,
+  "cpl_references": 6,
+  "coded_footprints": 6,
+  "aux_origin_mm": [
+    0.0,
+    0.0
+  ],
+  "pcb_sha256": "36667869485881311829f0d34a3e0d48705aea9aebbfbdf6966b7d2055d56eb6",
+  "artifacts_sha256": {
+    "encoder3.step": "458f3efcac62ad0419b22710b924db16805d91097d33e69e47c79ad756ea081a",
+    "BOM-AS5047_encoder.csv": "7fbbeadecfcca7d82906039f59773acdcb41b1fd9c3507be45059e203773eb7e",
+    "CPL-AS5047_encoder.csv": "b2eddb707969643b55a9e1f910e4a98fc231c36309937e473ceccf37765fab32",
+    "GERBER-AS5047_encoder.zip": "f7f207234013c306633b5365b45d05ad41be52fa834767d8af0a9d5e7b79c79d",
+    "netlist.ipc": "9238e144881c4592cb78b32682c587395f4ee9b870fced4d07a985addcae5e57"
+  },
+  "gerber": {
+    "members": [
+      "AS5047_encoder-CuBottom.gbr",
+      "AS5047_encoder-CuTop.gbr",
+      "AS5047_encoder-EdgeCuts.gbr",
+      "AS5047_encoder-MaskBottom.gbr",
+      "AS5047_encoder-MaskTop.gbr",
+      "AS5047_encoder-NPTH-drl_map.pdf",
+      "AS5047_encoder-NPTH.drl",
+      "AS5047_encoder-PTH-drl_map.pdf",
+      "AS5047_encoder-PTH.drl",
+      "AS5047_encoder-PasteBottom.gbr",
+      "AS5047_encoder-PasteTop.gbr",
+      "AS5047_encoder-SilkBottom.gbr",
+      "AS5047_encoder-SilkTop.gbr"
+    ],
+    "matched_artwork": [
+      "CuTop",
+      "EdgeCuts",
+      "CuBottom"
+    ],
+    "drill_coordinate_records": {
+      "AS5047_encoder-NPTH.drl": 0,
+      "AS5047_encoder-PTH.drl": 26
+    }
+  },
+  "model_refs_unassigned": [],
+  "step_log_needs_followup": false
+}

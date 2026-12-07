@@ -1,0 +1,80 @@
+P  JOB   AS5047_encoder                                                         
+P  CODE  00                                                                     
+P  UNITS CUST 0                                                                 
+P  arrayDim   N                                                                 
+P  VER   IPC-D-356A                                                             
+P  IMAGE PRIMARY                                                                
+P  NNAMEM0000 unconnected-(U4-A-Pad7)                                           
+P  NNAMEM0001 unconnected-(U4-B-Pad6)                                           
+P  NNAMEM0002 unconnected-(U4-I{slash}PWM-Pad14)                                
+P  NNAMEM0003 unconnected-(U4-U-Pad10)                                          
+P  NNAMEM0004 unconnected-(U4-V-Pad9)                                           
+P  NNAMEM0005 unconnected-(U4-W{slash}PWM-Pad8)                                 
+327/CLK             U4    -2          A01X+038531Y-039882X0579Y0161R180 S2      
+327/CLK             J4    -3          A01X+043443Y-041055X0118Y0256R180 S2      
+327/CLK             J1    -3          A01X+041250Y-041063X0118Y0256R180 S2      
+317/CSN             VIA        MD0157PA00X+041674Y-040394X0236Y0000R000 S3      
+317/CSN             VIA        MD0157PA00X+044012Y-040358X0236Y0000R000 S3      
+317/CSN             VIA        MD0157PA00X+039094Y-040118X0236Y0000R000 S3      
+327/CSN             U4    -1          A01X+038531Y-040138X0579Y0161R180 S2      
+327/CSN             J4    -5          A01X+043837Y-041055X0118Y0256R180 S2      
+327/CSN             J1    -5          A01X+041644Y-041063X0118Y0256R180 S2      
+317/MISO            VIA        MD0157PA00X+043150Y-040709X0236Y0000R000 S3      
+317/MISO            VIA        MD0157PA00X+040906Y-040709X0236Y0000R000 S3      
+327/MISO            J4    -2          A01X+043246Y-041055X0118Y0256R180 S2      
+327/MISO            J1    -2          A01X+041053Y-041063X0118Y0256R180 S2      
+317/MISO-LINK       VIA        MD0157PA00X+041811Y-038543X0236Y0000R000 S3      
+317/MISO-LINK       VIA        MD0157PA00X+039213Y-039803X0236Y0000R000 S3      
+327/MISO-LINK       U4    -3          A01X+038531Y-039626X0579Y0161R180 S2      
+327/MISO-LINK       J4    -4          A01X+043640Y-041055X0118Y0256R180 S2      
+317/MOSI            VIA        MD0157PA00X+039213Y-039370X0236Y0000R000 S3      
+317/MOSI            VIA        MD0157PA00X+041024Y-039370X0236Y0000R000 S3      
+327/MOSI            U4    -4          A01X+038531Y-039370X0579Y0161R180 S2      
+327/MOSI            J1    -4          A01X+041447Y-041063X0118Y0256R180 S2      
+317/VCC             VIA        MD0157PA00X+043150Y-039331X0236Y0000R000 S3      
+317/VCC             VIA        MD0157PA00X+041890Y-039567X0236Y0000R000 S3      
+327/VCC             U4    -11         A01X+036272Y-039370X0579Y0161R180 S2      
+327/VCC             U4    -12         A01X+036272Y-039626X0579Y0161R180 S2      
+327/VCC             C4    -1          A01X+037315Y-037972X0181Y0157R000 S2      
+327/VCC             R1    -1          A01X+038079Y-040748X0181Y0157R180 S2      
+327/VCC             J4    -6          A01X+044033Y-041055X0118Y0256R180 S2      
+327/VCC             J1    -6          A01X+041841Y-041063X0118Y0256R180 S2      
+317GND              VIA        MD0157PA00X+039252Y-041063X0236Y0000R000 S3      
+317GND              VIA        MD0157PA00X+037646Y-039654X0236Y0000R000 S3      
+317GND              VIA        MD0157PA00X+037008Y-040157X0236Y0000R000 S3      
+317GND              VIA        MD0157PA00X+043504Y-038701X0236Y0000R000 S3      
+317GND              VIA        MD0157PA00X+043504Y-037874X0236Y0000R000 S3      
+317GND              VIA        MD0157PA00X+036850Y-038150X0236Y0000R000 S3      
+317GND              VIA        MD0157PA00X+040276Y-041102X0236Y0000R000 S3      
+317GND              VIA        MD0157PA00X+042480Y-041102X0236Y0000R000 S3      
+317GND              VIA        MD0157PA00X+041378Y-038268X0236Y0000R000 S3      
+317GND              VIA        MD0157PA00X+044094Y-038268X0236Y0000R000 S3      
+317GND              VIA        MD0157PA00X+037591Y-038862X0236Y0000R000 S3      
+317GND              VIA        MD0157PA00X+036496Y-038150X0236Y0000R000 S3      
+317GND              VIA        MD0157PA00X+039646Y-038858X0236Y0000R000 S3      
+317GND              VIA        MD0157PA00X+044094Y-038701X0236Y0000R000 S3      
+317GND              VIA        MD0157PA00X+036614Y-040591X0236Y0000R000 S3      
+317GND              VIA        MD0157PA00X+040709Y-038268X0236Y0000R000 S3      
+317GND              VIA        MD0157PA00X+043504Y-038307X0236Y0000R000 S3      
+317GND              VIA        MD0157PA00X+044094Y-037874X0236Y0000R000 S3      
+317GND              VIA        MD0157PA00X+037441Y-039252X0236Y0000R000 S3      
+317GND              VIA        MD0157PA00X+039291Y-038858X0236Y0000R000 S3      
+327GND              U4    -5          A01X+038531Y-039114X0579Y0161R180 S2      
+327GND              U4    -13         A01X+036272Y-039882X0579Y0161R180 S2      
+327GND              C4    -2          A01X+037567Y-037972X0181Y0157R000 S2      
+327GND              D1    -1          A01X+037118Y-040748X0181Y0157R000 S2      
+327GND              J4    -1          A01X+043049Y-041055X0118Y0256R180 S2      
+327GND              J1    -1          A01X+040856Y-041063X0118Y0256R180 S2      
+327M0000            U4    -7          A01X+038531Y-038602X0579Y0161R180 S2      
+327M0001            U4    -6          A01X+038531Y-038858X0579Y0161R180 S2      
+327M0002            U4    -14         A01X+036272Y-040138X0579Y0161R180 S2      
+327M0003            U4    -10         A01X+036272Y-039114X0579Y0161R180 S2      
+327M0004            U4    -9          A01X+036272Y-038858X0579Y0161R180 S2      
+327M0005            U4    -8          A01X+036272Y-038602X0579Y0161R180 S2      
+327N/C              J4    -7          A01X+044382Y-039949X0118Y0453R180 S2      
+327N/C              J4    -8          A01X+042701Y-039949X0118Y0453R180 S2      
+327N/C              J1    -7          A01X+042189Y-039957X0118Y0453R180 S2      
+327N/C              J1    -8          A01X+040508Y-039957X0118Y0453R180 S2      
+327NET-(D1-A)       D1    -2          A01X+037370Y-040748X0181Y0157R000 S2      
+327NET-(D1-A)       R1    -2          A01X+037827Y-040748X0181Y0157R180 S2      
+999                                                                             

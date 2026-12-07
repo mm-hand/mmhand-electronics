@@ -1,0 +1,11 @@
+* text=auto
+*.md text eol=lf
+*.py text eol=lf
+
+# Preserve design and manufacturing bytes across platforms.
+kicad/** -text whitespace=cr-at-eol
+production/** -text whitespace=cr-at-eol
+3d/** -text whitespace=cr-at-eol
+*.zip binary
+*.step binary -whitespace
+*.ipc -whitespace

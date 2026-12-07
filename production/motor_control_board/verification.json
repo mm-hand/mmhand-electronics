@@ -1,0 +1,129 @@
+{
+  "board": "motor_control_board",
+  "plugin": "Bouni JLCPCB Tools 2026.04.03",
+  "kicad_version": "10.0.8",
+  "check_results": {
+    "erc": {
+      "counts": {},
+      "types": {}
+    },
+    "drc": {
+      "counts": {
+        "warning": 15
+      },
+      "types": {
+        "silk_over_copper": 15
+      }
+    },
+    "unconnected": {
+      "counts": {},
+      "types": {}
+    },
+    "parity": {
+      "counts": {},
+      "types": {}
+    }
+  },
+  "bom_references": 91,
+  "cpl_references": 91,
+  "coded_footprints": 91,
+  "aux_origin_mm": [
+    72.09,
+    111.2
+  ],
+  "pcb_sha256": "c6945c0bf8c87426120288500eb41974666386e64653774ee69477244c18aaaa",
+  "artifacts_sha256": {
+    "motor_control_board.step": "16701f0a615da1a001694aafbaa74ebf32e08d5e8e36a1c9c31445f07397821b",
+    "BOM-motor1.csv": "d4c869e32a25dddbf633bff93c20e13dcc0257a4f403c6c132750127a14ce85f",
+    "CPL-motor1.csv": "a37891731e1b31ac576c50d15bd60957dc6bee4457afff10992586adbe6f50b0",
+    "GERBER-motor1.zip": "ff3d7a9b6b0113034f7984fd667ee38e56cdb49d5a3d90c11070e6ca3dccbc06",
+    "netlist.ipc": "a94595dd04a59a75909343b42ae93a24ea64f0a6189805ff709561b8e47942f2"
+  },
+  "gerber": {
+    "members": [
+      "motor1-CuBottom.gbr",
+      "motor1-CuIn1.gbr",
+      "motor1-CuIn2.gbr",
+      "motor1-CuTop.gbr",
+      "motor1-EdgeCuts.gbr",
+      "motor1-MaskBottom.gbr",
+      "motor1-MaskTop.gbr",
+      "motor1-NPTH-drl_map.pdf",
+      "motor1-NPTH.drl",
+      "motor1-PTH-drl_map.pdf",
+      "motor1-PTH.drl",
+      "motor1-PasteBottom.gbr",
+      "motor1-PasteTop.gbr",
+      "motor1-SilkBottom.gbr",
+      "motor1-SilkTop.gbr"
+    ],
+    "matched_artwork": [
+      "CuTop",
+      "EdgeCuts",
+      "CuBottom",
+      "CuIn1",
+      "CuIn2"
+    ],
+    "drill_coordinate_records": {
+      "motor1-NPTH.drl": 2,
+      "motor1-PTH.drl": 271
+    }
+  },
+  "model_refs_unassigned": [
+    "C1",
+    "C13",
+    "C14",
+    "C15",
+    "C2",
+    "C20",
+    "C21",
+    "C22",
+    "C25",
+    "C26",
+    "C3",
+    "C5",
+    "C6",
+    "D2",
+    "J1",
+    "Q1",
+    "Q2",
+    "Q3",
+    "Q4",
+    "R1",
+    "R10",
+    "R14",
+    "R15",
+    "R16",
+    "R17",
+    "R18",
+    "R19",
+    "R2",
+    "R22",
+    "R23",
+    "R24",
+    "R25",
+    "R26",
+    "R27",
+    "R28",
+    "R3",
+    "R35",
+    "R36",
+    "R39",
+    "R4",
+    "R5",
+    "R6",
+    "R7",
+    "R8",
+    "R9",
+    "U1",
+    "U10",
+    "U11",
+    "U2",
+    "U3",
+    "U4",
+    "U5",
+    "U8",
+    "U9"
+  ],
+  "step_log_needs_followup": true
+}

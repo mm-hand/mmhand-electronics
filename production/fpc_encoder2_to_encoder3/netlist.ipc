@@ -1,0 +1,25 @@
+P  JOB   fpc_encoder2_to_encoder3                                               
+P  CODE  00                                                                     
+P  UNITS CUST 0                                                                 
+P  arrayDim   N                                                                 
+P  VER   IPC-D-356A                                                             
+P  IMAGE PRIMARY                                                                
+317/CONTACT_1       VIA        MD0118PA00X+028793Y+006835X0197Y0000R000 S3      
+327/CONTACT_1       LED1  -1          A01X+010138Y+008953X1575Y0118R000 S2      
+327/CONTACT_1       LED2  -1          A02X+028745Y+004657X1575Y0118R270 S1      
+317/CONTACT_2       VIA        MD0118PA00X+028990Y+006456X0197Y0000R000 S3      
+327/CONTACT_2       LED1  -2          A01X+010138Y+009150X1575Y0118R000 S2      
+327/CONTACT_2       LED2  -2          A02X+028942Y+004657X1575Y0118R270 S1      
+317/CONTACT_3       VIA        MD0118PA00X+029144Y+005974X0197Y0000R000 S3      
+327/CONTACT_3       LED1  -3          A01X+010138Y+009347X1575Y0118R000 S2      
+327/CONTACT_3       LED2  -3          A02X+029139Y+004657X1575Y0118R270 S1      
+317/CONTACT_4       VIA        MD0118PA00X+029367Y+006756X0197Y0000R000 S3      
+327/CONTACT_4       LED1  -4          A01X+010138Y+009544X1575Y0118R000 S2      
+327/CONTACT_4       LED2  -4          A02X+029335Y+004657X1575Y0118R270 S1      
+317/CONTACT_5       VIA        MD0118PA00X+029533Y+006261X0197Y0000R000 S3      
+327/CONTACT_5       LED1  -5          A01X+010138Y+009741X1575Y0118R000 S2      
+327/CONTACT_5       LED2  -5          A02X+029532Y+004657X1575Y0118R270 S1      
+317/CONTACT_6       VIA        MD0118PA00X+029704Y+006527X0197Y0000R000 S3      
+327/CONTACT_6       LED1  -6          A01X+010138Y+009937X1575Y0118R000 S2      
+327/CONTACT_6       LED2  -6          A02X+029729Y+004657X1575Y0118R270 S1      
+999                                                                             

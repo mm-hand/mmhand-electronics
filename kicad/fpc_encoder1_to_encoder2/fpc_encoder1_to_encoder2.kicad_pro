@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "filename": "fpc_encoder1_to_encoder2.kicad_pro",
+    "version": 3
+  },
+  "board": {
+    "design_settings": {
+      "meta": {
+        "version": 2
+      },
+      "rules": {
+        "min_clearance": 0.0,
+        "min_copper_edge_clearance": 0.05,
+        "min_hole_clearance": 0.1,
+        "min_hole_to_hole": 0.1,
+        "min_track_width": 0.149,
+        "min_via_annular_width": 0.099,
+        "min_via_diameter": 0.5,
+        "min_through_hole_diameter": 0.3,
+        "min_text_height": 0.075,
+        "min_text_thickness": 0.0025,
+        "min_silk_clearance": 0,
+        "solder_mask_to_copper_clearance": 0.0
+      },
+      "rule_severities": {
+        "missing_courtyard": "ignore"
+      }
+    }
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "name": "Default",
+        "clearance": 0.149,
+        "track_width": 0.15,
+        "via_diameter": 0.5,
+        "via_drill": 0.3,
+        "priority": -1,
+        "wire_width": 6
+      }
+    ],
+    "meta": {
+      "version": 5
+    }
+  },
+  "sheets": [
+    [
+      "c79bfb6a-2654-5b39-8652-bf1683185d2c",
+      ""
+    ]
+  ],
+  "text_variables": {}
+}

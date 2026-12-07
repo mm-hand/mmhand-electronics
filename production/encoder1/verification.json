@@ -1,0 +1,66 @@
+{
+  "board": "encoder1",
+  "plugin": "Bouni JLCPCB Tools 2026.04.03",
+  "kicad_version": "10.0.8",
+  "check_results": {
+    "erc": {
+      "counts": {},
+      "types": {}
+    },
+    "drc": {
+      "counts": {},
+      "types": {}
+    },
+    "unconnected": {
+      "counts": {},
+      "types": {}
+    },
+    "parity": {
+      "counts": {},
+      "types": {}
+    }
+  },
+  "bom_references": 7,
+  "cpl_references": 7,
+  "coded_footprints": 7,
+  "aux_origin_mm": [
+    0.0,
+    0.0
+  ],
+  "pcb_sha256": "1d05a4719988f5d0cfc25e77f23a02484d9913f5d2baec40dbff18267782e6ab",
+  "artifacts_sha256": {
+    "encoder1.step": "30f34f54bbf17ae746719a1c2fdfcbe27f59fe94c1e986f08cac191c10521e4f",
+    "BOM-AS5047_encoder.csv": "f20ad0c9794d9616a681dd2279ec963b05c32afad14ff66ab8d3e9274d97c314",
+    "CPL-AS5047_encoder.csv": "2960c6c5ad6fec663594945e03785d8e904ace9f85f11120709d546b35521243",
+    "GERBER-AS5047_encoder.zip": "d537907ad21b7892bf21647770ce870cc894045a4b67907e737b042698bae93b",
+    "netlist.ipc": "98cc6dee7bbd1c423f2c04d79295a22d80a5d67f2509886f03e0f0a1b177c900"
+  },
+  "gerber": {
+    "members": [
+      "AS5047_encoder-CuBottom.gbr",
+      "AS5047_encoder-CuTop.gbr",
+      "AS5047_encoder-EdgeCuts.gbr",
+      "AS5047_encoder-MaskBottom.gbr",
+      "AS5047_encoder-MaskTop.gbr",
+      "AS5047_encoder-NPTH-drl_map.pdf",
+      "AS5047_encoder-NPTH.drl",
+      "AS5047_encoder-PTH-drl_map.pdf",
+      "AS5047_encoder-PTH.drl",
+      "AS5047_encoder-PasteBottom.gbr",
+      "AS5047_encoder-PasteTop.gbr",
+      "AS5047_encoder-SilkBottom.gbr",
+      "AS5047_encoder-SilkTop.gbr"
+    ],
+    "matched_artwork": [
+      "CuTop",
+      "EdgeCuts",
+      "CuBottom"
+    ],
+    "drill_coordinate_records": {
+      "AS5047_encoder-NPTH.drl": 0,
+      "AS5047_encoder-PTH.drl": 25
+    }
+  },
+  "model_refs_unassigned": [],
+  "step_log_needs_followup": false
+}

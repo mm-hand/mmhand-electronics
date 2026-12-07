@@ -1,0 +1,139 @@
+(footprint "Contact_End_2"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 0.009188 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "a45a11d7-a4cb-4c75-ba85-af4ddede5f63")
+		(effects
+			(font
+				(size 0.075 0.075)
+				(thickness 0.0025)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Value" "F_FPC_6P"
+		(at 0 0.114168 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "0665d090-c44d-4794-8b70-7d9cd1237e7d")
+		(effects
+			(font
+				(size 0.075 0.075)
+				(thickness 0.0025)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "B.Fab")
+		(hide yes)
+		(uuid "cd95a09e-1b04-4932-a5eb-79d85750e731")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify mirror)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "B.Fab")
+		(hide yes)
+		(uuid "e80ce2dd-a7cc-4bae-a85c-228c6f352242")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify mirror)
+		)
+	)
+	(sheetfile "fpc_encoder2_to_encoder3.kicad_sch")
+	(solder_mask_margin 0.127)
+	(attr smd exclude_from_pos_files exclude_from_bom allow_soldermask_bridges)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -4.86 -3.752)
+		(end -4.86 -0.243)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "14249d50-3957-4f77-ba5b-f0cf70ca239e")
+	)
+	(fp_line
+		(start -0.74 -3.752)
+		(end -4.86 -3.752)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "6ab45a2c-e677-468b-a76b-a17574fe1937")
+	)
+	(fp_line
+		(start -0.74 -3.752)
+		(end -0.74 -0.243)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "15887149-b40f-4f65-8be8-6fce55802719")
+	)
+	(fp_line
+		(start -0.74 -0.243)
+		(end -4.86 -0.243)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f4ff0668-e762-4537-9a43-506619254a2a")
+	)
+	(pad "1" smd rect
+		(at -2.8 -0.75)
+		(size 4 0.3)
+		(layers "F.Cu" "F.Mask")
+		(uuid "ea5e230a-bba0-4e48-8975-5018f40c3da9")
+	)
+	(pad "2" smd rect
+		(at -2.8 -1.25)
+		(size 4 0.3)
+		(layers "F.Cu" "F.Mask")
+		(uuid "f914e8b0-ead0-4283-af43-55520c2ee4fb")
+	)
+	(pad "3" smd rect
+		(at -2.8 -1.75)
+		(size 4 0.3)
+		(layers "F.Cu" "F.Mask")
+		(uuid "60e1b24c-5a64-463a-ba38-2ca165032100")
+	)
+	(pad "4" smd rect
+		(at -2.8 -2.25)
+		(size 4 0.3)
+		(layers "F.Cu" "F.Mask")
+		(uuid "b40f2742-26eb-4fa7-9c2c-6548fa7e8428")
+	)
+	(pad "5" smd rect
+		(at -2.8 -2.75)
+		(size 4 0.3)
+		(layers "F.Cu" "F.Mask")
+		(uuid "ac2402ac-6f9d-4d43-a18c-e4f50a4ba2c2")
+	)
+	(pad "6" smd rect
+		(at -2.8 -3.25)
+		(size 4 0.3)
+		(layers "F.Cu" "F.Mask")
+		(uuid "275fc687-e05b-47fb-9460-4d10112c84a4")
+	)
+	(embedded_fonts no)
+)

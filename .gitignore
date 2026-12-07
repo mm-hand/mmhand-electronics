@@ -1,0 +1,12 @@
+# Local work and tool-generated files
+/.work/
+.history/
+History/
+*-backups/
+__Previews/
+__pycache__/
+*.kicad_prl
+*.lck
+*.bak
+fp-info-cache
+/kicad/**/jlcpcb/

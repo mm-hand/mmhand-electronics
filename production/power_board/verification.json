@@ -1,0 +1,76 @@
+{
+  "board": "power_board",
+  "plugin": "Bouni JLCPCB Tools 2026.04.03",
+  "kicad_version": "10.0.8",
+  "check_results": {
+    "erc": {
+      "counts": {},
+      "types": {}
+    },
+    "drc": {
+      "counts": {},
+      "types": {}
+    },
+    "unconnected": {
+      "counts": {},
+      "types": {}
+    },
+    "parity": {
+      "counts": {},
+      "types": {}
+    }
+  },
+  "bom_references": 51,
+  "cpl_references": 51,
+  "coded_footprints": 51,
+  "aux_origin_mm": [
+    97.7,
+    120.1
+  ],
+  "pcb_sha256": "6b45e9852c2759b665a223658ddeab63afea51fb42bbd7a8a61fac96f4aacf32",
+  "artifacts_sha256": {
+    "power_board.step": "1a882f8d98a76b4cdc7953279cee4176d392dc34c53b621d53389a250823af0d",
+    "BOM-MOTOR-12V.csv": "b217ac0e2e58ea96f57ca82cf341d94ac64042330b81363ba5b14434e581a86f",
+    "CPL-MOTOR-12V.csv": "73e43613b4128f5a9d605d4fd188fc5ae97b40c8e377b76c0cea4fc2cb2f6d7c",
+    "GERBER-MOTOR-12V.zip": "2f08c33f8f2ca90206444005dd4f75f3eae7899544a0efcd06555cf567d09ef4",
+    "netlist.ipc": "55cfbe0c8f0473825f8105786cd31880d1ff9f0f6a8de0c15618b0988d755165"
+  },
+  "gerber": {
+    "members": [
+      "MOTOR-12V-CuBottom.gbr",
+      "MOTOR-12V-CuIn1.gbr",
+      "MOTOR-12V-CuIn2.gbr",
+      "MOTOR-12V-CuTop.gbr",
+      "MOTOR-12V-EdgeCuts.gbr",
+      "MOTOR-12V-MaskBottom.gbr",
+      "MOTOR-12V-MaskTop.gbr",
+      "MOTOR-12V-NPTH-drl_map.pdf",
+      "MOTOR-12V-NPTH.drl",
+      "MOTOR-12V-PTH-drl_map.pdf",
+      "MOTOR-12V-PTH.drl",
+      "MOTOR-12V-PasteBottom.gbr",
+      "MOTOR-12V-PasteTop.gbr",
+      "MOTOR-12V-SilkBottom.gbr",
+      "MOTOR-12V-SilkTop.gbr"
+    ],
+    "matched_artwork": [
+      "CuTop",
+      "EdgeCuts",
+      "CuBottom",
+      "CuIn1",
+      "CuIn2"
+    ],
+    "drill_coordinate_records": {
+      "MOTOR-12V-NPTH.drl": 0,
+      "MOTOR-12V-PTH.drl": 805
+    }
+  },
+  "model_refs_unassigned": [
+    "C1",
+    "J6",
+    "Q1",
+    "R6",
+    "R7"
+  ],
+  "step_log_needs_followup": false
+}

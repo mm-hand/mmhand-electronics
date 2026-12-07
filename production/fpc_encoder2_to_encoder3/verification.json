@@ -1,0 +1,71 @@
+{
+  "board": "fpc_encoder2_to_encoder3",
+  "plugin": "Bouni JLCPCB Tools 2026.04.03",
+  "kicad_version": "10.0.8",
+  "check_results": {
+    "erc": {
+      "counts": {},
+      "types": {}
+    },
+    "drc": {
+      "counts": {},
+      "types": {}
+    },
+    "unconnected": {
+      "counts": {},
+      "types": {}
+    },
+    "parity": {
+      "counts": {},
+      "types": {}
+    }
+  },
+  "bom_references": 0,
+  "cpl_references": 0,
+  "coded_footprints": 0,
+  "aux_origin_mm": [
+    98.6541,
+    122.7746
+  ],
+  "pcb_sha256": "10cd98ff1e8c790b0f354090fc49a5a225789a69aac03cc663b0cc4076a01b7c",
+  "artifacts_sha256": {
+    "fpc_encoder2_to_encoder3.step": "3a4fb2b77557a2dde5ce17c1b12cc7ca3803daac6d1e871eeb8a106340031e2a",
+    "GERBER-fpc_encoder2_to_encoder3.zip": "1c1f73a7c1804d6cb441ac02cc33fc170b3b94c770f1ba87c79d5ca796611e3c",
+    "netlist.ipc": "6fc7fabbced487695e518fca51f3107e69938a9b72c682ef9fbea2487c3c6ee9"
+  },
+  "gerber": {
+    "members": [
+      "fpc_encoder2_to_encoder3-CuBottom.gbr",
+      "fpc_encoder2_to_encoder3-CuTop.gbr",
+      "fpc_encoder2_to_encoder3-EdgeCuts.gbr",
+      "fpc_encoder2_to_encoder3-JLC_FAB_BACK.gbr",
+      "fpc_encoder2_to_encoder3-JLC_FAB_FRONT.gbr",
+      "fpc_encoder2_to_encoder3-MaskBottom.gbr",
+      "fpc_encoder2_to_encoder3-MaskTop.gbr",
+      "fpc_encoder2_to_encoder3-PTH-drl_map.pdf",
+      "fpc_encoder2_to_encoder3-PTH.drl"
+    ],
+    "matched_artwork": [
+      "CuTop",
+      "EdgeCuts",
+      "CuBottom",
+      "JLC_FAB_FRONT",
+      "JLC_FAB_BACK"
+    ],
+    "drill_coordinate_records": {
+      "fpc_encoder2_to_encoder3-NPTH.drl": 0,
+      "fpc_encoder2_to_encoder3-PTH.drl": 6
+    },
+    "omitted_empty_plugin_outputs": [
+      "fpc_encoder2_to_encoder3-NPTH-drl_map.pdf",
+      "fpc_encoder2_to_encoder3-NPTH.drl",
+      "fpc_encoder2_to_encoder3-PasteBottom.gbr",
+      "fpc_encoder2_to_encoder3-PasteTop.gbr",
+      "fpc_encoder2_to_encoder3-SilkBottom.gbr",
+      "fpc_encoder2_to_encoder3-SilkTop.gbr"
+    ],
+    "plugin_unfiltered_zip_sha256": "8ccbc0f5418420a7562724cd5545eb0717df702a7b42c5ef619f5cc489ed3a47"
+  },
+  "model_refs_unassigned": [],
+  "step_log_needs_followup": false
+}
