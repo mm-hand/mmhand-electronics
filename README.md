@@ -1,25 +1,25 @@
 # MMHand Electronics v1.5
 
-MMHand 灵巧手电路。此分支以原 `电路设计v9` 为基准；编码器单板统一为 0.80 mm，拼板参考 V10 的分板方式，电路仍来自 V9。
+Electronics for the MMHand dexterous robotic hand. This branch is based on the original V9 electronics design. All three encoder boards are 0.80 mm thick. The combined panel uses V9 circuitry and follows the V10 depanelization approach.
 
-| 板卡 | 原设计 | KiCad 工程 |
+| Board | Original design | KiCad project |
 |---|---|---|
-| 编码器 1 | KiCad · v8d5 | [encoder1](kicad/encoder1/encoder1.kicad_pro) |
-| 编码器 2 | KiCad · v8d5 | [encoder2](kicad/encoder2/encoder2.kicad_pro) |
-| 编码器 3 | KiCad · v8d5 | [encoder3](kicad/encoder3/encoder3.kicad_pro) |
-| 手掌主控板 | KiCad · single-11 | [palm_board](kicad/palm_board/palm_board.kicad_pro) |
-| 电机控制板 | KiCad · motor1 | [motor_control_board](kicad/motor_control_board/motor_control_board.kicad_pro) |
-| 12 V 电机电源板 | KiCad · MOTOR-12V | [power_board](kicad/power_board/power_board.kicad_pro) |
-| 编码器 1 → 2 FPC | PADS / Altium Designer · V12 | [fpc_encoder1_to_encoder2](kicad/fpc_encoder1_to_encoder2/fpc_encoder1_to_encoder2.kicad_pro) |
-| 编码器 2 → 3 FPC | PADS / Altium Designer · V13 | [fpc_encoder2_to_encoder3](kicad/fpc_encoder2_to_encoder3/fpc_encoder2_to_encoder3.kicad_pro) |
-| 编码器 1／2／3 合拼 | V9 单板，V10 的贯穿 V-Cut＋锣槽方式 | [encoder_1_2_3](kicad/encoder_1_2_3/encoder_1_2_3.kicad_pro) · [拼板说明](kicad/encoder_1_2_3/README.md) |
+| Encoder 1 | KiCad · v8d5 | [encoder1](kicad/encoder1/encoder1.kicad_pro) |
+| Encoder 2 | KiCad · v8d5 | [encoder2](kicad/encoder2/encoder2.kicad_pro) |
+| Encoder 3 | KiCad · v8d5 | [encoder3](kicad/encoder3/encoder3.kicad_pro) |
+| Palm controller board | KiCad · single-11 | [palm_board](kicad/palm_board/palm_board.kicad_pro) |
+| Motor control board | KiCad · motor1 | [motor_control_board](kicad/motor_control_board/motor_control_board.kicad_pro) |
+| 12 V motor power board | KiCad · MOTOR-12V | [power_board](kicad/power_board/power_board.kicad_pro) |
+| Encoder 1 → 2 FPC | PADS / Altium Designer · V12 | [fpc_encoder1_to_encoder2](kicad/fpc_encoder1_to_encoder2/fpc_encoder1_to_encoder2.kicad_pro) |
+| Encoder 2 → 3 FPC | PADS / Altium Designer · V13 | [fpc_encoder2_to_encoder3](kicad/fpc_encoder2_to_encoder3/fpc_encoder2_to_encoder3.kicad_pro) |
+| Combined panel for encoders 1, 2, and 3 | V9 boards with V10-style full-length V-scores and routed slots | [encoder_1_2_3](kicad/encoder_1_2_3/encoder_1_2_3.kicad_pro) · [Panelization notes](kicad/encoder_1_2_3/README.md) |
 
-## 目录
+## Repository layout
 
-- [kicad](kicad/) — 设计源工程，建议使用 KiCad 10.0.8。
-- [3d](3d/) — 对应版图的 STEP 查看件；FPC 为展开几何，并非弯折后的装配模型。
-- [production](production/) — 插件导出、物料核对和检查记录。以该目录的状态说明判断制造和装配是否适用。
+- [kicad](kicad/) — KiCad source projects. KiCad 10.0.8 is recommended.
+- [3d](3d/) — STEP models for viewing the board layouts. The FPC models show the flat geometry, not the folded assembly.
+- [production](production/) — Plugin exports, parts verification, and check records. See the [manufacturing and assembly notes](production/README.md) before using these files for production.
 
-FPC 是裸柔性板，端部触点由铜箔制成，不需要 BOM、CPL 或钢网。未核实的装配物料不能凭目录中的候选编号下单。软件 ERC/DRC 通过不等于试产或认证，厂商 CAM 审查和样品验证仍需另行完成。
+The FPCs are bare flex circuits with copper contacts at their ends. They do not require a BOM, a component placement list (CPL), or a stencil. Do not order unverified assembly parts based solely on candidate part numbers listed in the production files. Passing ERC and DRC does not establish pilot-build readiness or certification. Manufacturer CAM review and sample validation are still required.
 
-仓库尚未指定开源许可证；对外发布前应确认设计、第三方库和模型的再分发权限。
+This repository does not currently specify an open-source license. Before publishing, confirm redistribution rights for the designs, third-party libraries, and models.
