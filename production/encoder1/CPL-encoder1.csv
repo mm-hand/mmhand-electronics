@@ -1,6 +1,6 @@
-Designator,Val,Package,Mid X,Mid Y,Rotation,Layer
+﻿Designator,Val,Package,Mid X,Mid Y,Rotation,Layer
 C2,100nF,C2,113.6,-103.4,90.0,top
 C4,100nF,C4,98.03,-100.2,-90.0,top
 D1,BLUE: 3V3 PRESENT,D1,115.1,-100.6,0.0,top
-J4,FH34SRJ-6S-0.5SH(50),FFC-SMD_6P-P0.50_FH34SRJ-6S-0.5SH,108.9,-98.797589,180.0,top
+J4,YXT-ZF70-06B-00(LC),YXT_ZF70_6P_P0.50_Bottom_BackFlip,108.9,-98.737589,180.0,top
 R1,330,R1,114.41,-101.78,180.0,top

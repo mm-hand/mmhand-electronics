@@ -1,0 +1,421 @@
+﻿Project,Reference,Side,Assembly,Value
+encoder1_2_3,C102,top,smt,100nF
+encoder1_2_3,C104,top,smt,100nF
+encoder1_2_3,C202,top,smt,100nF
+encoder1_2_3,C204,top,smt,100nF
+encoder1_2_3,C302,top,smt,100nF
+encoder1_2_3,C304,top,smt,100nF
+encoder1_2_3,C402,top,smt,100nF
+encoder1_2_3,C404,top,smt,100nF
+encoder1_2_3,C502,top,smt,100nF
+encoder1_2_3,C504,top,smt,100nF
+encoder1_2_3,C604,top,smt,100nF
+encoder1_2_3,C704,top,smt,100nF
+encoder1_2_3,C804,top,smt,100nF
+encoder1_2_3,C904,top,smt,100nF
+encoder1_2_3,C1004,top,smt,100nF
+encoder1_2_3,C1104,top,smt,100nF
+encoder1_2_3,C1204,top,smt,100nF
+encoder1_2_3,C1304,top,smt,100nF
+encoder1_2_3,C1404,top,smt,100nF
+encoder1_2_3,C1504,top,smt,100nF
+encoder1_2_3,C1604,top,smt,100nF
+encoder1_2_3,D101,top,smt,BLUE: 3V3 PRESENT
+encoder1_2_3,D201,top,smt,BLUE: 3V3 PRESENT
+encoder1_2_3,D301,top,smt,BLUE: 3V3 PRESENT
+encoder1_2_3,D401,top,smt,BLUE: 3V3 PRESENT
+encoder1_2_3,D501,top,smt,BLUE: 3V3 PRESENT
+encoder1_2_3,D601,top,smt,BLUE: 3V3 PRESENT
+encoder1_2_3,D701,top,smt,BLUE: 3V3 PRESENT
+encoder1_2_3,D801,top,smt,BLUE: 3V3 PRESENT
+encoder1_2_3,D901,top,smt,BLUE: 3V3 PRESENT
+encoder1_2_3,D1001,top,smt,BLUE: 3V3 PRESENT
+encoder1_2_3,D1101,top,smt,BLUE: 3V3 PRESENT
+encoder1_2_3,D1201,top,smt,BLUE: 3V3 PRESENT
+encoder1_2_3,D1301,top,smt,BLUE: 3V3 PRESENT
+encoder1_2_3,D1401,top,smt,BLUE: 3V3 PRESENT
+encoder1_2_3,D1501,top,smt,BLUE: 3V3 PRESENT
+encoder1_2_3,D1601,top,smt,BLUE: 3V3 PRESENT
+encoder1_2_3,FID1,top,tool,Fiducial
+encoder1_2_3,FID2,top,tool,Fiducial
+encoder1_2_3,FID3,top,tool,Fiducial
+encoder1_2_3,J104,top,smt,YXT-ZF70-06B-00(LC)
+encoder1_2_3,J204,top,smt,YXT-ZF70-06B-00(LC)
+encoder1_2_3,J304,top,smt,YXT-ZF70-06B-00(LC)
+encoder1_2_3,J404,top,smt,YXT-ZF70-06B-00(LC)
+encoder1_2_3,J504,top,smt,YXT-ZF70-06B-00(LC)
+encoder1_2_3,J601,top,smt,YXT-ZF70-06B-00(LC)
+encoder1_2_3,J604,top,smt,YXT-ZF70-06B-00(LC)
+encoder1_2_3,J701,top,smt,YXT-ZF70-06B-00(LC)
+encoder1_2_3,J704,top,smt,YXT-ZF70-06B-00(LC)
+encoder1_2_3,J801,top,smt,YXT-ZF70-06B-00(LC)
+encoder1_2_3,J804,top,smt,YXT-ZF70-06B-00(LC)
+encoder1_2_3,J901,top,smt,YXT-ZF70-06B-00(LC)
+encoder1_2_3,J904,top,smt,YXT-ZF70-06B-00(LC)
+encoder1_2_3,J1001,top,smt,YXT-ZF70-06B-00(LC)
+encoder1_2_3,J1004,top,smt,YXT-ZF70-06B-00(LC)
+encoder1_2_3,J1101,top,smt,YXT-ZF70-06B-00(LC)
+encoder1_2_3,J1104,top,smt,YXT-ZF70-06B-00(LC)
+encoder1_2_3,J1201,top,smt,YXT-ZF70-06B-00(LC)
+encoder1_2_3,J1204,top,smt,YXT-ZF70-06B-00(LC)
+encoder1_2_3,J1301,top,smt,YXT-ZF70-06B-00(LC)
+encoder1_2_3,J1304,top,smt,YXT-ZF70-06B-00(LC)
+encoder1_2_3,J1401,top,smt,YXT-ZF70-06B-00(LC)
+encoder1_2_3,J1404,top,smt,YXT-ZF70-06B-00(LC)
+encoder1_2_3,J1501,top,smt,YXT-ZF70-06B-00(LC)
+encoder1_2_3,J1504,top,smt,YXT-ZF70-06B-00(LC)
+encoder1_2_3,J1601,top,smt,YXT-ZF70-06B-00(LC)
+encoder1_2_3,J1604,top,smt,YXT-ZF70-06B-00(LC)
+encoder1_2_3,LOC101,top,mechanical,NPTH 1.2 mm
+encoder1_2_3,LOC102,top,mechanical,NPTH 1.2 mm
+encoder1_2_3,LOC201,top,mechanical,NPTH 1.2 mm
+encoder1_2_3,LOC202,top,mechanical,NPTH 1.2 mm
+encoder1_2_3,LOC301,top,mechanical,NPTH 1.2 mm
+encoder1_2_3,LOC302,top,mechanical,NPTH 1.2 mm
+encoder1_2_3,LOC401,top,mechanical,NPTH 1.2 mm
+encoder1_2_3,LOC402,top,mechanical,NPTH 1.2 mm
+encoder1_2_3,LOC501,top,mechanical,NPTH 1.2 mm
+encoder1_2_3,LOC502,top,mechanical,NPTH 1.2 mm
+encoder1_2_3,LOC601,top,mechanical,NPTH 1.2 mm
+encoder1_2_3,LOC602,top,mechanical,NPTH 1.2 mm
+encoder1_2_3,LOC603,top,mechanical,NPTH 1.2 mm
+encoder1_2_3,LOC604,top,mechanical,NPTH 1.2 mm
+encoder1_2_3,LOC701,top,mechanical,NPTH 1.2 mm
+encoder1_2_3,LOC702,top,mechanical,NPTH 1.2 mm
+encoder1_2_3,LOC703,top,mechanical,NPTH 1.2 mm
+encoder1_2_3,LOC704,top,mechanical,NPTH 1.2 mm
+encoder1_2_3,LOC801,top,mechanical,NPTH 1.2 mm
+encoder1_2_3,LOC802,top,mechanical,NPTH 1.2 mm
+encoder1_2_3,LOC803,top,mechanical,NPTH 1.2 mm
+encoder1_2_3,LOC804,top,mechanical,NPTH 1.2 mm
+encoder1_2_3,LOC901,top,mechanical,NPTH 1.2 mm
+encoder1_2_3,LOC902,top,mechanical,NPTH 1.2 mm
+encoder1_2_3,LOC903,top,mechanical,NPTH 1.2 mm
+encoder1_2_3,LOC904,top,mechanical,NPTH 1.2 mm
+encoder1_2_3,LOC1001,top,mechanical,NPTH 1.2 mm
+encoder1_2_3,LOC1002,top,mechanical,NPTH 1.2 mm
+encoder1_2_3,LOC1003,top,mechanical,NPTH 1.2 mm
+encoder1_2_3,LOC1004,top,mechanical,NPTH 1.2 mm
+encoder1_2_3,LOC1101,top,mechanical,NPTH 1.2 mm
+encoder1_2_3,LOC1102,top,mechanical,NPTH 1.2 mm
+encoder1_2_3,LOC1201,top,mechanical,NPTH 1.2 mm
+encoder1_2_3,LOC1202,top,mechanical,NPTH 1.2 mm
+encoder1_2_3,LOC1301,top,mechanical,NPTH 1.2 mm
+encoder1_2_3,LOC1302,top,mechanical,NPTH 1.2 mm
+encoder1_2_3,LOC1401,top,mechanical,NPTH 1.2 mm
+encoder1_2_3,LOC1402,top,mechanical,NPTH 1.2 mm
+encoder1_2_3,LOC1501,top,mechanical,NPTH 1.2 mm
+encoder1_2_3,LOC1502,top,mechanical,NPTH 1.2 mm
+encoder1_2_3,LOC1601,top,mechanical,NPTH 1.2 mm
+encoder1_2_3,LOC1602,top,mechanical,NPTH 1.2 mm
+encoder1_2_3,MH101,top,mechanical,NPTH 1.6 mm
+encoder1_2_3,MH102,top,mechanical,NPTH 1.6 mm
+encoder1_2_3,MH201,top,mechanical,NPTH 1.6 mm
+encoder1_2_3,MH202,top,mechanical,NPTH 1.6 mm
+encoder1_2_3,MH301,top,mechanical,NPTH 1.6 mm
+encoder1_2_3,MH302,top,mechanical,NPTH 1.6 mm
+encoder1_2_3,MH401,top,mechanical,NPTH 1.6 mm
+encoder1_2_3,MH402,top,mechanical,NPTH 1.6 mm
+encoder1_2_3,MH501,top,mechanical,NPTH 1.6 mm
+encoder1_2_3,MH502,top,mechanical,NPTH 1.6 mm
+encoder1_2_3,MH601,top,mechanical,NPTH 1.6 mm
+encoder1_2_3,MH602,top,mechanical,NPTH 1.6 mm
+encoder1_2_3,MH701,top,mechanical,NPTH 1.6 mm
+encoder1_2_3,MH702,top,mechanical,NPTH 1.6 mm
+encoder1_2_3,MH801,top,mechanical,NPTH 1.6 mm
+encoder1_2_3,MH802,top,mechanical,NPTH 1.6 mm
+encoder1_2_3,MH901,top,mechanical,NPTH 1.6 mm
+encoder1_2_3,MH902,top,mechanical,NPTH 1.6 mm
+encoder1_2_3,MH1001,top,mechanical,NPTH 1.6 mm
+encoder1_2_3,MH1002,top,mechanical,NPTH 1.6 mm
+encoder1_2_3,MH1101,top,mechanical,NPTH 1.6 mm
+encoder1_2_3,MH1102,top,mechanical,NPTH 1.6 mm
+encoder1_2_3,MH1201,top,mechanical,NPTH 1.6 mm
+encoder1_2_3,MH1202,top,mechanical,NPTH 1.6 mm
+encoder1_2_3,MH1301,top,mechanical,NPTH 1.6 mm
+encoder1_2_3,MH1302,top,mechanical,NPTH 1.6 mm
+encoder1_2_3,MH1401,top,mechanical,NPTH 1.6 mm
+encoder1_2_3,MH1402,top,mechanical,NPTH 1.6 mm
+encoder1_2_3,MH1501,top,mechanical,NPTH 1.6 mm
+encoder1_2_3,MH1502,top,mechanical,NPTH 1.6 mm
+encoder1_2_3,MH1601,top,mechanical,NPTH 1.6 mm
+encoder1_2_3,MH1602,top,mechanical,NPTH 1.6 mm
+encoder1_2_3,R101,top,smt,330
+encoder1_2_3,R201,top,smt,330
+encoder1_2_3,R301,top,smt,330
+encoder1_2_3,R401,top,smt,330
+encoder1_2_3,R501,top,smt,330
+encoder1_2_3,R601,top,smt,330
+encoder1_2_3,R701,top,smt,330
+encoder1_2_3,R801,top,smt,330
+encoder1_2_3,R901,top,smt,330
+encoder1_2_3,R1001,top,smt,330
+encoder1_2_3,R1101,top,smt,330
+encoder1_2_3,R1201,top,smt,330
+encoder1_2_3,R1301,top,smt,330
+encoder1_2_3,R1401,top,smt,330
+encoder1_2_3,R1501,top,smt,330
+encoder1_2_3,R1601,top,smt,330
+encoder1_2_3,TOOL1,top,tool,NPTH
+encoder1_2_3,TOOL2,top,tool,NPTH
+encoder1_2_3,TOOL3,top,tool,NPTH
+encoder1_2_3,TOOL4,top,tool,NPTH
+encoder1_2_3,U101,top,customer,AS5047P-ATSM
+encoder1_2_3,U104,top,customer,AS5047P-ATSM
+encoder1_2_3,U201,top,customer,AS5047P-ATSM
+encoder1_2_3,U204,top,customer,AS5047P-ATSM
+encoder1_2_3,U301,top,customer,AS5047P-ATSM
+encoder1_2_3,U304,top,customer,AS5047P-ATSM
+encoder1_2_3,U401,top,customer,AS5047P-ATSM
+encoder1_2_3,U404,top,customer,AS5047P-ATSM
+encoder1_2_3,U501,top,customer,AS5047P-ATSM
+encoder1_2_3,U504,top,customer,AS5047P-ATSM
+encoder1_2_3,U604,top,customer,AS5047P-ATSM
+encoder1_2_3,U704,top,customer,AS5047P-ATSM
+encoder1_2_3,U804,top,customer,AS5047P-ATSM
+encoder1_2_3,U904,top,customer,AS5047P-ATSM
+encoder1_2_3,U1004,top,customer,AS5047P-ATSM
+encoder1_2_3,U1104,bottom,rear,AS5047P-ATSM
+encoder1_2_3,U1204,bottom,rear,AS5047P-ATSM
+encoder1_2_3,U1304,bottom,rear,AS5047P-ATSM
+encoder1_2_3,U1404,bottom,rear,AS5047P-ATSM
+encoder1_2_3,U1504,bottom,rear,AS5047P-ATSM
+encoder1_2_3,U1604,bottom,rear,AS5047P-ATSM
+encoder1,C2,top,smt,100nF
+encoder1,C4,top,smt,100nF
+encoder1,D1,top,smt,BLUE: 3V3 PRESENT
+encoder1,J4,top,smt,YXT-ZF70-06B-00(LC)
+encoder1,LOC1,top,mechanical,NPTH 1.2 mm
+encoder1,LOC2,top,mechanical,NPTH 1.2 mm
+encoder1,MH1,top,mechanical,NPTH 1.6 mm
+encoder1,MH2,top,mechanical,NPTH 1.6 mm
+encoder1,R1,top,smt,330
+encoder1,U1,top,customer,AS5047P-ATSM
+encoder1,U4,top,customer,AS5047P-ATSM
+encoder2,C4,top,smt,100nF
+encoder2,D1,top,smt,BLUE: 3V3 PRESENT
+encoder2,J1,top,smt,YXT-ZF70-06B-00(LC)
+encoder2,J4,top,smt,YXT-ZF70-06B-00(LC)
+encoder2,LOC1,top,mechanical,NPTH 1.2 mm
+encoder2,LOC2,top,mechanical,NPTH 1.2 mm
+encoder2,LOC3,top,mechanical,NPTH 1.2 mm
+encoder2,LOC4,top,mechanical,NPTH 1.2 mm
+encoder2,MH1,top,mechanical,NPTH 1.6 mm
+encoder2,MH2,top,mechanical,NPTH 1.6 mm
+encoder2,R1,top,smt,330
+encoder2,U4,top,customer,AS5047P-ATSM
+encoder3,C4,top,smt,100nF
+encoder3,D1,top,smt,BLUE: 3V3 PRESENT
+encoder3,J1,top,smt,YXT-ZF70-06B-00(LC)
+encoder3,J4,top,smt,YXT-ZF70-06B-00(LC)
+encoder3,LOC1,top,mechanical,NPTH 1.2 mm
+encoder3,LOC2,top,mechanical,NPTH 1.2 mm
+encoder3,MH1,top,mechanical,NPTH 1.6 mm
+encoder3,MH2,top,mechanical,NPTH 1.6 mm
+encoder3,R1,top,smt,330
+encoder3,U4,bottom,rear,AS5047P-ATSM
+fpc_encoder1_to_encoder2,J1,top,contact,encoder1.J4 front fingers
+fpc_encoder1_to_encoder2,J2,top,contact,encoder2.J4 front fingers
+fpc_encoder1_to_encoder2,LOC1,top,mechanical,NPTH 1.2
+fpc_encoder1_to_encoder2,LOC2,top,mechanical,NPTH 1.2
+fpc_encoder1_to_encoder2,LOC3,top,mechanical,NPTH 1.2
+fpc_encoder1_to_encoder2,LOC4,top,mechanical,NPTH 1.2
+fpc_encoder2_to_encoder3,J1,bottom,contact,encoder3.J4 back fingers
+fpc_encoder2_to_encoder3,J2,top,contact,encoder2.J1 front fingers
+fpc_encoder2_to_encoder3,LOC1,top,mechanical,NPTH 1.2
+fpc_encoder2_to_encoder3,LOC2,top,mechanical,NPTH 1.2
+fpc_encoder2_to_encoder3,LOC3,top,mechanical,NPTH 1.2
+fpc_encoder2_to_encoder3,LOC4,top,mechanical,NPTH 1.2
+palm board,C2,top,smt,100nF
+palm board,C10,top,smt,10uF
+palm board,C11,top,smt,10uF
+palm board,C12,top,smt,0.1uF
+palm board,C13,top,smt,0.1uF
+palm board,C14,top,smt,22nF
+palm board,C19,top,smt,47uF
+palm board,C20,top,smt,47uF
+palm board,C21,top,smt,0.1uF
+palm board,C30,top,smt,100nF
+palm board,C31,top,smt,100nF
+palm board,CN1,top,tht,XT30PW(2+2)-M.G.B
+palm board,D2,top,smt,SMCJ18A
+palm board,J1,top,mechanical,M2 mounting clearance 2.5mm
+palm board,J2,top,mechanical,M2 mounting clearance 2.5mm
+palm board,J3,top,mechanical,M2 mounting clearance 2.5mm
+palm board,J4,top,mechanical,M2 mounting clearance 2.5mm
+palm board,L2,top,smt,6.8uH
+palm board,R1,top,smt,51
+palm board,R2,top,smt,10K
+palm board,R3,top,smt,120Ω
+palm board,R8,top,smt,180K
+palm board,R9,top,smt,43K
+palm board,R12,top,smt,200k
+palm board,R15,top,smt,31.6k
+palm board,R16,top,smt,10.2k
+palm board,R18,top,smt,10K
+palm board,R19,top,smt,10K
+palm board,R30,top,smt,100k
+palm board,R31,top,smt,100k
+palm board,SPI-OP1,top,smt,74HC138
+palm board,SPI-OP2,top,smt,74HC138
+palm board,SPI-P1,top,smt,DF53-8S-0.6H
+palm board,SPI-P2,top,smt,DF53-8S-0.6H
+palm board,SPI-P3,top,smt,DF53-8S-0.6H
+palm board,SPI-P4,top,smt,DF53-8S-0.6H
+palm board,SPI-P5,top,smt,DF53-8S-0.6H
+palm board,U1,top,tht,BX-PM2.54-1-15PY
+palm board,U2,top,tht,BX-PM2.54-1-15PY
+palm board,U4,top,smt,SCT2432STER
+palm board,U28,top,smt,SN65HVD230
+palm board,U30,top,smt,TMUX1208PWR
+palm board,U31,top,smt,TMUX1208PWR
+palm board,USPI-P1,top,smt,YXT-ZF70-06B-00(LC)
+palm board,USPI-P2,top,smt,YXT-ZF70-06B-00(LC)
+palm board,USPI-P3,top,smt,YXT-ZF70-06B-00(LC)
+palm board,USPI-P4,top,smt,YXT-ZF70-06B-00(LC)
+palm board,USPI-P5,top,smt,YXT-ZF70-06B-00(LC)
+motor control board,C2,top,smt,104
+motor control board,C3,top,smt,104
+motor control board,C4,top,smt,10uF
+motor control board,C5,top,smt,104
+motor control board,C6,top,smt,104
+motor control board,C7,top,smt,10uF
+motor control board,C8,top,smt,0.1uF
+motor control board,C9,top,smt,4.7uF
+motor control board,C10,top,smt,0.1uF
+motor control board,C11,top,smt,22nF
+motor control board,C12,top,smt,10uF
+motor control board,C13,top,smt,4.7uf
+motor control board,C14,top,smt,104
+motor control board,C15,top,smt,104
+motor control board,C16,top,smt,47uF
+motor control board,C17,top,smt,47uF
+motor control board,C18,top,smt,6.8pF
+motor control board,C19,top,smt,0.1uF
+motor control board,C20,top,smt,104
+motor control board,C21,top,smt,104
+motor control board,C22,top,smt,100nF
+motor control board,C23,top,smt,22uF/35V
+motor control board,C24,top,smt,22uF/35V
+motor control board,C25,top,smt,100nF
+motor control board,C26,top,smt,100nF
+motor control board,C27,top,smt,22uF/35V
+motor control board,C31,top,smt,100nF
+motor control board,C32,top,smt,1uF
+motor control board,C33,top,smt,100nF
+motor control board,C34,top,smt,1uF
+motor control board,C35,top,smt,100nF
+motor control board,C36,top,smt,1uF
+motor control board,D1,top,smt,SMCJ18A
+motor control board,D2,top,smt,PRTR5V0U2X
+motor control board,H1,top,tht,~
+motor control board,H2,top,tht,~
+motor control board,J2,top,mechanical,Conn_01x01_Pin
+motor control board,J3,top,mechanical,Conn_01x01_Pin
+motor control board,J4,top,mechanical,Conn_01x01_Pin
+motor control board,J5,top,mechanical,Conn_01x01_Pin
+motor control board,J10,top,tht,XT30PW(2+2)-M.G.B
+motor control board,J11,top,tht,XT30PW-M
+motor control board,J12,top,smt,SM08B-SRSS-TB(LF)(SN)
+motor control board,L1,top,smt,2.2uH
+motor control board,L2,top,smt,6.8uH
+motor control board,Q1,top,smt,UMWS8550
+motor control board,Q2,top,smt,UMWS8550
+motor control board,Q3,top,smt,UMWS8550
+motor control board,Q4,top,smt,UMWS8550
+motor control board,R1,top,smt,10K
+motor control board,R2,top,smt,10K
+motor control board,R3,top,smt,10K
+motor control board,R4,top,smt,10K
+motor control board,R5,top,smt,10K
+motor control board,R6,top,smt,10K
+motor control board,R7,top,smt,10K
+motor control board,R8,top,smt,10K
+motor control board,R9,top,smt,20K
+motor control board,R10,top,smt,20K
+motor control board,R11,top,smt,180K
+motor control board,R12,top,smt,43K
+motor control board,R13,top,smt,200k
+motor control board,R14,top,smt,5.1k
+motor control board,R15,top,smt,5.1k
+motor control board,R16,top,smt,10K
+motor control board,R17,top,smt,10K
+motor control board,R18,top,smt,10K
+motor control board,R19,top,smt,10K
+motor control board,R20,top,smt,453k
+motor control board,R21,top,smt,100k
+motor control board,R22,top,smt,1M
+motor control board,R23,top,smt,10K
+motor control board,R24,top,smt,10K
+motor control board,R25,top,smt,10K
+motor control board,R26,top,smt,10K
+motor control board,R27,top,smt,20K
+motor control board,R28,top,smt,20K
+motor control board,R29,top,smt,53.6k
+motor control board,R30,top,smt,10.2k
+motor control board,R36,top,smt,120Ω
+motor control board,U1,top,smt,SN74LVC1G126DCKR
+motor control board,U2,top,smt,SN74LVC1G126DCKR
+motor control board,U3,top,smt,TYPE-C-31-M-12
+motor control board,U4,top,smt,SN74LVC1G125DCKR
+motor control board,U5,top,smt,SN74LVC1G125DCKR
+motor control board,U6,top,smt,SCT2432STER
+motor control board,U7,top,smt,TLV62568DBV
+motor control board,U8,top,smt,SN74LVC1G126DCKR
+motor control board,U9,top,smt,SN74LVC1G126DCKR
+motor control board,U10,top,smt,SN74LVC1G125DCKR
+motor control board,U11,top,smt,SN74LVC1G125DCKR
+motor control board,U12,top,smt,SN65HVD230
+motor control board,U30,top,smt,TPD6S300RUKR
+motor control board,U31,top,smt,TPD6S300RUKR
+motor control board,U32,top,smt,TPD6S300RUKR
+power board,C1,top,smt,0.1uF
+power board,C2,top,smt,0.1uF
+power board,C3,top,tht,1500uF/35V
+power board,C4,top,tht,1500uF/35V
+power board,C5,top,smt,0.1uF
+power board,C6,top,smt,0.1uF
+power board,C7,top,smt,0.1uF
+power board,C8,top,smt,0.1uF
+power board,C9,top,smt,0.1uF
+power board,C10,top,smt,0.1uF
+power board,C11,top,smt,0.1uF
+power board,C12,top,smt,47uF/35V
+power board,C13,top,smt,47uF/35V
+power board,C14,top,smt,47uF/35V
+power board,C15,top,smt,47uF/35V
+power board,C16,top,tht,1500uF/35V
+power board,C17,top,smt,47uF/35V
+power board,C18,top,smt,47uF/35V
+power board,C19,top,smt,47uF/35V
+power board,CN1,top,tht,5264-3P ZZMS
+power board,CN2,top,tht,5264-3P ZZMS
+power board,CN3,top,tht,5264-3P ZZMS
+power board,CN5,top,tht,5264-3P ZZMS
+power board,CN6,top,tht,5264-3P ZZMS
+power board,CN7,top,tht,5264-3P ZZMS
+power board,CN9,top,tht,5264-3P ZZMS
+power board,CN10,top,tht,5264-3P ZZMS
+power board,CN11,top,tht,5264-3P ZZMS
+power board,CN12,top,tht,5264-3P ZZMS
+power board,CN13,top,tht,5264-3P ZZMS
+power board,CN15,top,tht,5264-3P ZZMS
+power board,CN17,top,tht,5264-3P ZZMS
+power board,CN18,top,tht,5264-3P ZZMS
+power board,CN19,top,tht,5264-3P ZZMS
+power board,CN20,top,tht,5264-3P ZZMS
+power board,CN21,top,tht,5264-3P ZZMS
+power board,CN22,top,tht,5264-3P ZZMS
+power board,D1,top,smt,SMCJ18A
+power board,J1,top,mechanical,Mounting hole 2.5mm
+power board,J2,top,mechanical,Mounting hole 2.5mm
+power board,J3,top,mechanical,Mounting hole 2.5mm
+power board,J4,top,mechanical,Mounting hole 2.5mm
+power board,J7,top,tht,XT30PW-F
+power board,J8,top,smt,SM08B-SRSS-TB(LF)(SN)
+power board,J9,top,tht,XT30PW-F
+power board,Q1,top,smt,HSBA6074
+power board,R6,top,smt,100k
+power board,R7,top,smt,10
+power board,U1,top,tht,XT60PW-M
+power board,U2,top,smt,LM74700QDBVRQ1

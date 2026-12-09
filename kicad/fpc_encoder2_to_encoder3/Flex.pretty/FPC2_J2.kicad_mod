@@ -7,7 +7,7 @@
 		(at 0 0 0)
 		(layer "F.SilkS")
 		(hide yes)
-		(uuid "fe102b50-a796-465c-ba25-8ce8b6a6ce22")
+		(uuid "81fd0fb1-3fde-4395-8aa5-5fde8167f321")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -18,7 +18,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "0272be9a-fb2e-4937-98d0-bd4bb422f2f3")
+		(uuid "069d7083-bd3f-4fc2-ab7c-7449c7268e18")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -29,7 +29,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "4ca27469-2a6f-4f9a-a75f-2b6aec3fa918")
+		(uuid "3ec73122-903b-4477-8084-9343eed69760")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -40,7 +40,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "2a6461d5-6f77-4db4-a727-1994bb4448d0")
+		(uuid "e92fa342-2ca8-48b7-86cb-d0c6d6eedab1")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -55,6 +55,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -66,6 +67,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -112,49 +114,49 @@
 		(uuid "d8e74ed9-1093-4840-89be-cbe5fcb4079d")
 	)
 	(pad "1" smd rect
-		(at -1.25 1.049999)
-		(size 0.3 1.9)
-		(layers "F.Cu" "F.Mask")
+		(at 1.25 1.1)
+		(size 0.3 1.8)
+		(layers "F.Cu")
 		(solder_mask_margin 0.025)
 		(thermal_bridge_angle 45)
 		(uuid "e35ea0d2-8bcc-4cab-8593-87ac516fd17f")
 	)
 	(pad "2" smd rect
-		(at -0.75 1.049999)
-		(size 0.3 1.9)
-		(layers "F.Cu" "F.Mask")
+		(at 0.75 1.1)
+		(size 0.3 1.8)
+		(layers "F.Cu")
 		(solder_mask_margin 0.025)
 		(thermal_bridge_angle 45)
 		(uuid "676ad77c-c155-4568-b264-291a7c0df868")
 	)
 	(pad "3" smd rect
-		(at -0.25 1.049999)
-		(size 0.3 1.9)
-		(layers "F.Cu" "F.Mask")
+		(at 0.25 1.1)
+		(size 0.3 1.8)
+		(layers "F.Cu")
 		(solder_mask_margin 0.025)
 		(thermal_bridge_angle 45)
 		(uuid "a88eb857-dac3-42dd-8c95-f0d83db0f8f0")
 	)
 	(pad "4" smd rect
-		(at 0.25 1.049999)
-		(size 0.3 1.9)
-		(layers "F.Cu" "F.Mask")
+		(at -0.25 1.1)
+		(size 0.3 1.8)
+		(layers "F.Cu")
 		(solder_mask_margin 0.025)
 		(thermal_bridge_angle 45)
 		(uuid "2793b662-0875-40cc-86a1-16650b8704b9")
 	)
 	(pad "5" smd rect
-		(at 0.75 1.049999)
-		(size 0.3 1.9)
-		(layers "F.Cu" "F.Mask")
+		(at -0.75 1.1)
+		(size 0.3 1.8)
+		(layers "F.Cu")
 		(solder_mask_margin 0.025)
 		(thermal_bridge_angle 45)
 		(uuid "e3df7324-b37f-4f8f-9c05-0854a776d725")
 	)
 	(pad "6" smd rect
-		(at 1.25 1.049999)
-		(size 0.3 1.9)
-		(layers "F.Cu" "F.Mask")
+		(at -1.25 1.1)
+		(size 0.3 1.8)
+		(layers "F.Cu")
 		(solder_mask_margin 0.025)
 		(thermal_bridge_angle 45)
 		(uuid "903babfa-bc0b-4dfb-97fd-1429a8e53819")

@@ -23373,7 +23373,7 @@
         (justify right)
       )
     )
-    (property "Value" "FH34SRJ-6S-0.5SH(50)"
+    (property "Value" "YXT-ZF70-06B-00(LC)"
       (at 332.74 174.53 0)
       (show_name no)
       (do_not_autoplace no)
@@ -23384,7 +23384,7 @@
         (justify right)
       )
     )
-    (property "Footprint" "MMHand_local:FFC-SMD_6P-P0.50_FH34SRJ-6S-0.5SH"
+    (property "Footprint" "MMHand_local:YXT_ZF70_6P_P0.50_Bottom_BackFlip"
       (at 332.74 182.88 0)
       (hide yes)
       (show_name no)
@@ -23396,7 +23396,7 @@
         (hide yes)
       )
     )
-    (property "Datasheet" "https://www.hirose.com/en/product/p/CL0580-1236-1-50"
+    (property "Datasheet" "https://jlcpcb.com/partdetail/C5361242"
       (at 332.74 182.88 0)
       (hide yes)
       (show_name no)
@@ -23504,7 +23504,7 @@
         (hide yes)
       )
     )
-    (property "LCSC Part Name" "C224194"
+    (property "LCSC Part Name" "C5361242"
       (at 332.74 182.88 0)
       (hide yes)
       (show_name no)
@@ -23516,7 +23516,7 @@
         (hide yes)
       )
     )
-    (property "MANUFACTURER PART" "FH34SRJ-6S-0.5SH(50)"
+    (property "MANUFACTURER PART" "YXT-ZF70-06B-00(LC)"
       (at 332.74 182.88 0)
       (hide yes)
       (show_name no)
@@ -23528,7 +23528,7 @@
         (hide yes)
       )
     )
-    (property "Manufacturer" "Hirose"
+    (property "Manufacturer" "YXT"
       (at 332.74 182.88 0)
       (hide yes)
       (show_name no)
@@ -23540,7 +23540,7 @@
         (hide yes)
       )
     )
-    (property "Manufacturer Part" "FH34SRJ-6S-0.5SH(50)"
+    (property "Manufacturer Part" "YXT-ZF70-06B-00(LC)"
       (at 332.74 182.88 0)
       (hide yes)
       (show_name no)
@@ -23648,7 +23648,7 @@
         (hide yes)
       )
     )
-    (property "SUPPLIER PART" "C224194"
+    (property "SUPPLIER PART" "C5361242"
       (at 332.74 182.88 0)
       (hide yes)
       (show_name no)
@@ -23696,7 +23696,7 @@
         (hide yes)
       )
     )
-    (property "Supplier Part" "C224194"
+    (property "Supplier Part" "C5361242"
       (at 332.74 182.88 0)
       (hide yes)
       (show_name no)
@@ -23770,7 +23770,7 @@
         )
       )
     )
-    (property "LCSC" "C224194"
+    (property "LCSC" "C5361242"
       (at -40.64 24.13 0)
       (effects
         (font
@@ -23785,7 +23785,7 @@
     (pin "8"
       (uuid "1c857559-4f79-4464-8690-45bc30cda619")
     )
-    (property "SUPPLIERPART" "C224194"
+    (property "SUPPLIERPART" "C5361242"
       (at -40.64 24.13 0)
       (effects
         (font
@@ -23794,7 +23794,7 @@
         (hide yes)
       )
     )
-    (property "MANUFACTURERPART" "FH34SRJ-6S-0.5SH(50)"
+    (property "MANUFACTURERPART" "YXT-ZF70-06B-00(LC)"
       (at -40.64 24.13 0)
       (effects
         (font
@@ -23803,7 +23803,7 @@
         (hide yes)
       )
     )
-    (property "MANUFACTURER" "Hirose"
+    (property "MANUFACTURER" "YXT"
       (at -40.64 24.13 0)
       (effects
         (font
@@ -23812,7 +23812,7 @@
         (hide yes)
       )
     )
-    (property "LCSC Part" "C224194"
+    (property "LCSC Part" "C5361242"
       (at 16.51 -2.54 0)
       (effects
         (font
@@ -23821,7 +23821,7 @@
         (hide yes)
       )
     )
-    (property "MPN" "FH34SRJ-6S-0.5SH(50)"
+    (property "MPN" "YXT-ZF70-06B-00(LC)"
       (at 16.51 -2.54 0)
       (effects
         (font
@@ -23830,7 +23830,7 @@
         (hide yes)
       )
     )
-    (property "LCSC Part #" "C224194"
+    (property "LCSC Part #" "C5361242"
       (at 0 0 0)
       (effects
         (font
@@ -23864,7 +23864,7 @@
         (justify right)
       )
     )
-    (property "Value" "FH34SRJ-6S-0.5SH(50)"
+    (property "Value" "YXT-ZF70-06B-00(LC)"
       (at 289.56 174.53 0)
       (show_name no)
       (do_not_autoplace no)
@@ -23875,7 +23875,7 @@
         (justify right)
       )
     )
-    (property "Footprint" "MMHand_local:FFC-SMD_6P-P0.50_FH34SRJ-6S-0.5SH"
+    (property "Footprint" "MMHand_local:YXT_ZF70_6P_P0.50_Bottom_BackFlip"
       (at 289.56 182.88 0)
       (hide yes)
       (show_name no)
@@ -23887,7 +23887,7 @@
         (hide yes)
       )
     )
-    (property "Datasheet" "https://www.hirose.com/en/product/p/CL0580-1236-1-50"
+    (property "Datasheet" "https://jlcpcb.com/partdetail/C5361242"
       (at 289.56 182.88 0)
       (hide yes)
       (show_name no)
@@ -23995,7 +23995,7 @@
         (hide yes)
       )
     )
-    (property "LCSC Part Name" "C224194"
+    (property "LCSC Part Name" "C5361242"
       (at 289.56 182.88 0)
       (hide yes)
       (show_name no)
@@ -24007,7 +24007,7 @@
         (hide yes)
       )
     )
-    (property "MANUFACTURER PART" "FH34SRJ-6S-0.5SH(50)"
+    (property "MANUFACTURER PART" "YXT-ZF70-06B-00(LC)"
       (at 289.56 182.88 0)
       (hide yes)
       (show_name no)
@@ -24019,7 +24019,7 @@
         (hide yes)
       )
     )
-    (property "Manufacturer" "Hirose"
+    (property "Manufacturer" "YXT"
       (at 289.56 182.88 0)
       (hide yes)
       (show_name no)
@@ -24031,7 +24031,7 @@
         (hide yes)
       )
     )
-    (property "Manufacturer Part" "FH34SRJ-6S-0.5SH(50)"
+    (property "Manufacturer Part" "YXT-ZF70-06B-00(LC)"
       (at 289.56 182.88 0)
       (hide yes)
       (show_name no)
@@ -24139,7 +24139,7 @@
         (hide yes)
       )
     )
-    (property "SUPPLIER PART" "C224194"
+    (property "SUPPLIER PART" "C5361242"
       (at 289.56 182.88 0)
       (hide yes)
       (show_name no)
@@ -24187,7 +24187,7 @@
         (hide yes)
       )
     )
-    (property "Supplier Part" "C224194"
+    (property "Supplier Part" "C5361242"
       (at 289.56 182.88 0)
       (hide yes)
       (show_name no)
@@ -24261,7 +24261,7 @@
         )
       )
     )
-    (property "LCSC" "C224194"
+    (property "LCSC" "C5361242"
       (at -45.72 24.13 0)
       (effects
         (font
@@ -24276,7 +24276,7 @@
     (pin "8"
       (uuid "b54333e5-47ab-45eb-9e86-6abd59763acc")
     )
-    (property "SUPPLIERPART" "C224194"
+    (property "SUPPLIERPART" "C5361242"
       (at -45.72 24.13 0)
       (effects
         (font
@@ -24285,7 +24285,7 @@
         (hide yes)
       )
     )
-    (property "MANUFACTURERPART" "FH34SRJ-6S-0.5SH(50)"
+    (property "MANUFACTURERPART" "YXT-ZF70-06B-00(LC)"
       (at -45.72 24.13 0)
       (effects
         (font
@@ -24294,7 +24294,7 @@
         (hide yes)
       )
     )
-    (property "MANUFACTURER" "Hirose"
+    (property "MANUFACTURER" "YXT"
       (at -45.72 24.13 0)
       (effects
         (font
@@ -24303,7 +24303,7 @@
         (hide yes)
       )
     )
-    (property "LCSC Part" "C224194"
+    (property "LCSC Part" "C5361242"
       (at 11.43 -2.54 0)
       (effects
         (font
@@ -24312,7 +24312,7 @@
         (hide yes)
       )
     )
-    (property "MPN" "FH34SRJ-6S-0.5SH(50)"
+    (property "MPN" "YXT-ZF70-06B-00(LC)"
       (at 11.43 -2.54 0)
       (effects
         (font
@@ -24321,7 +24321,7 @@
         (hide yes)
       )
     )
-    (property "LCSC Part #" "C224194"
+    (property "LCSC Part #" "C5361242"
       (at 0 0 0)
       (effects
         (font
@@ -24355,7 +24355,7 @@
         (justify right)
       )
     )
-    (property "Value" "FH34SRJ-6S-0.5SH(50)"
+    (property "Value" "YXT-ZF70-06B-00(LC)"
       (at 246.38 174.53 0)
       (show_name no)
       (do_not_autoplace no)
@@ -24366,7 +24366,7 @@
         (justify right)
       )
     )
-    (property "Footprint" "MMHand_local:FFC-SMD_6P-P0.50_FH34SRJ-6S-0.5SH"
+    (property "Footprint" "MMHand_local:YXT_ZF70_6P_P0.50_Bottom_BackFlip"
       (at 246.38 182.88 0)
       (hide yes)
       (show_name no)
@@ -24378,7 +24378,7 @@
         (hide yes)
       )
     )
-    (property "Datasheet" "https://www.hirose.com/en/product/p/CL0580-1236-1-50"
+    (property "Datasheet" "https://jlcpcb.com/partdetail/C5361242"
       (at 246.38 182.88 0)
       (hide yes)
       (show_name no)
@@ -24486,7 +24486,7 @@
         (hide yes)
       )
     )
-    (property "LCSC Part Name" "C224194"
+    (property "LCSC Part Name" "C5361242"
       (at 246.38 182.88 0)
       (hide yes)
       (show_name no)
@@ -24498,7 +24498,7 @@
         (hide yes)
       )
     )
-    (property "MANUFACTURER PART" "FH34SRJ-6S-0.5SH(50)"
+    (property "MANUFACTURER PART" "YXT-ZF70-06B-00(LC)"
       (at 246.38 182.88 0)
       (hide yes)
       (show_name no)
@@ -24510,7 +24510,7 @@
         (hide yes)
       )
     )
-    (property "Manufacturer" "Hirose"
+    (property "Manufacturer" "YXT"
       (at 246.38 182.88 0)
       (hide yes)
       (show_name no)
@@ -24522,7 +24522,7 @@
         (hide yes)
       )
     )
-    (property "Manufacturer Part" "FH34SRJ-6S-0.5SH(50)"
+    (property "Manufacturer Part" "YXT-ZF70-06B-00(LC)"
       (at 246.38 182.88 0)
       (hide yes)
       (show_name no)
@@ -24630,7 +24630,7 @@
         (hide yes)
       )
     )
-    (property "SUPPLIER PART" "C224194"
+    (property "SUPPLIER PART" "C5361242"
       (at 246.38 182.88 0)
       (hide yes)
       (show_name no)
@@ -24678,7 +24678,7 @@
         (hide yes)
       )
     )
-    (property "Supplier Part" "C224194"
+    (property "Supplier Part" "C5361242"
       (at 246.38 182.88 0)
       (hide yes)
       (show_name no)
@@ -24752,7 +24752,7 @@
         )
       )
     )
-    (property "LCSC" "C224194"
+    (property "LCSC" "C5361242"
       (at -50.8 24.13 0)
       (effects
         (font
@@ -24767,7 +24767,7 @@
     (pin "8"
       (uuid "fd5ed709-21ee-4578-b6f1-c663e0f68f57")
     )
-    (property "SUPPLIERPART" "C224194"
+    (property "SUPPLIERPART" "C5361242"
       (at -50.8 24.13 0)
       (effects
         (font
@@ -24776,7 +24776,7 @@
         (hide yes)
       )
     )
-    (property "MANUFACTURERPART" "FH34SRJ-6S-0.5SH(50)"
+    (property "MANUFACTURERPART" "YXT-ZF70-06B-00(LC)"
       (at -50.8 24.13 0)
       (effects
         (font
@@ -24785,7 +24785,7 @@
         (hide yes)
       )
     )
-    (property "MANUFACTURER" "Hirose"
+    (property "MANUFACTURER" "YXT"
       (at -50.8 24.13 0)
       (effects
         (font
@@ -24794,7 +24794,7 @@
         (hide yes)
       )
     )
-    (property "LCSC Part" "C224194"
+    (property "LCSC Part" "C5361242"
       (at 6.35 -2.54 0)
       (effects
         (font
@@ -24803,7 +24803,7 @@
         (hide yes)
       )
     )
-    (property "MPN" "FH34SRJ-6S-0.5SH(50)"
+    (property "MPN" "YXT-ZF70-06B-00(LC)"
       (at 6.35 -2.54 0)
       (effects
         (font
@@ -24812,7 +24812,7 @@
         (hide yes)
       )
     )
-    (property "LCSC Part #" "C224194"
+    (property "LCSC Part #" "C5361242"
       (at 0 0 0)
       (effects
         (font
@@ -24846,7 +24846,7 @@
         (justify right)
       )
     )
-    (property "Value" "FH34SRJ-6S-0.5SH(50)"
+    (property "Value" "YXT-ZF70-06B-00(LC)"
       (at 267.97 205.01 0)
       (show_name no)
       (do_not_autoplace no)
@@ -24857,7 +24857,7 @@
         (justify right)
       )
     )
-    (property "Footprint" "MMHand_local:FFC-SMD_6P-P0.50_FH34SRJ-6S-0.5SH"
+    (property "Footprint" "MMHand_local:YXT_ZF70_6P_P0.50_Bottom_BackFlip"
       (at 267.97 213.36 0)
       (hide yes)
       (show_name no)
@@ -24869,7 +24869,7 @@
         (hide yes)
       )
     )
-    (property "Datasheet" "https://www.hirose.com/en/product/p/CL0580-1236-1-50"
+    (property "Datasheet" "https://jlcpcb.com/partdetail/C5361242"
       (at 267.97 213.36 0)
       (hide yes)
       (show_name no)
@@ -24977,7 +24977,7 @@
         (hide yes)
       )
     )
-    (property "LCSC Part Name" "C224194"
+    (property "LCSC Part Name" "C5361242"
       (at 267.97 213.36 0)
       (hide yes)
       (show_name no)
@@ -24989,7 +24989,7 @@
         (hide yes)
       )
     )
-    (property "MANUFACTURER PART" "FH34SRJ-6S-0.5SH(50)"
+    (property "MANUFACTURER PART" "YXT-ZF70-06B-00(LC)"
       (at 267.97 213.36 0)
       (hide yes)
       (show_name no)
@@ -25001,7 +25001,7 @@
         (hide yes)
       )
     )
-    (property "Manufacturer" "Hirose"
+    (property "Manufacturer" "YXT"
       (at 267.97 213.36 0)
       (hide yes)
       (show_name no)
@@ -25013,7 +25013,7 @@
         (hide yes)
       )
     )
-    (property "Manufacturer Part" "FH34SRJ-6S-0.5SH(50)"
+    (property "Manufacturer Part" "YXT-ZF70-06B-00(LC)"
       (at 267.97 213.36 0)
       (hide yes)
       (show_name no)
@@ -25121,7 +25121,7 @@
         (hide yes)
       )
     )
-    (property "SUPPLIER PART" "C224194"
+    (property "SUPPLIER PART" "C5361242"
       (at 267.97 213.36 0)
       (hide yes)
       (show_name no)
@@ -25169,7 +25169,7 @@
         (hide yes)
       )
     )
-    (property "Supplier Part" "C224194"
+    (property "Supplier Part" "C5361242"
       (at 267.97 213.36 0)
       (hide yes)
       (show_name no)
@@ -25243,7 +25243,7 @@
         )
       )
     )
-    (property "LCSC" "C224194"
+    (property "LCSC" "C5361242"
       (at -48.26 26.67 0)
       (effects
         (font
@@ -25258,7 +25258,7 @@
     (pin "8"
       (uuid "6d0e7ec3-a190-4ade-981d-e1d2119667fe")
     )
-    (property "SUPPLIERPART" "C224194"
+    (property "SUPPLIERPART" "C5361242"
       (at -48.26 26.67 0)
       (effects
         (font
@@ -25267,7 +25267,7 @@
         (hide yes)
       )
     )
-    (property "MANUFACTURERPART" "FH34SRJ-6S-0.5SH(50)"
+    (property "MANUFACTURERPART" "YXT-ZF70-06B-00(LC)"
       (at -48.26 26.67 0)
       (effects
         (font
@@ -25276,7 +25276,7 @@
         (hide yes)
       )
     )
-    (property "MANUFACTURER" "Hirose"
+    (property "MANUFACTURER" "YXT"
       (at -48.26 26.67 0)
       (effects
         (font
@@ -25285,7 +25285,7 @@
         (hide yes)
       )
     )
-    (property "LCSC Part" "C224194"
+    (property "LCSC Part" "C5361242"
       (at 8.89 0.0 0)
       (effects
         (font
@@ -25294,7 +25294,7 @@
         (hide yes)
       )
     )
-    (property "MPN" "FH34SRJ-6S-0.5SH(50)"
+    (property "MPN" "YXT-ZF70-06B-00(LC)"
       (at 8.89 0.0 0)
       (effects
         (font
@@ -25303,7 +25303,7 @@
         (hide yes)
       )
     )
-    (property "LCSC Part #" "C224194"
+    (property "LCSC Part #" "C5361242"
       (at 0 0 0)
       (effects
         (font
@@ -25337,7 +25337,7 @@
         (justify right)
       )
     )
-    (property "Value" "FH34SRJ-6S-0.5SH(50)"
+    (property "Value" "YXT-ZF70-06B-00(LC)"
       (at 316.23 205.01 0)
       (show_name no)
       (do_not_autoplace no)
@@ -25348,7 +25348,7 @@
         (justify right)
       )
     )
-    (property "Footprint" "MMHand_local:FFC-SMD_6P-P0.50_FH34SRJ-6S-0.5SH"
+    (property "Footprint" "MMHand_local:YXT_ZF70_6P_P0.50_Bottom_BackFlip"
       (at 316.23 213.36 0)
       (hide yes)
       (show_name no)
@@ -25360,7 +25360,7 @@
         (hide yes)
       )
     )
-    (property "Datasheet" "https://www.hirose.com/en/product/p/CL0580-1236-1-50"
+    (property "Datasheet" "https://jlcpcb.com/partdetail/C5361242"
       (at 316.23 213.36 0)
       (hide yes)
       (show_name no)
@@ -25468,7 +25468,7 @@
         (hide yes)
       )
     )
-    (property "LCSC Part Name" "C224194"
+    (property "LCSC Part Name" "C5361242"
       (at 316.23 213.36 0)
       (hide yes)
       (show_name no)
@@ -25480,7 +25480,7 @@
         (hide yes)
       )
     )
-    (property "MANUFACTURER PART" "FH34SRJ-6S-0.5SH(50)"
+    (property "MANUFACTURER PART" "YXT-ZF70-06B-00(LC)"
       (at 316.23 213.36 0)
       (hide yes)
       (show_name no)
@@ -25492,7 +25492,7 @@
         (hide yes)
       )
     )
-    (property "Manufacturer" "Hirose"
+    (property "Manufacturer" "YXT"
       (at 316.23 213.36 0)
       (hide yes)
       (show_name no)
@@ -25504,7 +25504,7 @@
         (hide yes)
       )
     )
-    (property "Manufacturer Part" "FH34SRJ-6S-0.5SH(50)"
+    (property "Manufacturer Part" "YXT-ZF70-06B-00(LC)"
       (at 316.23 213.36 0)
       (hide yes)
       (show_name no)
@@ -25612,7 +25612,7 @@
         (hide yes)
       )
     )
-    (property "SUPPLIER PART" "C224194"
+    (property "SUPPLIER PART" "C5361242"
       (at 316.23 213.36 0)
       (hide yes)
       (show_name no)
@@ -25660,7 +25660,7 @@
         (hide yes)
       )
     )
-    (property "Supplier Part" "C224194"
+    (property "Supplier Part" "C5361242"
       (at 316.23 213.36 0)
       (hide yes)
       (show_name no)
@@ -25734,7 +25734,7 @@
         )
       )
     )
-    (property "LCSC" "C224194"
+    (property "LCSC" "C5361242"
       (at -40.64 26.67 0)
       (effects
         (font
@@ -25749,7 +25749,7 @@
     (pin "8"
       (uuid "fbde3ebb-0dbf-4900-93be-f9bbc6f3d58e")
     )
-    (property "SUPPLIERPART" "C224194"
+    (property "SUPPLIERPART" "C5361242"
       (at -40.64 26.67 0)
       (effects
         (font
@@ -25758,7 +25758,7 @@
         (hide yes)
       )
     )
-    (property "MANUFACTURERPART" "FH34SRJ-6S-0.5SH(50)"
+    (property "MANUFACTURERPART" "YXT-ZF70-06B-00(LC)"
       (at -40.64 26.67 0)
       (effects
         (font
@@ -25767,7 +25767,7 @@
         (hide yes)
       )
     )
-    (property "MANUFACTURER" "Hirose"
+    (property "MANUFACTURER" "YXT"
       (at -40.64 26.67 0)
       (effects
         (font
@@ -25776,7 +25776,7 @@
         (hide yes)
       )
     )
-    (property "LCSC Part" "C224194"
+    (property "LCSC Part" "C5361242"
       (at 16.51 0.0 0)
       (effects
         (font
@@ -25785,7 +25785,7 @@
         (hide yes)
       )
     )
-    (property "MPN" "FH34SRJ-6S-0.5SH(50)"
+    (property "MPN" "YXT-ZF70-06B-00(LC)"
       (at 16.51 0.0 0)
       (effects
         (font
@@ -25794,7 +25794,7 @@
         (hide yes)
       )
     )
-    (property "LCSC Part #" "C224194"
+    (property "LCSC Part #" "C5361242"
       (at 0 0 0)
       (effects
         (font

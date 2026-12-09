@@ -1,0 +1,7 @@
+﻿Pin,A end,Signal A,B end,Signal B,Contact face A,Contact face B
+1,encoder3.J4,GND,encoder2.J1,GND,back,front
+2,encoder3.J4,/MISO_RETURN,encoder2.J1,/MISO,back,front
+3,encoder3.J4,/CLK,encoder2.J1,/CLK,back,front
+4,encoder3.J4,/MISO-Link,encoder2.J1,/MOSI,back,front
+5,encoder3.J4,/CSn,encoder2.J1,/CSn,back,front
+6,encoder3.J4,/VCC,encoder2.J1,/VCC,back,front
