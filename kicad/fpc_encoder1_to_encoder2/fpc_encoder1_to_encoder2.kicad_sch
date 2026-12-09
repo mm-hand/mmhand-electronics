@@ -1,29 +1,714 @@
-(kicad_sch (version 20250114) (generator "eeschema")
-(uuid "c79bfb6a-2654-5b39-8652-bf1683185d2c") (paper "A4") (title_block (title "Encoder 1 to encoder 2 FPC") (rev "V12"))
-(lib_symbols (symbol "V9_FPC:Contact_End_1" (pin_names hide) (exclude_from_sim yes) (in_bom no) (on_board yes) (property "Reference" "J" (at 0 10.16 0) (effects (font (size 1.27 1.27)) )) (property "Value" "F_FPC_6P" (at 0 7.62 0) (effects (font (size 1.27 1.27)) )) (property "Footprint" "V9_FPC:Contact_End_1" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Six passive flex contact fingers; part of the bare board" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes))) (symbol "Contact_End_1_0_1" (rectangle (start -5.08 6.35) (end 5.08 -8.89) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "Contact_End_1_1_1" (pin passive line (at 8.89 5.08 180) (length 3.81) (name "~" (effects (font (size 1 1)) )) (number "1" (effects (font (size 1 1)) )))(pin passive line (at 8.89 2.54 180) (length 3.81) (name "~" (effects (font (size 1 1)) )) (number "2" (effects (font (size 1 1)) )))(pin passive line (at 8.89 0.00 180) (length 3.81) (name "~" (effects (font (size 1 1)) )) (number "3" (effects (font (size 1 1)) )))(pin passive line (at 8.89 -2.54 180) (length 3.81) (name "~" (effects (font (size 1 1)) )) (number "4" (effects (font (size 1 1)) )))(pin passive line (at 8.89 -5.08 180) (length 3.81) (name "~" (effects (font (size 1 1)) )) (number "5" (effects (font (size 1 1)) )))(pin passive line (at 8.89 -7.62 180) (length 3.81) (name "~" (effects (font (size 1 1)) )) (number "6" (effects (font (size 1 1)) )))))
-(symbol "V9_FPC:Contact_End_2" (pin_names hide) (exclude_from_sim yes) (in_bom no) (on_board yes) (property "Reference" "J" (at 0 10.16 0) (effects (font (size 1.27 1.27)) )) (property "Value" "F_FPC_6P" (at 0 7.62 0) (effects (font (size 1.27 1.27)) )) (property "Footprint" "V9_FPC:Contact_End_2" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Six passive flex contact fingers; part of the bare board" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes))) (symbol "Contact_End_2_0_1" (rectangle (start -5.08 6.35) (end 5.08 -8.89) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "Contact_End_2_1_1" (pin passive line (at -8.89 5.08 0) (length 3.81) (name "~" (effects (font (size 1 1)) )) (number "6" (effects (font (size 1 1)) )))(pin passive line (at -8.89 2.54 0) (length 3.81) (name "~" (effects (font (size 1 1)) )) (number "5" (effects (font (size 1 1)) )))(pin passive line (at -8.89 0.00 0) (length 3.81) (name "~" (effects (font (size 1 1)) )) (number "4" (effects (font (size 1 1)) )))(pin passive line (at -8.89 -2.54 0) (length 3.81) (name "~" (effects (font (size 1 1)) )) (number "3" (effects (font (size 1 1)) )))(pin passive line (at -8.89 -5.08 0) (length 3.81) (name "~" (effects (font (size 1 1)) )) (number "2" (effects (font (size 1 1)) )))(pin passive line (at -8.89 -7.62 0) (length 3.81) (name "~" (effects (font (size 1 1)) )) (number "1" (effects (font (size 1 1)) ))))))
-(wire (pts (xy 85.09 71.12) (xy 114.3 71.12)) (stroke (width 0) (type default)) (uuid "a8a23abb-4efc-501a-84b1-9de19ec17698"))
-(wire (pts (xy 114.3 71.12) (xy 143.51 71.12)) (stroke (width 0) (type default)) (uuid "e8d674fd-214b-53d9-b19f-704c4a617878"))
-(label "CONTACT_6" (at 114.3 71.12 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "792d1e52-6892-5756-b9f4-135d1303aacc"))
-(wire (pts (xy 85.09 73.66) (xy 114.3 73.66)) (stroke (width 0) (type default)) (uuid "25a9a291-e77c-5dce-a99d-66f58446935c"))
-(wire (pts (xy 114.3 73.66) (xy 143.51 73.66)) (stroke (width 0) (type default)) (uuid "d0475e9d-6d54-5b05-a7b5-b4d61152ed13"))
-(label "CONTACT_5" (at 114.3 73.66 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "fb28f511-1e25-5b20-9db2-188217325987"))
-(wire (pts (xy 85.09 76.20) (xy 114.3 76.20)) (stroke (width 0) (type default)) (uuid "91feaa1a-f26a-52cf-95fb-8c80a0bf8171"))
-(wire (pts (xy 114.3 76.20) (xy 143.51 76.20)) (stroke (width 0) (type default)) (uuid "c8ae033a-dd6e-5837-b535-fd749c6a851f"))
-(label "CONTACT_4" (at 114.3 76.20 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "e814eaca-68aa-5a13-b204-8fb7315d6eb4"))
-(wire (pts (xy 85.09 78.74) (xy 114.3 78.74)) (stroke (width 0) (type default)) (uuid "a3a71eae-3e4d-567c-a2e2-2a99e7f79896"))
-(wire (pts (xy 114.3 78.74) (xy 143.51 78.74)) (stroke (width 0) (type default)) (uuid "cdaaeda4-4ed8-57b0-8ab3-1fbaf975a726"))
-(label "CONTACT_3" (at 114.3 78.74 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "57de2d78-e6a2-5cd4-a4ee-380c27b71c5f"))
-(wire (pts (xy 85.09 81.28) (xy 114.3 81.28)) (stroke (width 0) (type default)) (uuid "0e35dd7e-afad-5195-b08e-d3845972bd4b"))
-(wire (pts (xy 114.3 81.28) (xy 143.51 81.28)) (stroke (width 0) (type default)) (uuid "a7f573e6-17b0-519c-ac94-10e1d615ee05"))
-(label "CONTACT_2" (at 114.3 81.28 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "f2f071cb-bc0b-5aa2-90aa-ef0cf146611c"))
-(wire (pts (xy 85.09 83.82) (xy 114.3 83.82)) (stroke (width 0) (type default)) (uuid "62a39058-bd6e-5c42-a76b-5a3b57904db9"))
-(wire (pts (xy 114.3 83.82) (xy 143.51 83.82)) (stroke (width 0) (type default)) (uuid "245aa181-aad5-5ffb-a5bb-f8a0b727c42f"))
-(label "CONTACT_1" (at 114.3 83.82 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "38e50712-0e35-55d9-9322-3916639bc34e"))
-(symbol (lib_id "V9_FPC:Contact_End_1") (at 76.2 76.2 0) (unit 1) (exclude_from_sim yes) (in_bom no) (on_board yes) (dnp no) (uuid "3078f32b-f6a7-5df3-bada-570336112bdc") (property "Reference" "LED1" (at 76.2 63.5 0) (effects (font (size 1.27 1.27)) )) (property "Value" "F_FPC_6P" (at 76.2 66.04 0) (effects (font (size 1.27 1.27)) )) (property "Footprint" "V9_FPC:Contact_End_1" (at 76.2 76.2 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 76.2 76.2 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Six passive flex contact fingers; part of the bare board" (at 76.2 76.2 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "c90cc366-635c-5e16-944c-7e8c32101785"))(pin "2" (uuid "cd915472-4ef3-579c-b554-236053fc980d"))(pin "3" (uuid "c2131317-32c8-5e04-a4a2-98c96c11ff02"))(pin "4" (uuid "29e50e4c-a9f0-51c8-92cf-fd3fb9620c43"))(pin "5" (uuid "1e7823ec-9388-58e0-828a-de1ab147b2ba"))(pin "6" (uuid "8c6f3cc2-3b40-5da9-bfe9-0edbf6342250"))(instances (project "fpc_encoder1_to_encoder2" (path "/c79bfb6a-2654-5b39-8652-bf1683185d2c" (reference "LED1") (unit 1)))))
-(symbol (lib_id "V9_FPC:Contact_End_2") (at 152.4 76.2 0) (unit 1) (exclude_from_sim yes) (in_bom no) (on_board yes) (dnp no) (uuid "4cbd880c-d545-52ee-b55e-c3707581d9f1") (property "Reference" "LED2" (at 152.4 63.5 0) (effects (font (size 1.27 1.27)) )) (property "Value" "F_FPC_6P" (at 152.4 66.04 0) (effects (font (size 1.27 1.27)) )) (property "Footprint" "V9_FPC:Contact_End_2" (at 152.4 76.2 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 152.4 76.2 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Six passive flex contact fingers; part of the bare board" (at 152.4 76.2 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "e88726ec-2c50-5b78-874d-c002f4f7ce71"))(pin "2" (uuid "55a477c9-4b92-5803-9d26-0b2dde85248c"))(pin "3" (uuid "59eae75d-3810-5194-aacb-c4c8cfa686b9"))(pin "4" (uuid "443fe4ea-5308-5cfa-a3e4-456deff354e7"))(pin "5" (uuid "86bf79a0-670c-5ccc-ac7c-14378435f9f8"))(pin "6" (uuid "f151848e-48cf-5fd1-b140-49556192ebb4"))(instances (project "fpc_encoder1_to_encoder2" (path "/c79bfb6a-2654-5b39-8652-bf1683185d2c" (reference "LED2") (unit 1)))))
-(text "Encoder 1 to encoder 2 | V12" (at 114.3 48.26 0) (effects (font (size 1.5 1.5)) ) (uuid "2271a5c1-639f-565f-a42d-9b64e80ea799"))
-(text "Encoder 1 end | front" (at 76.2 55.88 0) (effects (font (size 1.27 1.27)) ) (uuid "2a2e4dfc-2961-5b69-a150-8637dcc68e68"))
-(text "Encoder 2 end | front" (at 152.4 55.88 0) (effects (font (size 1.27 1.27)) ) (uuid "6512685e-0dd5-5b23-98ea-2d92fab424b2"))
-(text "Printed contact fingers only; no parts to assemble." (at 114.3 91.44 0) (effects (font (size 1.27 1.27)) ) (uuid "9e224339-d918-5502-8018-21ce18a2ef5d"))
-(embedded_fonts no))
+(kicad_sch
+  (version 20250114)
+  (generator eeschema)
+  (uuid "59f752a1-e9d4-4b5c-813e-2237e690d4f9")
+  (paper "A4")
+  (lib_symbols
+    (symbol "FlexContact:SixCircuit"
+      (pin_names
+        (offset 1.016)
+        (hide yes)
+      )
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "J"
+        (at 0 7.62 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Value" "SixCircuit"
+        (at 0 -10.16 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Footprint" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Description" "Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "ki_keywords" "connector"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (symbol "SixCircuit_1_1"
+        (rectangle
+          (start -1.27 6.35)
+          (end 1.27 -8.89)
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type background)
+          )
+        )
+        (rectangle
+          (start -1.27 5.207)
+          (end 0 4.953)
+          (stroke
+            (width 0.1524)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (rectangle
+          (start -1.27 2.667)
+          (end 0 2.413)
+          (stroke
+            (width 0.1524)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (rectangle
+          (start -1.27 0.127)
+          (end 0 -0.127)
+          (stroke
+            (width 0.1524)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (rectangle
+          (start -1.27 -2.413)
+          (end 0 -2.667)
+          (stroke
+            (width 0.1524)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (rectangle
+          (start -1.27 -4.953)
+          (end 0 -5.207)
+          (stroke
+            (width 0.1524)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (rectangle
+          (start -1.27 -7.493)
+          (end 0 -7.747)
+          (stroke
+            (width 0.1524)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (pin passive line
+          (at -5.08 5.08 0)
+          (length 3.81)
+          (name "Pin_1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at -5.08 2.54 0)
+          (length 3.81)
+          (name "Pin_2"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at -5.08 0 0)
+          (length 3.81)
+          (name "Pin_3"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "3"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at -5.08 -2.54 0)
+          (length 3.81)
+          (name "Pin_4"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "4"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at -5.08 -5.08 0)
+          (length 3.81)
+          (name "Pin_5"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "5"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at -5.08 -7.62 0)
+          (length 3.81)
+          (name "Pin_6"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "6"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+      )
+      (embedded_fonts no)
+    )
+  )
+  (symbol
+    (lib_id "FlexContact:SixCircuit")
+    (at 64.77 64.77 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (uuid "cf499cfb-f457-4c88-8d19-c29448d768c4")
+    (property "Reference" "J1"
+      (at 65 56.11 0)
+      (effects
+        (font
+          (size 0.9 0.9)
+        )
+      )
+    )
+    (property "Value" "encoder1.J4 front fingers"
+      (at 65 58.65 0)
+      (effects
+        (font
+          (size 0.9 0.9)
+        )
+      )
+    )
+    (property "Footprint" "Flex:FPC1_J1"
+      (at 65 65 0)
+      (effects
+        (font
+          (size 0.9 0.9)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" ""
+      (at 65 65 0)
+      (effects
+        (font
+          (size 0.9 0.9)
+        )
+        (hide yes)
+      )
+    )
+    (property "ContactSide" "front"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 0.9 0.9)
+        )
+        (hide yes)
+      )
+    )
+    (property "MatingBoard" "encoder1.J4"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 0.9 0.9)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "7cd7e8c8-b946-4c59-b5cc-d25c37b992f9")
+    )
+    (pin "2"
+      (uuid "ef0e3e14-330b-4c86-b183-28872e115e32")
+    )
+    (pin "3"
+      (uuid "158b7c43-609c-4050-81cb-695bcc1e2853")
+    )
+    (pin "4"
+      (uuid "943f1b5c-5d59-4b9e-b3cf-a5916dab3500")
+    )
+    (pin "5"
+      (uuid "2f426a96-7d44-4d97-836d-9fd6fea31b97")
+    )
+    (pin "6"
+      (uuid "32a68e1b-dff7-4ac6-9312-6e57ab46760d")
+    )
+    (instances
+      (project "fpc_encoder1_to_encoder2"
+        (path "/59f752a1-e9d4-4b5c-813e-2237e690d4f9"
+          (reference "J1")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 59.69 59.69)
+      (xy 54.61 59.69)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "de1eec4b-9cea-45ff-8c83-72595be6646a")
+  )
+  (label "GND"
+    (at 54.61 59.69 0)
+    (effects
+      (font
+        (size 0.9 0.9)
+      )
+    )
+    (uuid "29fa6673-81eb-42c4-ba20-e385cee1e0cb")
+  )
+  (wire
+    (pts
+      (xy 59.69 62.23)
+      (xy 54.61 62.23)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "13ce1359-72c0-4d9c-ba99-02f4686c7665")
+  )
+  (label "MISO"
+    (at 54.61 62.23 0)
+    (effects
+      (font
+        (size 0.9 0.9)
+      )
+    )
+    (uuid "4b58e4ec-fb93-45f0-801b-148ecc54b97d")
+  )
+  (wire
+    (pts
+      (xy 59.69 64.77)
+      (xy 54.61 64.77)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "cb6ec683-b42a-47af-8c4b-8e5aee38e490")
+  )
+  (label "CLK"
+    (at 54.61 64.77 0)
+    (effects
+      (font
+        (size 0.9 0.9)
+      )
+    )
+    (uuid "b3fc13d6-1609-4d0c-acb7-825e60288d7c")
+  )
+  (wire
+    (pts
+      (xy 59.69 67.31)
+      (xy 54.61 67.31)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "f4921252-56f0-4240-bc06-aaad7fcdfd99")
+  )
+  (label "MOSI"
+    (at 54.61 67.31 0)
+    (effects
+      (font
+        (size 0.9 0.9)
+      )
+    )
+    (uuid "ce748885-e011-4f71-9c37-4d061747a34e")
+  )
+  (wire
+    (pts
+      (xy 59.69 69.85)
+      (xy 54.61 69.85)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "6da75d70-3402-4824-b9a5-cd0c6966a179")
+  )
+  (label "CSn"
+    (at 54.61 69.85 0)
+    (effects
+      (font
+        (size 0.9 0.9)
+      )
+    )
+    (uuid "c0dd87eb-6a6b-474c-8714-0d42bd83bbaa")
+  )
+  (wire
+    (pts
+      (xy 59.69 72.39)
+      (xy 54.61 72.39)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "f8d1b226-3025-42ec-909a-edabf78c5128")
+  )
+  (label "VCC_3V3"
+    (at 54.61 72.39 0)
+    (effects
+      (font
+        (size 0.9 0.9)
+      )
+    )
+    (uuid "62aa585e-fabb-41e6-9716-c222eb609a2b")
+  )
+  (symbol
+    (lib_id "FlexContact:SixCircuit")
+    (at 139.7 64.77 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (uuid "0e5819d0-72c2-4f24-8403-6d759f80f8fa")
+    (property "Reference" "J2"
+      (at 140 56.11 0)
+      (effects
+        (font
+          (size 0.9 0.9)
+        )
+      )
+    )
+    (property "Value" "encoder2.J4 front fingers"
+      (at 140 58.65 0)
+      (effects
+        (font
+          (size 0.9 0.9)
+        )
+      )
+    )
+    (property "Footprint" "Flex:FPC1_J2"
+      (at 140 65 0)
+      (effects
+        (font
+          (size 0.9 0.9)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" ""
+      (at 140 65 0)
+      (effects
+        (font
+          (size 0.9 0.9)
+        )
+        (hide yes)
+      )
+    )
+    (property "ContactSide" "front"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 0.9 0.9)
+        )
+        (hide yes)
+      )
+    )
+    (property "MatingBoard" "encoder2.J4"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 0.9 0.9)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "eafdf5b6-2332-4ea8-82c8-168def8a1800")
+    )
+    (pin "2"
+      (uuid "e89cd7b1-c868-4873-b0bf-cd16eb5d2d3e")
+    )
+    (pin "3"
+      (uuid "d837217b-26d8-4be4-b797-ccd37ddbb597")
+    )
+    (pin "4"
+      (uuid "0e64ddfb-ca40-449c-832a-ac31ba834fb8")
+    )
+    (pin "5"
+      (uuid "6c325620-9ad3-4260-8029-d1a52b77ee50")
+    )
+    (pin "6"
+      (uuid "0bbdbefd-18ef-431d-bb25-0afb3a3faa3a")
+    )
+    (instances
+      (project "fpc_encoder1_to_encoder2"
+        (path "/59f752a1-e9d4-4b5c-813e-2237e690d4f9"
+          (reference "J2")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 134.62 59.69)
+      (xy 129.54 59.69)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "aedddbec-2fd2-41d8-8922-aaea5e3628ce")
+  )
+  (label "GND"
+    (at 129.54 59.69 0)
+    (effects
+      (font
+        (size 0.9 0.9)
+      )
+    )
+    (uuid "2775a0a1-27e5-4861-bf3f-7a4483c90167")
+  )
+  (wire
+    (pts
+      (xy 134.62 62.23)
+      (xy 129.54 62.23)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "e88cee01-2469-401f-8377-683a978bc70a")
+  )
+  (label "MISO"
+    (at 129.54 62.23 0)
+    (effects
+      (font
+        (size 0.9 0.9)
+      )
+    )
+    (uuid "b9b5dc2e-3329-4bd1-beca-1194b89683b9")
+  )
+  (wire
+    (pts
+      (xy 134.62 64.77)
+      (xy 129.54 64.77)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "5f59c6aa-e16b-4acb-8c16-97a46f282252")
+  )
+  (label "CLK"
+    (at 129.54 64.77 0)
+    (effects
+      (font
+        (size 0.9 0.9)
+      )
+    )
+    (uuid "189007b6-b201-4be8-8fd4-7af29ac68faf")
+  )
+  (wire
+    (pts
+      (xy 134.62 67.31)
+      (xy 129.54 67.31)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "d518d07d-6be3-4c28-b50e-6937cbfa9724")
+  )
+  (label "MOSI"
+    (at 129.54 67.31 0)
+    (effects
+      (font
+        (size 0.9 0.9)
+      )
+    )
+    (uuid "a2448f93-890c-4001-93c1-7c6b955287ee")
+  )
+  (wire
+    (pts
+      (xy 134.62 69.85)
+      (xy 129.54 69.85)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "48c5afb6-4778-4ed0-bc85-e00129876558")
+  )
+  (label "CSn"
+    (at 129.54 69.85 0)
+    (effects
+      (font
+        (size 0.9 0.9)
+      )
+    )
+    (uuid "f91a7159-056c-4dc0-a933-893239b97dc0")
+  )
+  (wire
+    (pts
+      (xy 134.62 72.39)
+      (xy 129.54 72.39)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "55cc0336-faaf-45e4-8bd7-5863389a0eb5")
+  )
+  (label "VCC_3V3"
+    (at 129.54 72.39 0)
+    (effects
+      (font
+        (size 0.9 0.9)
+      )
+    )
+    (uuid "ed98b4cd-1465-4409-9324-498cd0e0b0d6")
+  )
+  (text "fpc_encoder1_to_encoder2 - six circuits, 0.5 mm pitch; mating pin numbers preserved"
+    (at 60 30 0)
+    (effects
+      (font
+        (size 1.4 1.4)
+      )
+    )
+    (uuid "b3d52d2f-ec49-4dcb-8319-de2d450f1066")
+  )
+  (text "Flex: 0.12 mm nominal; reinforced mating ends: 0.30 mm total. RA copper / PI."
+    (at 60 100 0)
+    (effects
+      (font
+        (size 1.1 1.1)
+      )
+    )
+    (uuid "b9086389-28a0-40cf-9e93-1f830133015a")
+  )
+  (text "fpc_encoder1_to_encoder2 contacts = FRONT at both ends"
+    (at 60 110 0)
+    (effects
+      (font
+        (size 1.1 1.1)
+      )
+    )
+    (uuid "bdee2014-79dc-4603-9711-a139b2f66279")
+  )
+)

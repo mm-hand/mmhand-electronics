@@ -1,0 +1,262 @@
+(footprint "C2"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Capacitor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf)")
+	(tags "capacitor")
+	(property "Reference" "C2"
+		(at -0.05 -0.1 270)
+		(layer "B.SilkS")
+		(hide yes)
+		(uuid "3713c929-7f16-4390-a994-5af76c04f6ee")
+		(effects
+			(font
+				(size 0.8 0.65)
+				(thickness 0.1)
+			)
+			(justify mirror)
+		)
+	)
+	(property "Value" "100nF"
+		(at 0 1.05 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "04cee3c3-944c-49ee-a400-d7943ffac64d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.lcsc.com/datasheet/C2833634.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "16165dcb-2298-405a-82f0-e6cb932cc49b")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "04ac4400-4e2b-4d7c-9193-e3ab499f5a21")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "d077cf6b-b04d-4eb7-911e-25086a3717f7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "LCSC" "C2833634"
+		(at 0 0 270)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "2fc54408-fe0a-4901-a1b4-1fb70d9957de")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Manufacturer" "CCTC"
+		(at 0 0 270)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "dc80f392-e68f-428b-b5db-2e0420cf46ef")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MPN" "TCC0201X5R104K6R3ZT"
+		(at 0 0 270)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "5cebf7ff-9110-44cf-a057-fd4d1a2f0293")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Assembly" "SMT"
+		(at 0 0 270)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "9ec6b359-9f13-48a8-8ab7-53a5f07e2dfb")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "LCSC Part" "C2833634"
+		(at 0 0 270)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e6bb8ca6-f7db-4105-907f-49c6fd8606da")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "SUPPLIERPART" "C2833634"
+		(at 0 0 270)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "57dc02e5-5fcd-4fc5-96f2-07f26a068c4b")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "SUPPLIER PART" "C2833634"
+		(at 0 0 270)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "58338fc5-e8b9-45c5-a1cb-ce68592de5e3")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MANUFACTURERPART" "TCC0201X5R104K6R3ZT"
+		(at 0 0 270)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "106d97b2-f517-4580-97c2-ce98cd8a69cf")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MANUFACTURER PART" "TCC0201X5R104K6R3ZT"
+		(at 0 0 270)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a927e0d3-f100-4120-beed-d126943afcbb")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MANUFACTURER" "CCTC"
+		(at 0 0 270)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "98050b7c-6fbf-42ba-b698-eeec8a97fe64")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -0.7 -0.35)
+		(end 0.7 0.35)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "0bd46e4c-3914-46d0-95f9-d3bb1a20fd1a")
+	)
+	(fp_rect
+		(start -0.3 -0.15)
+		(end 0.3 0.15)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "ac767bcc-f5fb-4821-a845-a487692dcfea")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 -0.68 0)
+		(layer "F.Fab")
+		(uuid "9a5ab1f6-c113-4b10-9bb2-f9c660c76813")
+		(effects
+			(font
+				(size 0.25 0.25)
+				(thickness 0.04)
+			)
+		)
+	)
+	(pad "" smd roundrect
+		(at -0.325 0)
+		(size 0.4 0.25)
+		(layers "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "5baeceee-6647-42e7-bd60-8e8e7d75dd40")
+	)
+	(pad "" smd roundrect
+		(at 0.325 0)
+		(size 0.4 0.25)
+		(layers "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "782c5c9c-5aed-428c-b083-d43d88431af7")
+	)
+	(pad "1" smd roundrect
+		(at -0.32 0)
+		(size 0.46 0.4)
+		(layers "F.Cu" "F.Mask")
+		(roundrect_rratio 0.25)
+		(uuid "4944e34a-05bc-4a04-aef1-9f12097d3654")
+	)
+	(pad "2" smd roundrect
+		(at 0.32 0)
+		(size 0.46 0.4)
+		(layers "F.Cu" "F.Mask")
+		(roundrect_rratio 0.25)
+		(uuid "ce5e3563-a8a8-4255-89e2-54f8b82a9edb")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/../../../../models/components/C2833634.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

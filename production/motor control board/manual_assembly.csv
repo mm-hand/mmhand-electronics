@@ -1,0 +1,5 @@
+﻿Designator,Val,Package,Mid X,Mid Y,Rotation,Layer,LCSC,Assembly
+H1,~,H1_assembled,16.4,47.458795,-90.0,top,C2905423,factory THT or hybrid
+H2,~,HDR-TH_20P-P2.54-V-F,34.18,47.458795,-90.0,top,C2905423,factory THT or hybrid
+J10,XT30PW(2+2)-M.G.B,CAN_XT30PW_2plus2,6.7475,59.9125,180.0,top,C19268030,factory THT or hybrid
+J11,XT30PW-M,J11_assembled,13.41,0.525,180.0,top,C431092,factory THT or hybrid

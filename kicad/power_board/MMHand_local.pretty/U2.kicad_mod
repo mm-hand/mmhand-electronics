@@ -1,0 +1,363 @@
+(footprint "U2"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "U2"
+		(at 0 0.05 270)
+		(layer "B.SilkS")
+		(hide yes)
+		(uuid "07df0fe5-05f9-440c-aa5f-58b2ea1e5d6f")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+			(justify mirror)
+		)
+	)
+	(property "Value" "MX74700T"
+		(at 0 4.95 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "859d903c-29ac-431f-b6b0-2ff7e368c4e4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.maxinmicro.com/products/oring/wzmos"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e2e8e3c1-f33a-4005-8817-b6c53cd0fa05")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "MX74700T ideal-diode controller; pin-compatible reviewed substitution; conservative operating range 4..90 V"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d48e5b75-d929-4c6c-bc1b-a8f4f7c90212")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "LCSC Part" "C22468156"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3463a78d-3152-4549-96fe-e1adae549acf")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "OPERATING TEMPERATURE RANGE" ""
+		(at 0 0 270)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "2d79b0ba-1675-4b56-bd7c-e11a8b60b37c")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "POWER(WATTS)" ""
+		(at 0 0 270)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "4971c205-7945-4d54-8550-d5ca3847db12")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "DATASHEET" ""
+		(at 0 0 270)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "8a507ac2-b177-4340-8e7a-5562ed6c2a82")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "LCSC" "C22468156"
+		(at 0 0 270)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "83df5fab-a79b-4465-b2cb-af772214995d")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "SUPPLIERPART" "C22468156"
+		(at 0 0 270)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "24974787-1f6d-412d-853a-ec6390a0e01d")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "SUPPLIER PART" "C22468156"
+		(at 0 0 270)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "d357b941-d07b-49f3-9e01-9083c94fdaf9")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MANUFACTURERPART" "MX74700T"
+		(at 0 0 270)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "1d90d15d-bfa0-4dde-aac0-eaf522eeabeb")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MANUFACTURER" "Wuxi Maxinmicro"
+		(at 0 0 270)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "19107981-1d3f-42ed-815b-554d7a51314d")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MPN" "MX74700T"
+		(at 0 0 270)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "117c3caf-ad25-4ba4-86cc-0634fc3e72b1")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Manufacturer" "Wuxi Maxinmicro"
+		(at 0 0 270)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "730ecd34-74ca-41d5-88a3-29cf7fec47aa")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Procurement" "EXACT SKU; domestic self-stock recorded; bench qualification pending"
+		(at 0 0 270)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "5ec5aabb-3764-463c-96e9-761546744bac")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MANUFACTURER PART" "MX74700T"
+		(at 0 0 270)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "795d67c2-13ec-4a6f-a203-3ac01cd10bf0")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -0.89 -1.54)
+		(end 0.89 -1.54)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "575c9946-ee0f-43fc-b6ad-d4226acaba0c")
+	)
+	(fp_line
+		(start -0.89 1.54)
+		(end 0.89 1.54)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8c4a90b5-95d0-44b0-96d3-eb71a77dd90e")
+	)
+	(fp_circle
+		(center -1.4 -1.46)
+		(end -1.35 -1.46)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "80471532-5aa1-4b94-8045-72df879c77e6")
+	)
+	(fp_circle
+		(center -1.3 -1.67)
+		(end -1.15 -1.67)
+		(stroke
+			(width 0.3)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "1a003979-0de6-4ee3-9b90-fb68b315e16d")
+	)
+	(fp_circle
+		(center -1.68 -0.92)
+		(end -1.58 -0.92)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill no)
+		(layer "Cmts.User")
+		(uuid "ac6c779a-2ac8-460e-82b4-56c14a62700f")
+	)
+	(fp_line
+		(start -0.81 -1.46)
+		(end 0.81 -1.46)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "c80c5570-103c-43b3-81a1-0b8f16759bab")
+	)
+	(fp_line
+		(start -0.81 1.46)
+		(end -0.81 -1.46)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "03d4d159-c3e3-4605-b819-33c861c13e92")
+	)
+	(fp_line
+		(start 0.81 -1.46)
+		(end 0.81 1.46)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "11c09670-f655-4425-8744-85b804c12338")
+	)
+	(fp_line
+		(start 0.81 1.46)
+		(end -0.81 1.46)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "e9117010-37fa-4658-b000-97ee5272de9a")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "93a8cae9-b687-47cf-8390-68372f3742db")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -1.15 -0.95 270)
+		(size 0.532 1.072)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "b0b126e1-e5cb-422f-bf17-6712d02f0e2c")
+	)
+	(pad "2" smd rect
+		(at -1.15 0 270)
+		(size 0.532 1.072)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "166e8a87-a198-4db2-81ff-268af852e8f9")
+	)
+	(pad "3" smd rect
+		(at -1.15 0.95 270)
+		(size 0.532 1.072)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "a7bd91b3-b83b-446b-b354-70c4c0e773ed")
+	)
+	(pad "4" smd rect
+		(at 1.15 0.95 270)
+		(size 0.532 1.072)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "a8a32238-e404-4f49-bfbf-46b9019dcc68")
+	)
+	(pad "5" smd rect
+		(at 1.15 0 270)
+		(size 0.532 1.072)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "a268400a-d431-4993-a610-bb7cdad8a661")
+	)
+	(pad "6" smd rect
+		(at 1.15 -0.95 270)
+		(size 0.532 1.072)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "887559db-6f6b-423d-9ba4-6529e9d15b4a")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/../../../../models/components/C22468156.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

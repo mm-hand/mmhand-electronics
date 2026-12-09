@@ -1,0 +1,725 @@
+(footprint "CN18"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "CN18"
+		(at 1.74995 2.84 90)
+		(layer "B.SilkS")
+		(hide yes)
+		(uuid "b261f8ba-72b8-4a4e-a227-68b5f14ed44b")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+			(justify mirror)
+		)
+	)
+	(property "Value" "5264-3P ZZMS"
+		(at 0 4 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ab1f2a3f-0997-4b32-adbc-05a061d3811c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20260121/72477CE8910A1A6552213E0B611CDE1A.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ab365828-a42c-46a6-9e20-2df3d09225f3")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "SHOUHAN 5264-3P, 2.5 mm, 3 A; harness fit requires validation"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0aacdbda-8e9b-4592-b211-3cdd0a69bbb8")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "LCSC Part" "C49023814"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d7040add-fe59-437d-9046-f5694b86a290")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "SYMBOL" "22035035"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e8d45b70-70e2-48d4-abcb-7151b1a6c1de")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "DEVICE" "22035035"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b822cad5-3b28-4047-bb19-33c7007e1a10")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "REUSE BLOCK" ""
+		(at 0 0 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "63f0bcbd-7794-4b5d-85ba-a1a596b4a7d2")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "GROUP ID" ""
+		(at 0 0 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b68657e5-ee3b-4684-8285-b51829959edb")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "CHANNEL ID" ""
+		(at 0 0 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9b834de1-afc0-4702-8f4b-1c7f7fbd24d6")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "LCSC PART NAME" "1x3P 间距:2.5mm 直插 系列:Mini-SPOX(5264)"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "96fa8f22-0006-4087-b87d-135ab9be64f2")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "SUPPLIERPART" "C49023814"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8ced9ab6-32ce-4532-9357-48ab189e2e75")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MANUFACTURER" "SHOU HAN(首韩)"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "68b99e01-6f38-4f4e-a24a-79dfb88a8cac")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MANUFACTURERPART" "5264-3P ZZMS"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "28d2fa4a-eee0-431a-96ae-3b4248ea0488")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "SUPPLIER FOOTPRINT" "插件,P=2.5mm"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "041c370d-afa8-4905-8147-975478ad7135")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "JLCPCB PART CLASS" "扩展库"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "39d128cc-a64a-4b58-ba13-721856e45706")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "SUPPLIER" "LCSC"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a76b8d39-2034-4a7c-97a9-41287b85d914")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "ADDINBOM" "yes"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "969a89b0-0506-4b74-ab0b-2b6eddf2e829")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "CONVERTTOPCB" "yes"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1e176ce4-0088-4d21-8d83-a812ad5237e0")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "FOOTPRINTNAME" "CONN-TH_22035035"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "bb599289-2335-4697-9571-94f04f49d43a")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MODELID" "86350416da404c08bbd13a109a1dce51"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5c5ddf1b-81d7-4adc-ae1a-efeeef4a3ba3")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MODELNAME" "CONN-TH_22035035"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f279b9f1-f045-478b-9fbf-c5d16e187efc")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MODELTRANSFORM" "389.763,192.913,0,0,0,0,0,-25.591,-137.795"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a4310618-7f53-4e96-9020-1bfbcd803b51")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "PINS STRUCTURE" "1x3P"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7542607f-fa76-4bae-9149-7964b6a522ea")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "PITCH" "2.5mm"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "aac638bc-8194-4c21-a3fc-0e71a6b2d3ab")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MOUNTING TYPE" "直插"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ce10b7e0-af38-40f6-ad67-240188ab077b")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "REFERENCE SERIES" "Mini-SPOX(5264)"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ec3fd940-d24b-4925-b14f-345d8a2982d0")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "NUMBER OF PINS" "3P"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0798c604-39bc-4bc2-93d3-26638c0637d2")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "NUMBER OF ROWS" "1"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3a2fa782-130e-4eb0-bb81-43b05e3f922f")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "NUMBER OF PINS PER ROW" "3"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1426d78b-1e98-4d4c-bb5d-ef387d3fd133")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "ROW SPACING" "-"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d42898fe-7af6-43a6-b8ea-c4f7a1a5876d")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "CURRENT RATING" "3A"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "541dbc0b-a231-4881-9f8c-897bef125708")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "CONTACT MATERIAL" "黄铜"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ab3e57e2-1dff-47c1-8e8a-bdd105e75229")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "CONTACT PLATING" "锡"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "547da9da-b29b-4896-a81f-c3d87cec615e")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "OPERATING TEMPERATURE" "-55℃~+105℃"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "29b4ab16-3a81-46f8-b55c-a268070ef20e")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "VOLTAGE RATING" "250V"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0fb6703f-fdce-4a49-b5e3-7bf07d53aabf")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "PLASTIC MATERIAL" "PA"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7c36a70a-e4e5-4cf0-84ae-24f5fd32a89b")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "FLAME RETARDANT RATING" "UL94V-0"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "83deb32c-97ec-4305-ace9-2b0fff8d6f32")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "COLOR" "白色"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "04105e0a-73a9-43eb-9473-ec0110cfa1be")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Z-HEIGHT OF THE BOARD" "5.9mm"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9fc59206-2f1d-42b9-bc8f-d4f2c6c33f3f")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "X-LENGTH OF BOTTOM EDGE ON BOARD (SPACING LINE)" "9.9mm"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7a837e38-7467-4ec8-834d-43d9deb3a5ea")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Y-WIDTH OF BOTTOM EDGE ON BOARD" "4.9mm"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b5378bb8-28d2-4d79-a7f3-57bec42cf084")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "JLCPCB Part" "C293315"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "069bcc27-1a79-48e7-b43f-11c3ba03c43b")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "OPERATING TEMPERATURE RANGE" ""
+		(at 0 0 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "122e61b9-bad8-4f58-a843-38f357f50b9a")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "POWER(WATTS)" ""
+		(at 0 0 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9bbf785c-1e1b-4cb8-87ac-f39db9db844e")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "LCSC" "C49023814"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "82409520-2fd0-40c3-8376-351047a940dc")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "SUPPLIER PART" "C49023814"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b369972a-49d2-4871-8e6e-76536f8e0d25")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MANUFACTURER PART" "5264-3P ZZMS"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e4290d79-1818-4782-93b6-27d385443c66")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MPN" "5264-3P ZZMS"
+		(at 0 0 90)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "c09af010-6d6d-455f-b9f6-31345db314ea")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Manufacturer" "SHOU HAN(首韩)"
+		(at 0 0 90)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "c019426c-c8f4-4bd4-9a4c-5da9291f8494")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -5 -2.05)
+		(end 5 -2.05)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "e845dfdf-febf-4c50-bc87-2f03e3109894")
+	)
+	(fp_line
+		(start -5 2.85)
+		(end -5 -2.05)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "17820fb4-900d-4a2c-8b2f-a887637ce2b3")
+	)
+	(fp_line
+		(start 5 -2.05)
+		(end 5 2.85)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "c838e2e7-b0d5-4a1b-8554-6ebd98db953d")
+	)
+	(fp_line
+		(start 5 2.85)
+		(end -5 2.85)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "c925c62f-b302-4ec6-be56-e6ceedce0825")
+	)
+	(fp_circle
+		(center -2.5 0)
+		(end -2.32 0)
+		(stroke
+			(width 0.35)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "846ca9e3-bcc7-40ae-b734-4044324e64bc")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 0.17 0)
+		(stroke
+			(width 0.35)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "39994c38-7a18-4bf3-ac63-040125fa2eee")
+	)
+	(fp_circle
+		(center 2.5 0)
+		(end 2.68 0)
+		(stroke
+			(width 0.35)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "625c8475-3c52-4d96-b163-7652b688337a")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "61e26a14-881f-448f-bac7-ecf7b85d6c65")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole rect
+		(at -2.5 0)
+		(size 1.8 1.8)
+		(drill 1.100024)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "75dd4709-f349-4152-a4f0-8942f6761359")
+	)
+	(pad "2" thru_hole circle
+		(at 0 0)
+		(size 1.8 1.8)
+		(drill 1.100024)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "7cad0a46-5fc8-448e-9a5e-be5deb206028")
+	)
+	(pad "3" thru_hole circle
+		(at 2.5 0)
+		(size 1.8 1.8)
+		(drill 1.100024)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "1a22afd6-dcb0-4e77-a902-56e997d3551c")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/../../../../models/components/C49023814.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

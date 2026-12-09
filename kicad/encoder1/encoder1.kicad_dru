@@ -1,0 +1,11 @@
+(version 1)
+# Footprint courtyards on F.Cu are checked against the measured STEP boss outlines.
+# Mechanical bores are represented by board-only mounting footprints.
+(rule "Mechanical boss 1 component clearance"
+  (layer "F.Cu")
+  (condition "A.Type == 'Footprint' && A.intersectsArea('MECH_BOSS_1_NO_COMPONENTS') && A.Reference != 'LOC1' && A.Reference != 'LOC2' && A.Reference != 'MH1' && A.Reference != 'MH2'")
+  (constraint disallow footprint))
+(rule "Mechanical boss 2 component clearance"
+  (layer "F.Cu")
+  (condition "A.Type == 'Footprint' && A.intersectsArea('MECH_BOSS_2_NO_COMPONENTS') && A.Reference != 'LOC1' && A.Reference != 'LOC2' && A.Reference != 'MH1' && A.Reference != 'MH2'")
+  (constraint disallow footprint))

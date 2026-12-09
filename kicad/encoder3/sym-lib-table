@@ -1,5 +1,10 @@
 (sym_lib_table
   (version 7)
-  (lib (name "AS5047_encoder-rescue")(type "Legacy")(uri "${KIPRJMOD}/AS5047_encoder-rescue.lib")(options "")(descr ""))
-  (lib (name "V9_As_Designed")(type "KiCad")(uri "${KIPRJMOD}/V9_As_Designed.kicad_sym")(options "")(descr "Exact V9 schematic symbols"))
+  (lib
+    (name "MMHand_encoder3")
+    (type "KiCad")
+    (uri "${KIPRJMOD}/MMHand_encoder3.kicad_sym")
+    (options "")
+    (descr "Project embedded symbols; preserved from V9 and verified additions")
+  )
 )

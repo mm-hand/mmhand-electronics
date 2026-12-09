@@ -1,4 +1,10 @@
 (fp_lib_table
   (version 7)
-  (lib (name "Library")(type "KiCad")(uri "${KIPRJMOD}/Library.pretty")(options "")(descr ""))
+  (lib
+    (name "MMHand_local")
+    (type "KiCad")
+    (uri "${KIPRJMOD}/MMHand_local.pretty")
+    (options "")
+    (descr "Frozen, verified placement-specific footprints; source imports retained separately")
+  )
 )

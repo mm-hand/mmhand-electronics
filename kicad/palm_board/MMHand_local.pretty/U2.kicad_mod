@@ -1,0 +1,1041 @@
+(footprint "U2"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "U2"
+		(at 0.0754 -2.25214 90)
+		(layer "B.SilkS")
+		(hide yes)
+		(uuid "ad676afd-d1f5-4ca0-b73f-68095279868c")
+		(effects
+			(font
+				(size 1.016 1.016)
+				(thickness 0.153)
+			)
+			(justify mirror)
+		)
+	)
+	(property "Value" "BX-PM2.54-1-15PY"
+		(at 0 4 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d70a2029-f733-439a-a59d-aab25bad463e")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Datasheet" "https://item.szlcsc.com/19218537.html"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1bda9cb7-dc97-4f78-b49d-68464820d7dc")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "插孔结构:1x15P;间距:2.54mm;行距:-;圆孔/方孔:方孔;安装类型:直插;排数:单排;总孔位数:15P;额定电流:3A;额定电压:-;插孔方向:顶部;塑高:8.5mm;工作温度范围:-40℃~+105℃;"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8bd02174-829c-4c64-a720-c1d47bf97052")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "LCSC Part" "C18078136"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "04d93ab3-16ad-4d39-a046-1134c5611f73")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "SYMBOL" "KH-2.54FH-1X15P-H8.5"
+		(at 0 0 90)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "1e504322-52bd-4db8-b389-d2349d662868")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "DEVICE" "KH-2.54FH-1X15P-H8.5"
+		(at 0 0 90)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "210aadf7-0f02-4c87-a107-8ae4389dff72")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "REUSE BLOCK" ""
+		(at 0 0 90)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "abc25119-3881-4451-8326-6d5edf7aa1c7")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "GROUP ID" ""
+		(at 0 0 90)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "95b7e09f-ab51-4994-9a30-3ec002fda110")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "CHANNEL ID" ""
+		(at 0 0 90)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "6d705e15-4039-4303-95bb-447b7dd4847d")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "LCSC PART NAME" "间距:2.54mm 1x15P 直插"
+		(at 0 0 90)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "62c3c82c-740d-4956-855a-7fd2e7b41ae9")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "SUPPLIERPART" "C18078136"
+		(at 0 0 90)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "4d5a5336-0f64-4c41-8736-1d2b32048eb0")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MANUFACTURER" "Bossie(博锡)"
+		(at 0 0 90)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "ae4e2c40-02d3-4ff0-bc8b-27e1c25336b8")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MANUFACTURERPART" "BX-PM2.54-1-15PY"
+		(at 0 0 90)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "f8e3d71a-cf22-4798-bc2e-8fb2de62aef9")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "SUPPLIER FOOTPRINT" "插件,P=2.54mm"
+		(at 0 0 90)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "a921f5e2-4b94-4f81-b78e-65cd3bde2e55")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "JLCPCB PART CLASS" "扩展库"
+		(at 0 0 90)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "ab02fb41-a94e-4aef-b2da-ef33e66f82d9")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "SUPPLIER" "LCSC"
+		(at 0 0 90)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "42e1e8d3-2578-44e4-b3ed-651e532ceab2")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "ADDINBOM" "yes"
+		(at 0 0 90)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "c5f215aa-eb5f-44e7-b9e7-f4a80001ac38")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "CONVERTTOPCB" "yes"
+		(at 0 0 90)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "69cf0be6-c91d-44de-b788-9bf91f39a19b")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "FOOTPRINTNAME" "HDR-TH_15P-P2.54-V-F"
+		(at 0 0 90)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "943a7dbd-d74b-4a27-93f8-662a29386f30")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MODELID" "38ff91cb466b435b8c8f2ba8086ca4a0"
+		(at 0 0 90)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "042b9210-bb73-4fb4-adbb-75af940a065c")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MODELNAME" "HDR-TH_15P-P2.54-V-F"
+		(at 0 0 90)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "89ef4cb7-024d-4782-91f8-7078aed2b9c6")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MODELTRANSFORM" "1515.745,98.425,0,0,0,0,0,0,-125.984"
+		(at 0 0 90)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "3a7a7da6-db1b-410d-ad72-b0f07ee410f0")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "HOLES STRUCTURE" "1x15P"
+		(at 0 0 90)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "d6b9a6e9-c3b5-4492-8a60-1b0fea623d1f")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "PITCH" "2.54mm"
+		(at 0 0 90)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "ead0ee10-9efb-408a-8dce-2daf2ba2b36e")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "ROW SPACING" "-"
+		(at 0 0 90)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "e822e791-77df-470f-971c-cf0a73a55a38")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "CIRCULAR HOLE / SQUARE HOLE" "方孔"
+		(at 0 0 90)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "82503796-cac4-4367-8232-76d9087dddf9")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MOUNTING TYPE" "直插"
+		(at 0 0 90)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "f3c26b03-0eab-4197-8ff9-5b9a7eff6a01")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "NUMBER OF ROWS" "单排"
+		(at 0 0 90)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "925235cd-2c45-4f78-85f9-258cbb72fc97")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "NUMBER OF HOLES" "15P"
+		(at 0 0 90)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "8e9db365-08d2-4dd1-970e-a328f989e079")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "CURRENT RATING (MAX)" "3A"
+		(at 0 0 90)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "3368233f-9564-4220-8418-66ed0274c9a3")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "VOLTAGE RATING (MAX)" "-"
+		(at 0 0 90)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "3c882de7-973c-491a-a575-c0818f404a30")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "HOLES DIRECTION" "顶部"
+		(at 0 0 90)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "9cf8aa2e-c4b9-400d-bf81-d65172a1176a")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "INSULATION HEIGHT" "8.5mm"
+		(at 0 0 90)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "de6ee0ed-ebb4-41bc-8302-377096ca4d3f")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "OPERATING TEMPERATURE RANGE" "-40℃~+105℃"
+		(at 0 0 90)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "eea1b1d7-48cc-467c-910c-7ca42606e407")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "ADD INTO BOM" ""
+		(at 0 0 90)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "7f04e4b0-5650-4350-8c57-30ed9c737327")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "CONTRIBUTOR" ""
+		(at 0 0 90)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "d7191dee-aa1c-4f8a-a564-6670491cb269")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "CONVERT TO PCB" ""
+		(at 0 0 90)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "59470757-54c0-474e-9d1a-1695e20a9f83")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "CURRENT - OUTPUT HIGH(IOH)" ""
+		(at 0 0 90)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "64157238-87cd-4aca-876f-9bb37087d4f1")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "CURRENT - OUTPUT LOW(IOL)" ""
+		(at 0 0 90)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "ff8e6edb-14e9-478f-93a5-4e6fe9732d4e")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "FREQUENCY - SWITCHING" ""
+		(at 0 0 90)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "9695f7c1-cd52-4f0c-a1da-849c792d013b")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "FUNCTION" ""
+		(at 0 0 90)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "6d81364c-0824-48ee-82e9-a2ca8c8ef5ea")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "LCSC Part Name" ""
+		(at 0 0 90)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "a6faaa2b-caf3-478f-be06-92878ecabc0a")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MANUFACTURER PART" "BX-PM2.54-1-15PY"
+		(at 0 0 90)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "d303cd40-81bc-43e5-8579-b96611bcaabf")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Manufacturer" "Bossie(博锡)"
+		(at 0 0 90)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "9972769f-7230-46d7-8973-b6e1f39b39de")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Manufacturer Part" ""
+		(at 0 0 90)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "4b31fc5a-5621-4b9f-9a13-ac55c4ad6240")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "NAMEALIAS" ""
+		(at 0 0 90)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "ec85fa07-9ddd-416e-9b4c-139713c82d19")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "NUMBER OF OUTPUTS" ""
+		(at 0 0 90)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "b8f0a8f1-dd7a-4a5e-96e6-d0c6dabefc88")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "OUTPUT CURRENT" ""
+		(at 0 0 90)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "89cd9ee7-3acd-4941-ac6e-e136071e1156")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "OUTPUT TYPE" ""
+		(at 0 0 90)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "4752e853-517a-4460-b22e-357bb6a2f713")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "OUTPUT VOLTAGE" ""
+		(at 0 0 90)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "6d788543-1550-4364-9af5-244148529121")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "QUIESCENT CURRENT" ""
+		(at 0 0 90)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "d6267f97-5acb-4f33-b64d-5683a47739d8")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "SPICEPRE" ""
+		(at 0 0 90)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "aa3b550c-4c3f-4744-b8bb-4670298ddf6c")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "SPICESYMBOLNAME" ""
+		(at 0 0 90)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "14426468-0f04-402d-b685-528c3c126418")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "SUPPLIER PART" "C18078136"
+		(at 0 0 90)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "78729175-2744-4287-ac7c-3caf25811f9b")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "SWITCH TUBE (BUILT-IN/EXTERNAL)" ""
+		(at 0 0 90)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "aea1cf13-b649-47c5-b2ce-582bd88bdb10")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "SYNCHRONOUS RECTIFIER" ""
+		(at 0 0 90)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "0941231c-3f20-458b-b9a0-68558a66b6ec")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Supplier" ""
+		(at 0 0 90)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "3f3b64a6-0645-4bcf-af64-c3ebab68fdd3")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Supplier Part" ""
+		(at 0 0 90)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "e5e24d53-641c-4299-9909-81423165cc13")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "TOPOLOGY" ""
+		(at 0 0 90)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "3c04be1f-800c-45bf-be90-b77757b6bc12")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "VOLTAGE - SUPPLY" ""
+		(at 0 0 90)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "a25efd8e-44bf-4d67-9201-8f6daf860fc6")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "VOLTAGE SUPPLY SOURCE" ""
+		(at 0 0 90)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "f21247c7-fb6b-4c7d-a485-0a708e348bcd")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "LCSC" "C18078136"
+		(at 0 0 90)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "35af4fc4-33be-488b-9597-af7e13642b32")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MPN" "BX-PM2.54-1-15PY"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1654b4ba-a970-4906-a8ef-d96bc83a2a17")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Procurement" "SELECTED; fresh domestic receipt2026-10-22; same electrical specification"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2f7eca41-94f5-4d23-9af4-63a87b13d761")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -19.3 -1.27)
+		(end -19.3 1.27)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "14376f32-172a-4e3d-9272-324eb45774d0")
+	)
+	(fp_line
+		(start -17.14 -1.27)
+		(end -19.3 -1.27)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "63edc815-4947-4a3f-8cac-e7bde336a19a")
+	)
+	(fp_line
+		(start 19.3 -1.27)
+		(end 19.05 -1.27)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3f9ebdf4-2223-4a8f-9f2a-6f08c61096cb")
+	)
+	(fp_line
+		(start 19.3 1.27)
+		(end 19.3 -1.27)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "812e174d-3ef7-4440-a54d-9e56601da342")
+	)
+	(fp_circle
+		(center -19.25 1.25)
+		(end -19.22 1.25)
+		(stroke
+			(width 0.06)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "f43afd89-a0d1-4faf-9a85-728456344afc")
+	)
+	(fp_line
+		(start -19.25 -1.25)
+		(end 19.25 -1.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "4de872e7-ca51-43d8-9afd-5c1232304dc5")
+	)
+	(fp_line
+		(start -19.25 1.25)
+		(end -19.25 -1.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "ca9bb971-ed5c-4f23-9907-f29aebfe5046")
+	)
+	(fp_line
+		(start 19.25 -1.25)
+		(end 19.25 1.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "6da7dc59-136d-4fd9-b313-4b94a03f667a")
+	)
+	(fp_line
+		(start 19.25 1.25)
+		(end -19.25 1.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "c06f1b16-a5a6-4a19-8c78-a5963dfa212c")
+	)
+	(fp_line
+		(start -19.3 1.27)
+		(end 19.3 1.27)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "23fb1d03-2895-4add-973c-2dd8d64cb19a")
+	)
+	(fp_line
+		(start 19.05 -1.27)
+		(end -17.14 -1.27)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "55cb2701-269a-4344-b9cc-f51e4ff399f2")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "a34522d6-b8e6-4a86-ae78-fadcc5782521")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole rect
+		(at -17.78 0)
+		(size 1.7 1.575)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "7c1132d9-d04d-430a-bc51-99374a36974a")
+	)
+	(pad "2" thru_hole circle
+		(at -15.24 0)
+		(size 1.7 1.7)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "5c710ac6-5592-4ad1-a72a-b4253079bc4c")
+	)
+	(pad "3" thru_hole circle
+		(at -12.7 0)
+		(size 1.7 1.7)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "38fa894c-b74c-4b9c-aa96-16c97f480034")
+	)
+	(pad "4" thru_hole circle
+		(at -10.16 0)
+		(size 1.7 1.7)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "97029d7b-ff4b-460b-8ad8-25400931e555")
+	)
+	(pad "5" thru_hole circle
+		(at -7.62 0)
+		(size 1.7 1.7)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "c2b2e904-54ce-452a-bb1e-d66888de69f6")
+	)
+	(pad "6" thru_hole circle
+		(at -5.08 0)
+		(size 1.7 1.7)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "6a7c5d02-7661-4497-8363-290d2ec5c3ed")
+	)
+	(pad "7" thru_hole circle
+		(at -2.54 0)
+		(size 1.7 1.7)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "b167a3e5-0486-409e-be48-9233bb35ecda")
+	)
+	(pad "8" thru_hole circle
+		(at 0 0)
+		(size 1.7 1.7)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "949f38c3-7008-46ab-a7b3-d74ae7a924d0")
+	)
+	(pad "9" thru_hole circle
+		(at 2.54 0)
+		(size 1.7 1.7)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "b450ed7c-1c6a-45f0-95ce-e3dbee114865")
+	)
+	(pad "10" thru_hole circle
+		(at 5.08 0)
+		(size 1.7 1.7)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "47b35517-9e04-4965-b421-106fe2435c5f")
+	)
+	(pad "11" thru_hole circle
+		(at 7.62 0)
+		(size 1.7 1.7)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "12467902-6adb-43ff-8d77-abed277d3496")
+	)
+	(pad "12" thru_hole circle
+		(at 10.16 0)
+		(size 1.7 1.7)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "24a8057f-d06b-4ce5-b13b-fa440cca3782")
+	)
+	(pad "13" thru_hole circle
+		(at 12.7 0)
+		(size 1.7 1.7)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "249aada2-96ab-4d42-861e-01b1dd3fc2e9")
+	)
+	(pad "14" thru_hole circle
+		(at 15.24 0)
+		(size 1.7 1.7)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "18a0e4bc-d39d-47b3-9cde-2338f151e63b")
+	)
+	(pad "15" thru_hole circle
+		(at 17.78 0)
+		(size 1.7 1.7)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "5517b517-4a37-4dbb-9a55-6fb4e75f2c1e")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/../../../../models/dimensioned/BX_PM254_1_15PY_CORRECTED_TAILS.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

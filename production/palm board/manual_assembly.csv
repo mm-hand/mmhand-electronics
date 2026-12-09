@@ -1,0 +1,4 @@
+﻿Designator,Val,Package,Mid X,Mid Y,Rotation,Layer,LCSC,Assembly
+CN1,XT30PW(2+2)-M.G.B,CN1,3.85,26.9045,-90.0,top,C19268030,factory THT or hybrid
+U1,BX-PM2.54-1-15PY,U1,13.8735,21.9424,-90.0,top,C18078136,factory THT or hybrid
+U2,BX-PM2.54-1-15PY,U2,29.1135,21.9424,-90.0,top,C18078136,factory THT or hybrid

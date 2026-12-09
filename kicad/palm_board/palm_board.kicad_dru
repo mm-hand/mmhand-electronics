@@ -1,5 +1,0 @@
-(version 1)
-
-(rule "pwr 3.3v"
-(condition "A.Layer == 'In2.Cu'")
-(constraint edge_clearance (min 1mm)))
