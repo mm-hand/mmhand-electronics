@@ -878,7 +878,7 @@
     (on_board yes)
     (in_pos_files yes)
     (duplicate_pin_numbers_are_jumpers no)
-    (property "Reference" ""
+    (property "Reference" "CN"
       (at 0 0 0)
       (show_name no)
       (do_not_autoplace no)
@@ -888,7 +888,7 @@
         )
       )
     )
-    (property "Value" ""
+    (property "Value" "22035035"
       (at 0 0 0)
       (show_name no)
       (do_not_autoplace no)
@@ -898,18 +898,7 @@
         )
       )
     )
-    (property "Footprint" ""
-      (at 0 0 0)
-      (show_name no)
-      (do_not_autoplace no)
-      (hide yes)
-      (effects
-        (font
-          (size 1.27 1.27)
-        )
-      )
-    )
-    (property "Datasheet" ""
+    (property "Footprint" "MMHand_local:CONN-TH_22035035"
       (at 0 0 0)
       (show_name no)
       (do_not_autoplace no)
@@ -920,7 +909,18 @@
         )
       )
     )
-    (property "Description" "插针结构:1x3P;间距:2.5mm;安装方式:直插;参考系列:Mini-SPOX(5264);总PIN数:3P;排数:1;每排PIN数:3;行距:-;额定电流:3A;触头材质:黄铜;触头镀层:锡;工作温度:-55℃~+105℃;"
+    (property "Datasheet" "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/526/5267/022035035_sd.pdf"
+      (at 0 0 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Description" "Molex 22035035 Mini-SPOX 2.50 mm 3-way vertical header; 1 GND, 2 +12V, 3 DATA"
       (at 0 0 0)
       (show_name no)
       (do_not_autoplace no)

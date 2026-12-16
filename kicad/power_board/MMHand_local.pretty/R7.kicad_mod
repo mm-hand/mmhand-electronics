@@ -606,7 +606,7 @@
 		(uuid "d94b97ae-4c79-448f-af35-0e025e85654e")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/../../../../models/preserved/hand_ctrl_R12_R_0603_1608Metric.step"
+	(model "${KIPRJMOD}/../../3d/components/hand_ctrl_R12_R_0603_1608Metric.step"
 		(offset
 			(xyz 0 0 0)
 		)

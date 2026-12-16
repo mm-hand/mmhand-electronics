@@ -2662,7 +2662,7 @@
 			(checksum "F6681D640EE6A544A039D242D5A4DE2B")
 		)
 	)
-	(model "${KIPRJMOD}/../../../../models/dimensioned/AMASS_XT30PW_2plus2_M_G_B_corrected_tails.step"
+	(model "${KIPRJMOD}/../../3d/components/AMASS_XT30PW_2plus2_M_G_B_corrected_tails.step"
 		(offset
 			(xyz -0.175 -3.85 0)
 		)

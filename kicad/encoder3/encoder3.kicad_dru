@@ -1,14 +1,8 @@
 (version 1)
-# Existing frame collision 2026-12-09: owner will adapt the structure for C5361242.
-# Scope: named socket at the matching relief only; no exemption for any other footprint.
-# This text does not establish fit to the unmodified reference frame.
-# Footprint courtyards on F.Cu are checked against the measured STEP boss outlines.
-# Mechanical bores are represented by board-only mounting footprints.
-(rule "Mechanical boss 1 component clearance"
-  (layer "F.Cu")
-  (condition "A.Type == 'Footprint' && A.intersectsArea('MECH_BOSS_1_NO_COMPONENTS') && A.Reference != 'LOC1' && A.Reference != 'LOC2' && A.Reference != 'MH1' && A.Reference != 'MH2'")
-  (constraint disallow footprint))
-(rule "Mechanical boss 2 component clearance"
-  (layer "F.Cu")
-  (condition "A.Type == 'Footprint' && A.intersectsArea('MECH_BOSS_2_NO_COMPONENTS') && A.Reference != 'LOC1' && A.Reference != 'LOC2' && A.Reference != 'MH1' && A.Reference != 'MH2' && A.Reference != 'J4'")
-  (constraint disallow footprint))
+# Native B.Cu rule areas protect screw-head pours and 3 mm trace/via radii.
+# Only LOC1's trace area has two slots, along U4 pins 1 and 2. No via opening.
+# Also enforce the full head exclusion against electrically connected pads.
+(rule "Rear screw heads - electrical pads"
+  (layer "B.Cu")
+  (condition "A.Type == 'Pad' && A.NetName != '' && A.intersectsArea('*_REAR_HEAD_GND_CLEAR')")
+  (constraint disallow pad))

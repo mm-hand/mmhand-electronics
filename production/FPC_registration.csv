@@ -1,0 +1,25 @@
+﻿Flex,End,Mated socket,Exposed face,Pin,Flex net,Socket net,Lateral error mm,Axial delta mm,Insertion mm (nominal)
+fpc_encoder1_to_encoder2,J1,encoder1.J4,front,1,/GND,GND,0.0,0.174991,1.125009
+fpc_encoder1_to_encoder2,J1,encoder1.J4,front,2,/MISO,/MISO,0.0,0.174991,1.125009
+fpc_encoder1_to_encoder2,J1,encoder1.J4,front,3,/CLK,/CLK,0.0,0.174991,1.125009
+fpc_encoder1_to_encoder2,J1,encoder1.J4,front,4,/MOSI,/MOSI,0.0,0.174991,1.125009
+fpc_encoder1_to_encoder2,J1,encoder1.J4,front,5,/CSn,/CSn,0.0,0.174991,1.125009
+fpc_encoder1_to_encoder2,J1,encoder1.J4,front,6,/VCC_3V3,/VCC,0.0,0.174991,1.125009
+fpc_encoder1_to_encoder2,J2,encoder2.J4,front,1,/GND,GND,0.0,0.175,1.125
+fpc_encoder1_to_encoder2,J2,encoder2.J4,front,2,/MISO,/MISO,0.0,0.175,1.125
+fpc_encoder1_to_encoder2,J2,encoder2.J4,front,3,/CLK,/CLK,0.0,0.175,1.125
+fpc_encoder1_to_encoder2,J2,encoder2.J4,front,4,/MOSI,/MISO-Link,0.0,0.175,1.125
+fpc_encoder1_to_encoder2,J2,encoder2.J4,front,5,/CSn,/CSn,0.0,0.175,1.125
+fpc_encoder1_to_encoder2,J2,encoder2.J4,front,6,/VCC_3V3,/VCC,0.0,0.175,1.125
+fpc_encoder2_to_encoder3,J1,encoder3.J4,back,1,/GND,GND,0.0,0.175001,1.124999
+fpc_encoder2_to_encoder3,J1,encoder3.J4,back,2,/MISO_RETURN,/MISO_RETURN,0.0,0.175001,1.124999
+fpc_encoder2_to_encoder3,J1,encoder3.J4,back,3,/CLK,/CLK,1e-06,0.175001,1.124999
+fpc_encoder2_to_encoder3,J1,encoder3.J4,back,4,/MISO_LINK,/MISO-Link,0.0,0.175001,1.124999
+fpc_encoder2_to_encoder3,J1,encoder3.J4,back,5,/CSn,/CSn,1e-06,0.175001,1.124999
+fpc_encoder2_to_encoder3,J1,encoder3.J4,back,6,/VCC_3V3,/VCC,0.0,0.175001,1.124999
+fpc_encoder2_to_encoder3,J2,encoder2.J1,front,1,/GND,GND,0.0,0.175,1.125
+fpc_encoder2_to_encoder3,J2,encoder2.J1,front,2,/MISO_RETURN,/MISO,0.0,0.175,1.125
+fpc_encoder2_to_encoder3,J2,encoder2.J1,front,3,/CLK,/CLK,0.0,0.175,1.125
+fpc_encoder2_to_encoder3,J2,encoder2.J1,front,4,/MISO_LINK,/MOSI,0.0,0.175,1.125
+fpc_encoder2_to_encoder3,J2,encoder2.J1,front,5,/CSn,/CSn,0.0,0.175,1.125
+fpc_encoder2_to_encoder3,J2,encoder2.J1,front,6,/VCC_3V3,/VCC,0.0,0.175,1.125

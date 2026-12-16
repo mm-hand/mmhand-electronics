@@ -1,7 +1,7 @@
-﻿Pin,A end,Signal A,B end,Signal B,Contact face A,Contact face B
-1,encoder1.J4,GND,encoder2.J4,GND,front,front
-2,encoder1.J4,/MISO,encoder2.J4,/MISO,front,front
-3,encoder1.J4,/CLK,encoder2.J4,/CLK,front,front
-4,encoder1.J4,/MOSI,encoder2.J4,/MISO-Link,front,front
-5,encoder1.J4,/CSn,encoder2.J4,/CSn,front,front
-6,encoder1.J4,/VCC,encoder2.J4,/VCC,front,front
+﻿Pin,A end,Signal A,B end,Signal B,Contact face A,Contact face B,Flex net,Flex end A,Flex end B,PI opposite A,PI opposite B
+1,encoder1.J4,GND,encoder2.J4,GND,front,front,/GND,J1,J2,pib_0.225.gbr,pib_0.225.gbr
+2,encoder1.J4,/MISO,encoder2.J4,/MISO,front,front,/MISO,J1,J2,pib_0.225.gbr,pib_0.225.gbr
+3,encoder1.J4,/CLK,encoder2.J4,/CLK,front,front,/CLK,J1,J2,pib_0.225.gbr,pib_0.225.gbr
+4,encoder1.J4,/MOSI,encoder2.J4,/MISO-Link,front,front,/MOSI,J1,J2,pib_0.225.gbr,pib_0.225.gbr
+5,encoder1.J4,/CSn,encoder2.J4,/CSn,front,front,/CSn,J1,J2,pib_0.225.gbr,pib_0.225.gbr
+6,encoder1.J4,/VCC,encoder2.J4,/VCC,front,front,/VCC_3V3,J1,J2,pib_0.225.gbr,pib_0.225.gbr

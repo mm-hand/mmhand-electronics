@@ -1,0 +1,193 @@
+﻿Instance,Board,Panel rotation,Source reference,Panel reference
+1,palm board,0,C10,C1010
+1,palm board,0,C11,C1011
+1,palm board,0,C12,C1012
+1,palm board,0,C13,C1013
+1,palm board,0,C14,C1014
+1,palm board,0,C19,C1019
+1,palm board,0,C2,C1002
+1,palm board,0,C20,C1020
+1,palm board,0,C21,C1021
+1,palm board,0,C30,C1030
+1,palm board,0,C31,C1031
+1,palm board,0,CN1,CN1001
+1,palm board,0,D2,D1002
+1,palm board,0,J1,J1001
+1,palm board,0,J2,J1002
+1,palm board,0,J4,J1004
+1,palm board,0,L2,L1002
+1,palm board,0,R1,R1001
+1,palm board,0,R12,R1012
+1,palm board,0,R15,R1015
+1,palm board,0,R16,R1016
+1,palm board,0,R18,R1018
+1,palm board,0,R19,R1019
+1,palm board,0,R2,R1002
+1,palm board,0,R3,R1003
+1,palm board,0,R30,R1030
+1,palm board,0,R31,R1031
+1,palm board,0,R8,R1008
+1,palm board,0,R9,R1009
+1,palm board,0,SPI-OP1,SPI-OP1001
+1,palm board,0,SPI-OP2,SPI-OP1002
+1,palm board,0,SPI-P1,SPI-P1001
+1,palm board,0,SPI-P2,SPI-P1002
+1,palm board,0,SPI-P3,SPI-P1003
+1,palm board,0,SPI-P4,SPI-P1004
+1,palm board,0,SPI-P5,SPI-P1005
+1,palm board,0,U1,U1001
+1,palm board,0,U2,U1002
+1,palm board,0,U28,U1028
+1,palm board,0,U30,U1030
+1,palm board,0,U31,U1031
+1,palm board,0,U4,U1004
+1,palm board,0,USPI-P1,USPI-P1001
+1,palm board,0,USPI-P2,USPI-P1002
+1,palm board,0,USPI-P3,USPI-P1003
+1,palm board,0,USPI-P4,USPI-P1004
+1,palm board,0,USPI-P5,USPI-P1005
+2,motor control board,0,C10,C2010
+2,motor control board,0,C11,C2011
+2,motor control board,0,C12,C2012
+2,motor control board,0,C13,C2013
+2,motor control board,0,C14,C2014
+2,motor control board,0,C15,C2015
+2,motor control board,0,C16,C2016
+2,motor control board,0,C17,C2017
+2,motor control board,0,C18,C2018
+2,motor control board,0,C19,C2019
+2,motor control board,0,C2,C2002
+2,motor control board,0,C20,C2020
+2,motor control board,0,C21,C2021
+2,motor control board,0,C22,C2022
+2,motor control board,0,C23,C2023
+2,motor control board,0,C24,C2024
+2,motor control board,0,C25,C2025
+2,motor control board,0,C26,C2026
+2,motor control board,0,C27,C2027
+2,motor control board,0,C3,C2003
+2,motor control board,0,C31,C2031
+2,motor control board,0,C32,C2032
+2,motor control board,0,C33,C2033
+2,motor control board,0,C34,C2034
+2,motor control board,0,C35,C2035
+2,motor control board,0,C36,C2036
+2,motor control board,0,C4,C2004
+2,motor control board,0,C5,C2005
+2,motor control board,0,C6,C2006
+2,motor control board,0,C7,C2007
+2,motor control board,0,C8,C2008
+2,motor control board,0,C9,C2009
+2,motor control board,0,D1,D2001
+2,motor control board,0,D2,D2002
+2,motor control board,0,H1,H2001
+2,motor control board,0,H2,H2002
+2,motor control board,0,J10,J2010
+2,motor control board,0,J11,J2011
+2,motor control board,0,J12,J2012
+2,motor control board,0,J2,J2002
+2,motor control board,0,J3,J2003
+2,motor control board,0,J4,J2004
+2,motor control board,0,J5,J2005
+2,motor control board,0,L1,L2001
+2,motor control board,0,L2,L2002
+2,motor control board,0,Q1,Q2001
+2,motor control board,0,Q2,Q2002
+2,motor control board,0,Q3,Q2003
+2,motor control board,0,Q4,Q2004
+2,motor control board,0,R1,R2001
+2,motor control board,0,R10,R2010
+2,motor control board,0,R11,R2011
+2,motor control board,0,R12,R2012
+2,motor control board,0,R13,R2013
+2,motor control board,0,R14,R2014
+2,motor control board,0,R15,R2015
+2,motor control board,0,R16,R2016
+2,motor control board,0,R17,R2017
+2,motor control board,0,R18,R2018
+2,motor control board,0,R19,R2019
+2,motor control board,0,R2,R2002
+2,motor control board,0,R20,R2020
+2,motor control board,0,R21,R2021
+2,motor control board,0,R22,R2022
+2,motor control board,0,R23,R2023
+2,motor control board,0,R24,R2024
+2,motor control board,0,R25,R2025
+2,motor control board,0,R26,R2026
+2,motor control board,0,R27,R2027
+2,motor control board,0,R28,R2028
+2,motor control board,0,R29,R2029
+2,motor control board,0,R3,R2003
+2,motor control board,0,R30,R2030
+2,motor control board,0,R36,R2036
+2,motor control board,0,R4,R2004
+2,motor control board,0,R5,R2005
+2,motor control board,0,R6,R2006
+2,motor control board,0,R7,R2007
+2,motor control board,0,R8,R2008
+2,motor control board,0,R9,R2009
+2,motor control board,0,U1,U2001
+2,motor control board,0,U10,U2010
+2,motor control board,0,U11,U2011
+2,motor control board,0,U12,U2012
+2,motor control board,0,U2,U2002
+2,motor control board,0,U3,U2003
+2,motor control board,0,U30,U2030
+2,motor control board,0,U31,U2031
+2,motor control board,0,U32,U2032
+2,motor control board,0,U4,U2004
+2,motor control board,0,U5,U2005
+2,motor control board,0,U6,U2006
+2,motor control board,0,U7,U2007
+2,motor control board,0,U8,U2008
+2,motor control board,0,U9,U2009
+3,power board,0,C1,C3001
+3,power board,0,C10,C3010
+3,power board,0,C11,C3011
+3,power board,0,C12,C3012
+3,power board,0,C13,C3013
+3,power board,0,C14,C3014
+3,power board,0,C15,C3015
+3,power board,0,C16,C3016
+3,power board,0,C17,C3017
+3,power board,0,C18,C3018
+3,power board,0,C19,C3019
+3,power board,0,C2,C3002
+3,power board,0,C3,C3003
+3,power board,0,C4,C3004
+3,power board,0,C5,C3005
+3,power board,0,C6,C3006
+3,power board,0,C7,C3007
+3,power board,0,C8,C3008
+3,power board,0,C9,C3009
+3,power board,0,CN1,CN3001
+3,power board,0,CN10,CN3010
+3,power board,0,CN11,CN3011
+3,power board,0,CN12,CN3012
+3,power board,0,CN13,CN3013
+3,power board,0,CN15,CN3015
+3,power board,0,CN17,CN3017
+3,power board,0,CN18,CN3018
+3,power board,0,CN19,CN3019
+3,power board,0,CN2,CN3002
+3,power board,0,CN20,CN3020
+3,power board,0,CN21,CN3021
+3,power board,0,CN22,CN3022
+3,power board,0,CN3,CN3003
+3,power board,0,CN5,CN3005
+3,power board,0,CN6,CN3006
+3,power board,0,CN7,CN3007
+3,power board,0,CN9,CN3009
+3,power board,0,D1,D3001
+3,power board,0,J1,J3001
+3,power board,0,J2,J3002
+3,power board,0,J3,J3003
+3,power board,0,J4,J3004
+3,power board,0,J7,J3007
+3,power board,0,J8,J3008
+3,power board,0,J9,J3009
+3,power board,0,Q1,Q3001
+3,power board,0,R6,R3006
+3,power board,0,R7,R3007
+3,power board,0,U1,U3001
+3,power board,0,U2,U3002

@@ -495,7 +495,7 @@
 		(uuid "7351b907-7ccf-485e-ad1f-59ab2b0a517a")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/../../../../models/kicad_components/ff2dee3fae4da6045a727d5531bfa03fa29352f740971584931e711dc34dba55/JST_SH_SM08B-SRSS-TB_1x08-1MP_P1.00mm_Horizontal.step"
+	(model "${KIPRJMOD}/../../3d/components/JST_SH_SM08B-SRSS-TB_1x08-1MP_P1.00mm_Horizontal.step"
 		(offset
 			(xyz 0 0 0)
 		)

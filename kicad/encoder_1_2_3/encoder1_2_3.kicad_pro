@@ -303,10 +303,11 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "../../production/encoder1_2_3/",
       "specctra_dsn": "",
-      "step": "",
-      "vrml": ""
+      "step": "../../3d/encoder1_2_3/encoder1_2_3.step",
+      "vrml": "",
+      "pos_files": "../../production/encoder1_2_3/"
     },
     "page_layout_descr_file": ""
   },

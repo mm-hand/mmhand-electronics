@@ -1,14 +1,7 @@
 (version 1)
-# Existing frame collision 2026-12-09: owner will adapt the structure for C5361242.
-# Scope: named socket at the matching relief only; no exemption for any other footprint.
-# This text does not establish fit to the unmodified reference frame.
-# Footprint courtyards on F.Cu are checked against the measured STEP boss outlines.
-# Mechanical bores are represented by board-only mounting footprints.
-(rule "Mechanical boss 1 component clearance"
-  (layer "F.Cu")
-  (condition "A.Type == 'Footprint' && A.intersectsArea('MECH_BOSS_1_NO_COMPONENTS') && A.Reference != 'LOC1' && A.Reference != 'LOC2' && A.Reference != 'MH1' && A.Reference != 'MH2'")
-  (constraint disallow footprint))
-(rule "Mechanical boss 2 component clearance"
-  (layer "F.Cu")
-  (condition "A.Type == 'Footprint' && A.intersectsArea('MECH_BOSS_2_NO_COMPONENTS') && A.Reference != 'LOC1' && A.Reference != 'LOC2' && A.Reference != 'MH1' && A.Reference != 'MH2' && A.Reference != 'J4'")
-  (constraint disallow footprint))
+# Encoder 1 | Mechanical reference 2026-12-14 | dimensions in mm.
+# Native B.Cu rule areas in the PCB enforce the following (no exceptions):
+# E1_<hole>_B_TRACK_VIA_R3  : no tracks or vias within R3 of each bore axis.
+# E1_<hole>_B_HEAD_NO_FILL_R*: no poured copper under head + 0.60 radial.
+# Head diameters: MH1/MH2 = 2.8, LOC1/LOC2 = 1.8. If a bore is moved,
+# re-center both named areas on it; they are clipped at the board perimeter.

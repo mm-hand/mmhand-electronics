@@ -211,7 +211,7 @@
 		(uuid "a41af507-cc45-49a7-85b9-5d1d12528d08")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/../../../../models/kicad_components/28e07de8c1f2b5ebc54df87219034ccc5297747c2056011e31ae8d0eb0a6acc6/FFC-SMD_P0.50-WS-6P.step"
+	(model "${KIPRJMOD}/../../3d/components/FFC-SMD_P0.50-WS-6P.step"
 		(offset
 			(xyz -1.25 1.06 0.05)
 		)

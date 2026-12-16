@@ -1,19 +1,12 @@
 (version 1)
-# Existing frame collision 2026-12-09: owner will adapt the structure for C5361242.
-# Scope: named socket at the matching relief only; no exemption for any other footprint.
-# This text does not establish fit to the unmodified reference frame.
-# Footprint courtyards on F.Cu are checked against the measured STEP boss outlines.
-# Mechanical bores are represented by board-only mounting footprints.
-(rule "Mechanical boss 1 component clearance"
+# Mechanical datum: encoder2, 2026-12-14. Keepout geometry lives in the PCB.
+# Per bore: B.Cu track/via copper radius 3.00; pour radius 2.00 (MH) / 1.50 (LOC).
+# The right-hand 0.46 mm score margin on both layers also excludes SMD pads.
+(rule "Front score pad margin"
   (layer "F.Cu")
-  (condition "A.Type == 'Footprint' && A.intersectsArea('MECH_BOSS_1_NO_COMPONENTS') && A.Reference != 'LOC1' && A.Reference != 'LOC2' && A.Reference != 'LOC3' && A.Reference != 'LOC4' && A.Reference != 'MH1' && A.Reference != 'MH2'")
-  (constraint disallow footprint))
-# Locked J4: STEP checks the full body and terminals at this mating position.
-(rule "Mechanical boss 2 component clearance"
-  (layer "F.Cu")
-  (condition "A.Type == 'Footprint' && A.intersectsArea('MECH_BOSS_2_NO_COMPONENTS') && A.Reference != 'LOC1' && A.Reference != 'LOC2' && A.Reference != 'LOC3' && A.Reference != 'LOC4' && A.Reference != 'MH1' && A.Reference != 'MH2' && A.Reference != 'J4'")
-  (constraint disallow footprint))
-(rule "Mechanical boss 3 component clearance"
-  (layer "F.Cu")
-  (condition "A.Type == 'Footprint' && A.intersectsArea('MECH_BOSS_3_NO_COMPONENTS') && A.Reference != 'LOC1' && A.Reference != 'LOC2' && A.Reference != 'LOC3' && A.Reference != 'LOC4' && A.Reference != 'MH1' && A.Reference != 'MH2' && A.Reference != 'J1' && A.Reference != 'J4'")
-  (constraint disallow footprint))
+  (condition "A.Type == 'Pad' && A.intersectsArea('F.Cu_V_SCORE_0.46')")
+  (constraint disallow pad))
+(rule "Back score pad margin"
+  (layer "B.Cu")
+  (condition "A.Type == 'Pad' && A.intersectsArea('B.Cu_V_SCORE_0.46')")
+  (constraint disallow pad))

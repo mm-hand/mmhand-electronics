@@ -1,155 +1,31 @@
 (version 1)
+# Individual screw masks are native PCB rule areas.
 
-(rule "Board_0-Mechanical boss 1 component clearance"
+# Encoder 1 | Mechanical reference 2026-12-14 | dimensions in mm.
+# Native B.Cu rule areas in the PCB enforce the following (no exceptions):
+# E1_<hole>_B_TRACK_VIA_R3  : no tracks or vias within R3 of each bore axis.
+# E1_<hole>_B_HEAD_NO_FILL_R*: no poured copper under head + 0.60 radial.
+# Head diameters: MH1/MH2 = 2.8, LOC1/LOC2 = 1.8. If a bore is moved,
+# re-center both named areas on it; they are clipped at the board perimeter.
+
+
+# Mechanical datum: encoder2, 2026-12-14. Keepout geometry lives in the PCB.
+# Per bore: B.Cu track/via copper radius 3.00; pour radius 2.00 (MH) / 1.50 (LOC).
+# The right-hand 0.46 mm score margin on both layers also excludes SMD pads.
+(rule "Front score pad margin"
   (layer "F.Cu")
-  (condition "A.Type == 'Footprint' && A.intersectsArea('MECH_BOSS_1_NO_COMPONENTS') && A.Reference != 'LOC1' && A.Reference != 'LOC2' && A.Reference != 'MH1' && A.Reference != 'MH2'")
-  (constraint disallow footprint))
-(rule "Board_0-Mechanical boss 2 component clearance"
-  (layer "F.Cu")
-  (condition "A.Type == 'Footprint' && A.intersectsArea('MECH_BOSS_2_NO_COMPONENTS') && A.Reference != 'LOC1' && A.Reference != 'LOC2' && A.Reference != 'MH1' && A.Reference != 'MH2' && A.Reference != 'J4'")
-  (constraint disallow footprint))
-(rule "Board_1-Mechanical boss 1 component clearance"
-  (layer "F.Cu")
-  (condition "A.Type == 'Footprint' && A.intersectsArea('MECH_BOSS_1_NO_COMPONENTS') && A.Reference != 'LOC1' && A.Reference != 'LOC2' && A.Reference != 'MH1' && A.Reference != 'MH2'")
-  (constraint disallow footprint))
-(rule "Board_1-Mechanical boss 2 component clearance"
-  (layer "F.Cu")
-  (condition "A.Type == 'Footprint' && A.intersectsArea('MECH_BOSS_2_NO_COMPONENTS') && A.Reference != 'LOC1' && A.Reference != 'LOC2' && A.Reference != 'MH1' && A.Reference != 'MH2' && A.Reference != 'J4'")
-  (constraint disallow footprint))
-(rule "Board_2-Mechanical boss 1 component clearance"
-  (layer "F.Cu")
-  (condition "A.Type == 'Footprint' && A.intersectsArea('MECH_BOSS_1_NO_COMPONENTS') && A.Reference != 'LOC1' && A.Reference != 'LOC2' && A.Reference != 'MH1' && A.Reference != 'MH2'")
-  (constraint disallow footprint))
-(rule "Board_2-Mechanical boss 2 component clearance"
-  (layer "F.Cu")
-  (condition "A.Type == 'Footprint' && A.intersectsArea('MECH_BOSS_2_NO_COMPONENTS') && A.Reference != 'LOC1' && A.Reference != 'LOC2' && A.Reference != 'MH1' && A.Reference != 'MH2' && A.Reference != 'J4'")
-  (constraint disallow footprint))
-(rule "Board_3-Mechanical boss 1 component clearance"
-  (layer "F.Cu")
-  (condition "A.Type == 'Footprint' && A.intersectsArea('MECH_BOSS_1_NO_COMPONENTS') && A.Reference != 'LOC1' && A.Reference != 'LOC2' && A.Reference != 'MH1' && A.Reference != 'MH2'")
-  (constraint disallow footprint))
-(rule "Board_3-Mechanical boss 2 component clearance"
-  (layer "F.Cu")
-  (condition "A.Type == 'Footprint' && A.intersectsArea('MECH_BOSS_2_NO_COMPONENTS') && A.Reference != 'LOC1' && A.Reference != 'LOC2' && A.Reference != 'MH1' && A.Reference != 'MH2' && A.Reference != 'J4'")
-  (constraint disallow footprint))
-(rule "Board_4-Mechanical boss 1 component clearance"
-  (layer "F.Cu")
-  (condition "A.Type == 'Footprint' && A.intersectsArea('MECH_BOSS_1_NO_COMPONENTS') && A.Reference != 'LOC1' && A.Reference != 'LOC2' && A.Reference != 'MH1' && A.Reference != 'MH2'")
-  (constraint disallow footprint))
-(rule "Board_4-Mechanical boss 2 component clearance"
-  (layer "F.Cu")
-  (condition "A.Type == 'Footprint' && A.intersectsArea('MECH_BOSS_2_NO_COMPONENTS') && A.Reference != 'LOC1' && A.Reference != 'LOC2' && A.Reference != 'MH1' && A.Reference != 'MH2' && A.Reference != 'J4'")
-  (constraint disallow footprint))
-(rule "Board_5-Mechanical boss 1 component clearance"
-  (layer "F.Cu")
-  (condition "A.Type == 'Footprint' && A.intersectsArea('MECH_BOSS_1_NO_COMPONENTS') && A.Reference != 'LOC1' && A.Reference != 'LOC2' && A.Reference != 'LOC3' && A.Reference != 'LOC4' && A.Reference != 'MH1' && A.Reference != 'MH2'")
-  (constraint disallow footprint))
-# Locked J4: STEP checks the full body and terminals at this mating position.
-(rule "Board_5-Mechanical boss 2 component clearance"
-  (layer "F.Cu")
-  (condition "A.Type == 'Footprint' && A.intersectsArea('MECH_BOSS_2_NO_COMPONENTS') && A.Reference != 'LOC1' && A.Reference != 'LOC2' && A.Reference != 'LOC3' && A.Reference != 'LOC4' && A.Reference != 'MH1' && A.Reference != 'MH2' && A.Reference != 'J4'")
-  (constraint disallow footprint))
-(rule "Board_5-Mechanical boss 3 component clearance"
-  (layer "F.Cu")
-  (condition "A.Type == 'Footprint' && A.intersectsArea('MECH_BOSS_3_NO_COMPONENTS') && A.Reference != 'LOC1' && A.Reference != 'LOC2' && A.Reference != 'LOC3' && A.Reference != 'LOC4' && A.Reference != 'MH1' && A.Reference != 'MH2' && A.Reference != 'J1' && A.Reference != 'J4'")
-  (constraint disallow footprint))
-(rule "Board_6-Mechanical boss 1 component clearance"
-  (layer "F.Cu")
-  (condition "A.Type == 'Footprint' && A.intersectsArea('MECH_BOSS_1_NO_COMPONENTS') && A.Reference != 'LOC1' && A.Reference != 'LOC2' && A.Reference != 'LOC3' && A.Reference != 'LOC4' && A.Reference != 'MH1' && A.Reference != 'MH2'")
-  (constraint disallow footprint))
-# Locked J4: STEP checks the full body and terminals at this mating position.
-(rule "Board_6-Mechanical boss 2 component clearance"
-  (layer "F.Cu")
-  (condition "A.Type == 'Footprint' && A.intersectsArea('MECH_BOSS_2_NO_COMPONENTS') && A.Reference != 'LOC1' && A.Reference != 'LOC2' && A.Reference != 'LOC3' && A.Reference != 'LOC4' && A.Reference != 'MH1' && A.Reference != 'MH2' && A.Reference != 'J4'")
-  (constraint disallow footprint))
-(rule "Board_6-Mechanical boss 3 component clearance"
-  (layer "F.Cu")
-  (condition "A.Type == 'Footprint' && A.intersectsArea('MECH_BOSS_3_NO_COMPONENTS') && A.Reference != 'LOC1' && A.Reference != 'LOC2' && A.Reference != 'LOC3' && A.Reference != 'LOC4' && A.Reference != 'MH1' && A.Reference != 'MH2' && A.Reference != 'J1' && A.Reference != 'J4'")
-  (constraint disallow footprint))
-(rule "Board_7-Mechanical boss 1 component clearance"
-  (layer "F.Cu")
-  (condition "A.Type == 'Footprint' && A.intersectsArea('MECH_BOSS_1_NO_COMPONENTS') && A.Reference != 'LOC1' && A.Reference != 'LOC2' && A.Reference != 'LOC3' && A.Reference != 'LOC4' && A.Reference != 'MH1' && A.Reference != 'MH2'")
-  (constraint disallow footprint))
-# Locked J4: STEP checks the full body and terminals at this mating position.
-(rule "Board_7-Mechanical boss 2 component clearance"
-  (layer "F.Cu")
-  (condition "A.Type == 'Footprint' && A.intersectsArea('MECH_BOSS_2_NO_COMPONENTS') && A.Reference != 'LOC1' && A.Reference != 'LOC2' && A.Reference != 'LOC3' && A.Reference != 'LOC4' && A.Reference != 'MH1' && A.Reference != 'MH2' && A.Reference != 'J4'")
-  (constraint disallow footprint))
-(rule "Board_7-Mechanical boss 3 component clearance"
-  (layer "F.Cu")
-  (condition "A.Type == 'Footprint' && A.intersectsArea('MECH_BOSS_3_NO_COMPONENTS') && A.Reference != 'LOC1' && A.Reference != 'LOC2' && A.Reference != 'LOC3' && A.Reference != 'LOC4' && A.Reference != 'MH1' && A.Reference != 'MH2' && A.Reference != 'J1' && A.Reference != 'J4'")
-  (constraint disallow footprint))
-(rule "Board_8-Mechanical boss 1 component clearance"
-  (layer "F.Cu")
-  (condition "A.Type == 'Footprint' && A.intersectsArea('MECH_BOSS_1_NO_COMPONENTS') && A.Reference != 'LOC1' && A.Reference != 'LOC2' && A.Reference != 'LOC3' && A.Reference != 'LOC4' && A.Reference != 'MH1' && A.Reference != 'MH2'")
-  (constraint disallow footprint))
-# Locked J4: STEP checks the full body and terminals at this mating position.
-(rule "Board_8-Mechanical boss 2 component clearance"
-  (layer "F.Cu")
-  (condition "A.Type == 'Footprint' && A.intersectsArea('MECH_BOSS_2_NO_COMPONENTS') && A.Reference != 'LOC1' && A.Reference != 'LOC2' && A.Reference != 'LOC3' && A.Reference != 'LOC4' && A.Reference != 'MH1' && A.Reference != 'MH2' && A.Reference != 'J4'")
-  (constraint disallow footprint))
-(rule "Board_8-Mechanical boss 3 component clearance"
-  (layer "F.Cu")
-  (condition "A.Type == 'Footprint' && A.intersectsArea('MECH_BOSS_3_NO_COMPONENTS') && A.Reference != 'LOC1' && A.Reference != 'LOC2' && A.Reference != 'LOC3' && A.Reference != 'LOC4' && A.Reference != 'MH1' && A.Reference != 'MH2' && A.Reference != 'J1' && A.Reference != 'J4'")
-  (constraint disallow footprint))
-(rule "Board_9-Mechanical boss 1 component clearance"
-  (layer "F.Cu")
-  (condition "A.Type == 'Footprint' && A.intersectsArea('MECH_BOSS_1_NO_COMPONENTS') && A.Reference != 'LOC1' && A.Reference != 'LOC2' && A.Reference != 'LOC3' && A.Reference != 'LOC4' && A.Reference != 'MH1' && A.Reference != 'MH2'")
-  (constraint disallow footprint))
-# Locked J4: STEP checks the full body and terminals at this mating position.
-(rule "Board_9-Mechanical boss 2 component clearance"
-  (layer "F.Cu")
-  (condition "A.Type == 'Footprint' && A.intersectsArea('MECH_BOSS_2_NO_COMPONENTS') && A.Reference != 'LOC1' && A.Reference != 'LOC2' && A.Reference != 'LOC3' && A.Reference != 'LOC4' && A.Reference != 'MH1' && A.Reference != 'MH2' && A.Reference != 'J4'")
-  (constraint disallow footprint))
-(rule "Board_9-Mechanical boss 3 component clearance"
-  (layer "F.Cu")
-  (condition "A.Type == 'Footprint' && A.intersectsArea('MECH_BOSS_3_NO_COMPONENTS') && A.Reference != 'LOC1' && A.Reference != 'LOC2' && A.Reference != 'LOC3' && A.Reference != 'LOC4' && A.Reference != 'MH1' && A.Reference != 'MH2' && A.Reference != 'J1' && A.Reference != 'J4'")
-  (constraint disallow footprint))
-(rule "Board_10-Mechanical boss 1 component clearance"
-  (layer "F.Cu")
-  (condition "A.Type == 'Footprint' && A.intersectsArea('MECH_BOSS_1_NO_COMPONENTS') && A.Reference != 'LOC1' && A.Reference != 'LOC2' && A.Reference != 'MH1' && A.Reference != 'MH2'")
-  (constraint disallow footprint))
-(rule "Board_10-Mechanical boss 2 component clearance"
-  (layer "F.Cu")
-  (condition "A.Type == 'Footprint' && A.intersectsArea('MECH_BOSS_2_NO_COMPONENTS') && A.Reference != 'LOC1' && A.Reference != 'LOC2' && A.Reference != 'MH1' && A.Reference != 'MH2' && A.Reference != 'J4'")
-  (constraint disallow footprint))
-(rule "Board_11-Mechanical boss 1 component clearance"
-  (layer "F.Cu")
-  (condition "A.Type == 'Footprint' && A.intersectsArea('MECH_BOSS_1_NO_COMPONENTS') && A.Reference != 'LOC1' && A.Reference != 'LOC2' && A.Reference != 'MH1' && A.Reference != 'MH2'")
-  (constraint disallow footprint))
-(rule "Board_11-Mechanical boss 2 component clearance"
-  (layer "F.Cu")
-  (condition "A.Type == 'Footprint' && A.intersectsArea('MECH_BOSS_2_NO_COMPONENTS') && A.Reference != 'LOC1' && A.Reference != 'LOC2' && A.Reference != 'MH1' && A.Reference != 'MH2' && A.Reference != 'J4'")
-  (constraint disallow footprint))
-(rule "Board_12-Mechanical boss 1 component clearance"
-  (layer "F.Cu")
-  (condition "A.Type == 'Footprint' && A.intersectsArea('MECH_BOSS_1_NO_COMPONENTS') && A.Reference != 'LOC1' && A.Reference != 'LOC2' && A.Reference != 'MH1' && A.Reference != 'MH2'")
-  (constraint disallow footprint))
-(rule "Board_12-Mechanical boss 2 component clearance"
-  (layer "F.Cu")
-  (condition "A.Type == 'Footprint' && A.intersectsArea('MECH_BOSS_2_NO_COMPONENTS') && A.Reference != 'LOC1' && A.Reference != 'LOC2' && A.Reference != 'MH1' && A.Reference != 'MH2' && A.Reference != 'J4'")
-  (constraint disallow footprint))
-(rule "Board_13-Mechanical boss 1 component clearance"
-  (layer "F.Cu")
-  (condition "A.Type == 'Footprint' && A.intersectsArea('MECH_BOSS_1_NO_COMPONENTS') && A.Reference != 'LOC1' && A.Reference != 'LOC2' && A.Reference != 'MH1' && A.Reference != 'MH2'")
-  (constraint disallow footprint))
-(rule "Board_13-Mechanical boss 2 component clearance"
-  (layer "F.Cu")
-  (condition "A.Type == 'Footprint' && A.intersectsArea('MECH_BOSS_2_NO_COMPONENTS') && A.Reference != 'LOC1' && A.Reference != 'LOC2' && A.Reference != 'MH1' && A.Reference != 'MH2' && A.Reference != 'J4'")
-  (constraint disallow footprint))
-(rule "Board_14-Mechanical boss 1 component clearance"
-  (layer "F.Cu")
-  (condition "A.Type == 'Footprint' && A.intersectsArea('MECH_BOSS_1_NO_COMPONENTS') && A.Reference != 'LOC1' && A.Reference != 'LOC2' && A.Reference != 'MH1' && A.Reference != 'MH2'")
-  (constraint disallow footprint))
-(rule "Board_14-Mechanical boss 2 component clearance"
-  (layer "F.Cu")
-  (condition "A.Type == 'Footprint' && A.intersectsArea('MECH_BOSS_2_NO_COMPONENTS') && A.Reference != 'LOC1' && A.Reference != 'LOC2' && A.Reference != 'MH1' && A.Reference != 'MH2' && A.Reference != 'J4'")
-  (constraint disallow footprint))
-(rule "Board_15-Mechanical boss 1 component clearance"
-  (layer "F.Cu")
-  (condition "A.Type == 'Footprint' && A.intersectsArea('MECH_BOSS_1_NO_COMPONENTS') && A.Reference != 'LOC1' && A.Reference != 'LOC2' && A.Reference != 'MH1' && A.Reference != 'MH2'")
-  (constraint disallow footprint))
-(rule "Board_15-Mechanical boss 2 component clearance"
-  (layer "F.Cu")
-  (condition "A.Type == 'Footprint' && A.intersectsArea('MECH_BOSS_2_NO_COMPONENTS') && A.Reference != 'LOC1' && A.Reference != 'LOC2' && A.Reference != 'MH1' && A.Reference != 'MH2' && A.Reference != 'J4'")
-  (constraint disallow footprint))
+  (condition "A.Type == 'Pad' && A.intersectsArea('F.Cu_V_SCORE_0.46')")
+  (constraint disallow pad))
+(rule "Back score pad margin"
+  (layer "B.Cu")
+  (condition "A.Type == 'Pad' && A.intersectsArea('B.Cu_V_SCORE_0.46')")
+  (constraint disallow pad))
+
+
+# Native B.Cu rule areas protect screw-head pours and 3 mm trace/via radii.
+# Only LOC1's trace area has two slots, along U4 pins 1 and 2. No via opening.
+# Also enforce the full head exclusion against electrically connected pads.
+(rule "Rear screw heads - electrical pads"
+  (layer "B.Cu")
+  (condition "A.Type == 'Pad' && A.NetName != '' && A.intersectsArea('*_REAR_HEAD_GND_CLEAR')")
+  (constraint disallow pad))

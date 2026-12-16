@@ -11893,7 +11893,7 @@
 			(checksum "4F37E3FC3A7F9670C935A0FE56A46D7F")
 		)
 	)
-	(model "${KIPRJMOD}/../../../../models/components/AS5047P_TSSOP14.step"
+	(model "${KIPRJMOD}/../../3d/components/AS5047P_TSSOP14.step"
 		(offset
 			(xyz 0 0 0)
 		)

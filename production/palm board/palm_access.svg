@@ -1,0 +1,193 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1536 1220" width="1536" height="1220">
+<style>text{font-family:"Microsoft YaHei UI","Noto Sans CJK SC",Arial,sans-serif;fill:#183149}.num{font-family:Consolas,monospace;font-variant-numeric:tabular-nums}</style>
+<rect width="1536" height="1220" fill="#f6f8fb"/>
+<text x="54.00" y="51.00" font-size="18" style="fill:#416a89" font-weight="650" text-anchor="start" class="">MM-HAND    /    PALM     •     V10</text>
+<text x="54.00" y="102.00" font-size="36" style="fill:#183149" font-weight="650" text-anchor="start" class="">手掌板接头及直插通道</text>
+<text x="54.00" y="141.00" font-size="19" style="fill:#183149" font-weight="400" text-anchor="start" class="">与装机照片同向：USB-C 朝下，供电在右。蓝、橙虚框已含每侧 0.50 mm。</text>
+<rect x="872.00" y="185.00" width="616.00" height="884.00" rx="14" stroke="#d7e0e9" stroke-width="1" stroke-dasharray="none" fill="white" opacity="1"/>
+<rect x="174.00" y="215.00" width="577.50" height="825.00" rx="3" stroke="#34566a" stroke-width="2.5" stroke-dasharray="none" fill="#e2ecee" opacity="1"/>
+<rect x="661.84" y="500.63" width="187.95" height="232.50" rx="2" stroke="#8297a2" stroke-width="0.85" stroke-dasharray="none" fill="#afc2ca" opacity="1"/>
+<text x="755.81" y="616.88" font-size="15" style="fill:#213d50" font-weight="650" text-anchor="middle" class="">CN1 · 供电</text>
+<rect x="716.32" y="810.91" width="12.00" height="24.00" rx="2" stroke="#8297a2" stroke-width="0.85" stroke-dasharray="none" fill="#afc2ca" opacity="1"/>
+<rect x="726.37" y="757.21" width="12.00" height="24.00" rx="2" stroke="#8297a2" stroke-width="0.85" stroke-dasharray="none" fill="#afc2ca" opacity="1"/>
+<rect x="570.52" y="842.26" width="18.00" height="30.00" rx="2" stroke="#8297a2" stroke-width="0.85" stroke-dasharray="none" fill="#afc2ca" opacity="1"/>
+<rect x="599.02" y="412.50" width="120.00" height="88.50" rx="2" stroke="#8297a2" stroke-width="0.85" stroke-dasharray="none" fill="#91a8ba" opacity="1"/>
+<text x="659.02" y="456.76" font-size="15" style="fill:#213d50" font-weight="650" text-anchor="middle" class="">D2</text>
+<rect x="572.47" y="342.46" width="12.00" height="24.00" rx="2" stroke="#8297a2" stroke-width="0.85" stroke-dasharray="none" fill="#afc2ca" opacity="1"/>
+<rect x="397.12" y="565.51" width="30.00" height="18.00" rx="2" stroke="#8297a2" stroke-width="0.85" stroke-dasharray="none" fill="#afc2ca" opacity="1"/>
+<rect x="353.47" y="606.76" width="30.00" height="18.00" rx="2" stroke="#8297a2" stroke-width="0.85" stroke-dasharray="none" fill="#afc2ca" opacity="1"/>
+<rect x="389.02" y="477.46" width="4.50" height="9.00" rx="2" stroke="#8297a2" stroke-width="0.85" stroke-dasharray="none" fill="#afc2ca" opacity="1"/>
+<rect x="471.52" y="875.26" width="24.00" height="48.00" rx="2" stroke="#8297a2" stroke-width="0.85" stroke-dasharray="none" fill="#afc2ca" opacity="1"/>
+<rect x="569.17" y="731.25" width="12.00" height="24.00" rx="2" stroke="#8297a2" stroke-width="0.85" stroke-dasharray="none" fill="#afc2ca" opacity="1"/>
+<rect x="724.72" y="925.06" width="18.00" height="30.00" rx="2" stroke="#8297a2" stroke-width="0.85" stroke-dasharray="none" fill="#afc2ca" opacity="1"/>
+<rect x="359.32" y="271.55" width="148.50" height="90.00" rx="2" stroke="#8297a2" stroke-width="0.85" stroke-dasharray="none" fill="#afc2ca" opacity="1"/>
+<rect x="638.27" y="871.46" width="73.50" height="91.59" rx="2" stroke="#8297a2" stroke-width="0.85" stroke-dasharray="none" fill="#afc2ca" opacity="1"/>
+<text x="675.02" y="917.26" font-size="15" style="fill:#213d50" font-weight="650" text-anchor="middle" class="">U4</text>
+<rect x="296.80" y="255.39" width="36.00" height="577.65" rx="2" stroke="#8297a2" stroke-width="0.85" stroke-dasharray="none" fill="#afc2ca" opacity="1"/>
+<rect x="477.60" y="959.60" width="12.00" height="24.00" rx="2" stroke="#8297a2" stroke-width="0.85" stroke-dasharray="none" fill="#afc2ca" opacity="1"/>
+<rect x="327.52" y="847.88" width="12.00" height="24.00" rx="2" stroke="#8297a2" stroke-width="0.85" stroke-dasharray="none" fill="#afc2ca" opacity="1"/>
+<rect x="432.97" y="473.10" width="9.00" height="4.50" rx="2" stroke="#8297a2" stroke-width="0.85" stroke-dasharray="none" fill="#afc2ca" opacity="1"/>
+<rect x="510.64" y="935.78" width="90.00" height="73.50" rx="2" stroke="#8297a2" stroke-width="0.85" stroke-dasharray="none" fill="#afc2ca" opacity="1"/>
+<text x="555.64" y="972.53" font-size="15" style="fill:#213d50" font-weight="650" text-anchor="middle" class="">U28</text>
+<rect x="502.42" y="481.51" width="4.50" height="9.00" rx="2" stroke="#8297a2" stroke-width="0.85" stroke-dasharray="none" fill="#afc2ca" opacity="1"/>
+<rect x="720.89" y="862.80" width="18.75" height="30.00" rx="2" stroke="#8297a2" stroke-width="0.85" stroke-dasharray="none" fill="#afc2ca" opacity="1"/>
+<rect x="584.02" y="675.00" width="48.00" height="37.50" rx="2" stroke="#8297a2" stroke-width="0.85" stroke-dasharray="none" fill="#afc2ca" opacity="1"/>
+<rect x="458.02" y="472.65" width="9.00" height="4.50" rx="2" stroke="#8297a2" stroke-width="0.85" stroke-dasharray="none" fill="#afc2ca" opacity="1"/>
+<rect x="351.89" y="446.63" width="12.00" height="24.00" rx="2" stroke="#8297a2" stroke-width="0.85" stroke-dasharray="none" fill="#afc2ca" opacity="1"/>
+<rect x="353.62" y="743.00" width="148.50" height="90.00" rx="2" stroke="#8297a2" stroke-width="0.85" stroke-dasharray="none" fill="#afc2ca" opacity="1"/>
+<rect x="612.52" y="974.26" width="12.00" height="24.00" rx="2" stroke="#8297a2" stroke-width="0.85" stroke-dasharray="none" fill="#afc2ca" opacity="1"/>
+<rect x="390.47" y="636.76" width="96.08" height="75.00" rx="2" stroke="#8297a2" stroke-width="0.85" stroke-dasharray="none" fill="#afc2ca" opacity="1"/>
+<rect x="582.82" y="892.88" width="30.00" height="18.75" rx="2" stroke="#8297a2" stroke-width="0.85" stroke-dasharray="none" fill="#afc2ca" opacity="1"/>
+<rect x="525.40" y="255.39" width="36.00" height="577.65" rx="2" stroke="#8297a2" stroke-width="0.85" stroke-dasharray="none" fill="#afc2ca" opacity="1"/>
+<rect x="570.67" y="797.26" width="12.00" height="24.00" rx="2" stroke="#8297a2" stroke-width="0.85" stroke-dasharray="none" fill="#afc2ca" opacity="1"/>
+<rect x="602.77" y="530.26" width="37.50" height="48.00" rx="2" stroke="#8297a2" stroke-width="0.85" stroke-dasharray="none" fill="#afc2ca" opacity="1"/>
+<rect x="390.47" y="381.76" width="96.08" height="75.00" rx="2" stroke="#8297a2" stroke-width="0.85" stroke-dasharray="none" fill="#afc2ca" opacity="1"/>
+<rect x="602.77" y="740.18" width="99.00" height="109.65" rx="2" stroke="#8297a2" stroke-width="0.85" stroke-dasharray="none" fill="#afc2ca" opacity="1"/>
+<text x="652.27" y="795.01" font-size="15" style="fill:#213d50" font-weight="650" text-anchor="middle" class="">L2</text>
+<rect x="487.27" y="586.50" width="24.00" height="12.00" rx="2" stroke="#8297a2" stroke-width="0.85" stroke-dasharray="none" fill="#afc2ca" opacity="1"/>
+<rect x="295.75" y="220.29" width="266.70" height="664.84" rx="4" stroke="#40786e" stroke-width="2" stroke-dasharray="none" fill="#f3faf8" opacity="0.96"/>
+<text x="429.10" y="540.71" font-size="21" style="fill:#2f655c" font-weight="650" text-anchor="middle" class="">ESP32-S3 Nano</text>
+<text x="429.10" y="572.71" font-size="16" style="fill:#496a66" font-weight="400" text-anchor="middle" class="">模块外包络</text>
+<rect x="359.10" y="850.13" width="140.00" height="35.00" rx="5" stroke="#628b91" stroke-width="1.2" stroke-dasharray="none" fill="#bbd0d4" opacity="1"/>
+<text x="429.10" y="874.13" font-size="17" style="fill:#223f51" font-weight="650" text-anchor="middle" class="">USB-C</text>
+<path d="M429.10 885.13 L429.10 1048.00" stroke="#306956" stroke-width="2" fill="none"/>
+<text x="429.10" y="1077.00" font-size="16" style="fill:#306956" font-weight="650" text-anchor="middle" class="">↓ USB-C 方向</text>
+<circle cx="721.500" cy="1010.000" r="33.750" stroke="#9b4951" stroke-width="1.4" fill="#eedfe1"/>
+<circle cx="721.500" cy="1010.000" r="18.750" stroke="#9b4951" stroke-width="1" fill="#fff"/>
+<text x="721.50" y="1015.00" font-size="15" style="fill:#792633" font-weight="650" text-anchor="middle" class="">J1</text>
+<circle cx="721.500" cy="245.000" r="33.750" stroke="#9b4951" stroke-width="1.4" fill="#eedfe1"/>
+<circle cx="721.500" cy="245.000" r="18.750" stroke="#9b4951" stroke-width="1" fill="#fff"/>
+<text x="721.50" y="250.00" font-size="15" style="fill:#792633" font-weight="650" text-anchor="middle" class="">J4</text>
+<circle cx="204.000" cy="1010.000" r="33.750" stroke="#9b4951" stroke-width="1.4" fill="#eedfe1"/>
+<circle cx="204.000" cy="1010.000" r="18.750" stroke="#9b4951" stroke-width="1" fill="#fff"/>
+<text x="204.00" y="1015.00" font-size="15" style="fill:#792633" font-weight="650" text-anchor="middle" class="">J2</text>
+<rect x="99.00" y="858.75" width="86.77" height="114.00" rx="0" stroke="#1763a1" stroke-width="1.5" stroke-dasharray="5 3" fill="none" opacity="1"/>
+<rect x="99.00" y="866.25" width="86.77" height="99.00" rx="0" stroke="none" stroke-width="0" stroke-dasharray="none" fill="#d6eaff" opacity="1"/>
+<rect x="185.77" y="866.25" width="34.50" height="99.00" rx="1" stroke="#1763a1" stroke-width="1.3" stroke-dasharray="none" fill="#18659c" opacity="1"/>
+<text x="50.00" y="909.75" font-size="17" style="fill:#1763a1" font-weight="650" text-anchor="middle" class="">SPI-P5</text>
+<text x="50.00" y="934.75" font-size="17" style="fill:#1763a1" font-weight="650" text-anchor="middle" class="num">7.60 →</text>
+<rect x="99.00" y="788.03" width="98.39" height="68.25" rx="0" stroke="#b46316" stroke-width="1.5" stroke-dasharray="5 3" fill="none" opacity="1"/>
+<rect x="99.00" y="795.53" width="98.39" height="53.25" rx="0" stroke="none" stroke-width="0" stroke-dasharray="none" fill="#ffe9c6" opacity="1"/>
+<rect x="194.39" y="781.50" width="61.95" height="81.15" rx="1" stroke="#b46316" stroke-width="0.8" stroke-dasharray="2 2" fill="none" opacity="1"/>
+<rect x="197.39" y="784.50" width="55.95" height="75.15" rx="1" stroke="#b46316" stroke-width="1.3" stroke-dasharray="none" fill="#b66b1b" opacity="1"/>
+<text x="50.00" y="816.16" font-size="17" style="fill:#b46316" font-weight="650" text-anchor="middle" class="">USPI-P5</text>
+<text x="50.00" y="841.16" font-size="17" style="fill:#b46316" font-weight="650" text-anchor="middle" class="num">4.55 →</text>
+<rect x="99.00" y="671.56" width="86.77" height="114.00" rx="0" stroke="#1763a1" stroke-width="1.5" stroke-dasharray="5 3" fill="none" opacity="1"/>
+<rect x="99.00" y="679.06" width="86.77" height="99.00" rx="0" stroke="none" stroke-width="0" stroke-dasharray="none" fill="#d6eaff" opacity="1"/>
+<rect x="185.77" y="679.06" width="34.50" height="99.00" rx="1" stroke="#1763a1" stroke-width="1.3" stroke-dasharray="none" fill="#18659c" opacity="1"/>
+<text x="50.00" y="722.56" font-size="17" style="fill:#1763a1" font-weight="650" text-anchor="middle" class="">SPI-P4</text>
+<text x="50.00" y="747.56" font-size="17" style="fill:#1763a1" font-weight="650" text-anchor="middle" class="num">7.60 →</text>
+<rect x="99.00" y="600.83" width="98.39" height="68.25" rx="0" stroke="#b46316" stroke-width="1.5" stroke-dasharray="5 3" fill="none" opacity="1"/>
+<rect x="99.00" y="608.33" width="98.39" height="53.25" rx="0" stroke="none" stroke-width="0" stroke-dasharray="none" fill="#ffe9c6" opacity="1"/>
+<rect x="194.39" y="594.30" width="61.95" height="81.15" rx="1" stroke="#b46316" stroke-width="0.8" stroke-dasharray="2 2" fill="none" opacity="1"/>
+<rect x="197.39" y="597.30" width="55.95" height="75.15" rx="1" stroke="#b46316" stroke-width="1.3" stroke-dasharray="none" fill="#b66b1b" opacity="1"/>
+<text x="50.00" y="628.95" font-size="17" style="fill:#b46316" font-weight="650" text-anchor="middle" class="">USPI-P4</text>
+<text x="50.00" y="653.95" font-size="17" style="fill:#b46316" font-weight="650" text-anchor="middle" class="num">4.55 →</text>
+<rect x="99.00" y="484.36" width="86.77" height="114.00" rx="0" stroke="#1763a1" stroke-width="1.5" stroke-dasharray="5 3" fill="none" opacity="1"/>
+<rect x="99.00" y="491.86" width="86.77" height="99.00" rx="0" stroke="none" stroke-width="0" stroke-dasharray="none" fill="#d6eaff" opacity="1"/>
+<rect x="185.77" y="491.86" width="34.50" height="99.00" rx="1" stroke="#1763a1" stroke-width="1.3" stroke-dasharray="none" fill="#18659c" opacity="1"/>
+<text x="50.00" y="535.36" font-size="17" style="fill:#1763a1" font-weight="650" text-anchor="middle" class="">SPI-P3</text>
+<text x="50.00" y="560.36" font-size="17" style="fill:#1763a1" font-weight="650" text-anchor="middle" class="num">7.60 →</text>
+<rect x="99.00" y="413.63" width="98.39" height="68.25" rx="0" stroke="#b46316" stroke-width="1.5" stroke-dasharray="5 3" fill="none" opacity="1"/>
+<rect x="99.00" y="421.13" width="98.39" height="53.25" rx="0" stroke="none" stroke-width="0" stroke-dasharray="none" fill="#ffe9c6" opacity="1"/>
+<rect x="194.39" y="407.11" width="61.95" height="81.15" rx="1" stroke="#b46316" stroke-width="0.8" stroke-dasharray="2 2" fill="none" opacity="1"/>
+<rect x="197.39" y="410.11" width="55.95" height="75.15" rx="1" stroke="#b46316" stroke-width="1.3" stroke-dasharray="none" fill="#b66b1b" opacity="1"/>
+<text x="50.00" y="441.76" font-size="17" style="fill:#b46316" font-weight="650" text-anchor="middle" class="">USPI-P3</text>
+<text x="50.00" y="466.76" font-size="17" style="fill:#b46316" font-weight="650" text-anchor="middle" class="num">4.55 →</text>
+<rect x="99.00" y="297.16" width="86.77" height="114.00" rx="0" stroke="#1763a1" stroke-width="1.5" stroke-dasharray="5 3" fill="none" opacity="1"/>
+<rect x="99.00" y="304.66" width="86.77" height="99.00" rx="0" stroke="none" stroke-width="0" stroke-dasharray="none" fill="#d6eaff" opacity="1"/>
+<rect x="185.77" y="304.66" width="34.50" height="99.00" rx="1" stroke="#1763a1" stroke-width="1.3" stroke-dasharray="none" fill="#18659c" opacity="1"/>
+<text x="50.00" y="348.16" font-size="17" style="fill:#1763a1" font-weight="650" text-anchor="middle" class="">SPI-P2</text>
+<text x="50.00" y="373.16" font-size="17" style="fill:#1763a1" font-weight="650" text-anchor="middle" class="num">7.60 →</text>
+<rect x="99.00" y="226.43" width="98.39" height="68.25" rx="0" stroke="#b46316" stroke-width="1.5" stroke-dasharray="5 3" fill="none" opacity="1"/>
+<rect x="99.00" y="233.93" width="98.39" height="53.25" rx="0" stroke="none" stroke-width="0" stroke-dasharray="none" fill="#ffe9c6" opacity="1"/>
+<rect x="194.39" y="219.90" width="61.95" height="81.15" rx="1" stroke="#b46316" stroke-width="0.8" stroke-dasharray="2 2" fill="none" opacity="1"/>
+<rect x="197.39" y="222.91" width="55.95" height="75.15" rx="1" stroke="#b46316" stroke-width="1.3" stroke-dasharray="none" fill="#b66b1b" opacity="1"/>
+<text x="50.00" y="254.56" font-size="17" style="fill:#b46316" font-weight="650" text-anchor="middle" class="">USPI-P2</text>
+<text x="50.00" y="279.56" font-size="17" style="fill:#b46316" font-weight="650" text-anchor="middle" class="num">4.55 →</text>
+<rect x="738.52" y="288.01" width="87.98" height="114.00" rx="0" stroke="#1763a1" stroke-width="1.5" stroke-dasharray="5 3" fill="none" opacity="1"/>
+<rect x="738.52" y="295.51" width="87.98" height="99.00" rx="0" stroke="none" stroke-width="0" stroke-dasharray="none" fill="#d6eaff" opacity="1"/>
+<rect x="704.02" y="295.50" width="34.50" height="99.00" rx="1" stroke="#1763a1" stroke-width="1.3" stroke-dasharray="none" fill="#18659c" opacity="1"/>
+<text x="805.00" y="336.00" font-size="17" style="fill:#1763a1" font-weight="650" text-anchor="middle" class="">SPI-P1</text>
+<text x="805.00" y="362.00" font-size="17" style="fill:#1763a1" font-weight="650" text-anchor="middle" class="num">← 7.60</text>
+<rect x="595.64" y="150.50" width="68.25" height="72.63" rx="0" stroke="#b46316" stroke-width="1.5" stroke-dasharray="5 3" fill="none" opacity="1"/>
+<rect x="603.14" y="150.50" width="53.25" height="72.63" rx="0" stroke="none" stroke-width="0" stroke-dasharray="none" fill="#ffe9c6" opacity="1"/>
+<rect x="589.27" y="220.13" width="81.15" height="61.95" rx="1" stroke="#b46316" stroke-width="0.8" stroke-dasharray="2 2" fill="none" opacity="1"/>
+<rect x="592.27" y="223.13" width="75.15" height="55.95" rx="1" stroke="#b46316" stroke-width="1.3" stroke-dasharray="none" fill="#b66b1b" opacity="1"/>
+<text x="578.77" y="188.00" font-size="17" style="fill:#b46316" font-weight="650" text-anchor="end" class="">USPI-P1   4.55</text>
+<text x="629.77" y="191.00" font-size="24" style="fill:#b46316" font-weight="650" text-anchor="middle" class="">↓</text>
+<text x="905.00" y="235.00" font-size="26" style="fill:#183149" font-weight="650" text-anchor="start" class="">逐口最小距离</text>
+<text x="1456.00" y="234.00" font-size="16" style="fill:#64798e" font-weight="400" text-anchor="end" class="">单位 / mm</text>
+<text x="905.00" y="276.00" font-size="18" style="fill:#183149" font-weight="400" text-anchor="start" class="">通道以接头前口为终点，直线延伸至板外。</text>
+<text x="905.00" y="325.00" font-size="16" style="fill:#476179" font-weight="650" text-anchor="start" class="">接口</text>
+<text x="1071.00" y="325.00" font-size="16" style="fill:#476179" font-weight="650" text-anchor="middle" class="">前口退距</text>
+<text x="1177.00" y="325.00" font-size="16" style="fill:#476179" font-weight="650" text-anchor="middle" class="">邻座距</text>
+<text x="1282.00" y="325.00" font-size="16" style="fill:#476179" font-weight="650" text-anchor="middle" class="">螺头距</text>
+<text x="1399.00" y="325.00" font-size="16" style="fill:#476179" font-weight="650" text-anchor="middle" class="">通道间距</text>
+<rect x="892.00" y="335.00" width="575.00" height="46.00" rx="0" stroke="none" stroke-width="1" stroke-dasharray="none" fill="#f1f5f9" opacity="1"/>
+<text x="905.00" y="365.00" font-size="17" style="fill:#b46316" font-weight="650" text-anchor="start" class="num">USPI-P2</text>
+<text x="1071.00" y="365.00" font-size="18" style="fill:#23435e" font-weight="400" text-anchor="middle" class="num">1.559</text>
+<text x="1177.00" y="365.00" font-size="18" style="fill:#23435e" font-weight="400" text-anchor="middle" class="num">0.665</text>
+<text x="1282.00" y="365.00" font-size="18" style="fill:#23435e" font-weight="400" text-anchor="middle" class="num">32.691</text>
+<text x="1399.00" y="365.00" font-size="18" style="fill:#23435e" font-weight="400" text-anchor="middle" class="num">0.165</text>
+<text x="905.00" y="411.00" font-size="17" style="fill:#1763a1" font-weight="650" text-anchor="start" class="num">SPI-P2</text>
+<text x="1071.00" y="411.00" font-size="18" style="fill:#23435e" font-weight="400" text-anchor="middle" class="num">0.784</text>
+<text x="1177.00" y="411.00" font-size="18" style="fill:#23435e" font-weight="400" text-anchor="middle" class="num">0.775</text>
+<text x="1282.00" y="411.00" font-size="18" style="fill:#23435e" font-weight="400" text-anchor="middle" class="num">33.634</text>
+<text x="1399.00" y="411.00" font-size="18" style="fill:#23435e" font-weight="400" text-anchor="middle" class="num">0.165</text>
+<rect x="892.00" y="427.00" width="575.00" height="46.00" rx="0" stroke="none" stroke-width="1" stroke-dasharray="none" fill="#f1f5f9" opacity="1"/>
+<text x="905.00" y="457.00" font-size="17" style="fill:#b46316" font-weight="650" text-anchor="start" class="num">USPI-P3</text>
+<text x="1071.00" y="457.00" font-size="18" style="fill:#23435e" font-weight="400" text-anchor="middle" class="num">1.559</text>
+<text x="1177.00" y="457.00" font-size="18" style="fill:#23435e" font-weight="400" text-anchor="middle" class="num">0.665</text>
+<text x="1282.00" y="457.00" font-size="18" style="fill:#23435e" font-weight="400" text-anchor="middle" class="num">32.961</text>
+<text x="1399.00" y="457.00" font-size="18" style="fill:#23435e" font-weight="400" text-anchor="middle" class="num">0.165</text>
+<text x="905.00" y="503.00" font-size="17" style="fill:#1763a1" font-weight="650" text-anchor="start" class="num">SPI-P3</text>
+<text x="1071.00" y="503.00" font-size="18" style="fill:#23435e" font-weight="400" text-anchor="middle" class="num">0.784</text>
+<text x="1177.00" y="503.00" font-size="18" style="fill:#23435e" font-weight="400" text-anchor="middle" class="num">0.775</text>
+<text x="1282.00" y="503.00" font-size="18" style="fill:#23435e" font-weight="400" text-anchor="middle" class="num">25.220</text>
+<text x="1399.00" y="503.00" font-size="18" style="fill:#23435e" font-weight="400" text-anchor="middle" class="num">0.165</text>
+<rect x="892.00" y="519.00" width="575.00" height="46.00" rx="0" stroke="none" stroke-width="1" stroke-dasharray="none" fill="#f1f5f9" opacity="1"/>
+<text x="905.00" y="549.00" font-size="17" style="fill:#b46316" font-weight="650" text-anchor="start" class="num">USPI-P4</text>
+<text x="1071.00" y="549.00" font-size="18" style="fill:#23435e" font-weight="400" text-anchor="middle" class="num">1.559</text>
+<text x="1177.00" y="549.00" font-size="18" style="fill:#23435e" font-weight="400" text-anchor="middle" class="num">0.665</text>
+<text x="1282.00" y="549.00" font-size="18" style="fill:#23435e" font-weight="400" text-anchor="middle" class="num">20.482</text>
+<text x="1399.00" y="549.00" font-size="18" style="fill:#23435e" font-weight="400" text-anchor="middle" class="num">0.165</text>
+<text x="905.00" y="595.00" font-size="17" style="fill:#1763a1" font-weight="650" text-anchor="start" class="num">SPI-P4</text>
+<text x="1071.00" y="595.00" font-size="18" style="fill:#23435e" font-weight="400" text-anchor="middle" class="num">0.784</text>
+<text x="1177.00" y="595.00" font-size="18" style="fill:#23435e" font-weight="400" text-anchor="middle" class="num">0.775</text>
+<text x="1282.00" y="595.00" font-size="18" style="fill:#23435e" font-weight="400" text-anchor="middle" class="num">12.762</text>
+<text x="1399.00" y="595.00" font-size="18" style="fill:#23435e" font-weight="400" text-anchor="middle" class="num">0.165</text>
+<rect x="892.00" y="611.00" width="575.00" height="46.00" rx="0" stroke="none" stroke-width="1" stroke-dasharray="none" fill="#f1f5f9" opacity="1"/>
+<text x="905.00" y="641.00" font-size="17" style="fill:#b46316" font-weight="650" text-anchor="start" class="num">USPI-P5</text>
+<text x="1071.00" y="641.00" font-size="18" style="fill:#23435e" font-weight="400" text-anchor="middle" class="num">1.559</text>
+<text x="1177.00" y="641.00" font-size="18" style="fill:#23435e" font-weight="400" text-anchor="middle" class="num">0.665</text>
+<text x="1282.00" y="641.00" font-size="18" style="fill:#23435e" font-weight="400" text-anchor="middle" class="num">8.007</text>
+<text x="1399.00" y="641.00" font-size="18" style="fill:#23435e" font-weight="400" text-anchor="middle" class="num">0.165</text>
+<text x="905.00" y="687.00" font-size="17" style="fill:#1763a1" font-weight="650" text-anchor="start" class="num">SPI-P5</text>
+<text x="1071.00" y="687.00" font-size="18" style="fill:#23435e" font-weight="400" text-anchor="middle" class="num">0.784</text>
+<text x="1177.00" y="687.00" font-size="18" style="fill:#23435e" font-weight="400" text-anchor="middle" class="num">0.775</text>
+<text x="1282.00" y="687.00" font-size="18" style="fill:#23435e" font-weight="400" text-anchor="middle" class="num">0.515</text>
+<text x="1399.00" y="687.00" font-size="18" style="fill:#23435e" font-weight="400" text-anchor="middle" class="num">0.165</text>
+<rect x="892.00" y="703.00" width="575.00" height="46.00" rx="0" stroke="none" stroke-width="1" stroke-dasharray="none" fill="#f1f5f9" opacity="1"/>
+<text x="905.00" y="733.00" font-size="17" style="fill:#b46316" font-weight="650" text-anchor="start" class="num">USPI-P1</text>
+<text x="1071.00" y="733.00" font-size="18" style="fill:#23435e" font-weight="400" text-anchor="middle" class="num">0.542</text>
+<text x="1177.00" y="733.00" font-size="18" style="fill:#23435e" font-weight="400" text-anchor="middle" class="num">5.517</text>
+<text x="1282.00" y="733.00" font-size="18" style="fill:#23435e" font-weight="400" text-anchor="middle" class="num">1.858</text>
+<text x="1399.00" y="733.00" font-size="18" style="fill:#23435e" font-weight="400" text-anchor="middle" class="num">6.592</text>
+<text x="905.00" y="779.00" font-size="17" style="fill:#1763a1" font-weight="650" text-anchor="start" class="num">SPI-P1</text>
+<text x="1071.00" y="779.00" font-size="18" style="fill:#23435e" font-weight="400" text-anchor="middle" class="num">0.866</text>
+<text x="1177.00" y="779.00" font-size="18" style="fill:#23435e" font-weight="400" text-anchor="middle" class="num">4.777</text>
+<text x="1282.00" y="779.00" font-size="18" style="fill:#23435e" font-weight="400" text-anchor="middle" class="num">0.833</text>
+<text x="1399.00" y="779.00" font-size="18" style="fill:#23435e" font-weight="400" text-anchor="middle" class="num">6.592</text>
+<text x="905.00" y="836.00" font-size="17" style="fill:#496379" font-weight="400" text-anchor="start" class="">前口退距：装配模型前端至对应板边。</text>
+<text x="905.00" y="862.00" font-size="17" style="fill:#496379" font-weight="400" text-anchor="start" class="">邻座距、螺头距：加余量后的通道至最近邻座、</text>
+<text x="905.00" y="888.00" font-size="17" style="fill:#496379" font-weight="400" text-anchor="start" class="">直径 4.50 mm 螺头的净距。通道间距为两条</text>
+<text x="905.00" y="914.00" font-size="17" style="fill:#496379" font-weight="400" text-anchor="start" class="">均已加宽的通道之间的剩余间隙。</text>
+<path d="M905.00 941.00 L1456.00 941.00" stroke="#d6e0e6" stroke-width="1" fill="none"/>
+<text x="905.00" y="978.00" font-size="19" style="fill:#183149" font-weight="650" text-anchor="start" class="">P1 独立进线</text>
+<text x="905.00" y="1012.00" font-size="17" style="fill:#183149" font-weight="400" text-anchor="start" class="">DF53 从右侧水平插入，FPC 从上沿垂直进线；</text>
+<text x="905.00" y="1040.00" font-size="17" style="fill:#183149" font-weight="400" text-anchor="start" class="">两条通道均不经过 J4，且与模块、供电错开。</text>
+<path d="M54.00 1108.00 L1482.00 1108.00" stroke="#c3ced6" stroke-width="1" fill="none"/>
+<text x="54.00" y="1145.00" font-size="17" style="fill:#183149" font-weight="400" text-anchor="start" class="">DF53 线束 6.60 mm  ·  FPC 0.50 mm / 6P，按 3.55 mm 最大宽度与 0.30 mm 厚度  ·  后翻盖按 1.84 mm 高、平面四边外扩 0.20 mm。</text>
+<text x="54.00" y="1180.00" font-size="17" style="fill:#4e647c" font-weight="400" text-anchor="start" class="">俯视投影，图中已去除左上 J3。核验针对板上器件及直插行程，整机壳体开口和排线转弯半径需结合实物复核。</text>
+</svg>

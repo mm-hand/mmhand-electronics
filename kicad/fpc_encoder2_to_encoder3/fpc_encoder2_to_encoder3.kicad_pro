@@ -528,10 +528,10 @@
       "gencad": "",
       "idf": "",
       "netlist": "",
-      "plot": "../../../production/fpc_encoder2_to_encoder3/",
-      "pos_files": "../../../production/fpc_encoder2_to_encoder3/",
+      "plot": "../../production/fpc_encoder2_to_encoder3/",
+      "pos_files": "../../production/fpc_encoder2_to_encoder3/",
       "specctra_dsn": "",
-      "step": "../../../3d/fpc_encoder2_to_encoder3/fpc_encoder2_to_encoder3.step",
+      "step": "../../3d/fpc_encoder2_to_encoder3/fpc_encoder2_to_encoder3.step",
       "svg": "",
       "vrml": ""
     },

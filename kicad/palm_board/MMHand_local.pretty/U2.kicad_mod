@@ -1027,7 +1027,7 @@
 		(uuid "5517b517-4a37-4dbb-9a55-6fb4e75f2c1e")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/../../../../models/dimensioned/BX_PM254_1_15PY_CORRECTED_TAILS.step"
+	(model "${KIPRJMOD}/../../3d/components/BX_PM254_1_15PY_CORRECTED_TAILS.step"
 		(offset
 			(xyz 0 0 0)
 		)

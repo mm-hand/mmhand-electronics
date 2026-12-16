@@ -416,7 +416,7 @@
 		(uuid "b811ad41-52a5-4873-b659-0479d3c14543")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/../../../../models/components/AS5047P_TSSOP14.step"
+	(model "${KIPRJMOD}/../../3d/components/AS5047P_TSSOP14.step"
 		(offset
 			(xyz -0.32540325 0.003332 0)
 		)

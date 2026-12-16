@@ -438,7 +438,7 @@
   )
   (embedded_fonts no)
 
-	(model "${KIPRJMOD}/../../../../models/kicad_components/23c570dbfdcd0f7cfa7dc5e35703c006047a13a728163724f14f760a4062c657/HSBA6074_PRPAK5x6_envelope.step"
+	(model "${KIPRJMOD}/../../3d/components/HSBA6074_PRPAK5x6_envelope.step"
 		(offset (xyz 0 0 0))
 		(scale (xyz 1 1 1))
 		(rotate (xyz 0 0 0))

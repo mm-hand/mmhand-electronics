@@ -549,10 +549,10 @@
       "gencad": "",
       "idf": "",
       "netlist": "",
-      "plot": "",
-      "pos_files": "./",
+      "plot": "../../production/power board/",
+      "pos_files": "../../production/power board/",
       "specctra_dsn": "",
-      "step": "power_board.step",
+      "step": "../../3d/power board/power_board.step",
       "svg": "",
       "vrml": ""
     },

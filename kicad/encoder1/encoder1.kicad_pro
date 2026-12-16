@@ -584,10 +584,10 @@
       "gencad": "",
       "idf": "",
       "netlist": "",
-      "plot": "../../../production/encoder1/",
-      "pos_files": "../../../production/encoder1/",
+      "plot": "../../production/encoder1/",
+      "pos_files": "../../production/encoder1/",
       "specctra_dsn": "",
-      "step": "../../../3d/encoder1/encoder1.step",
+      "step": "../../3d/encoder1/encoder1.step",
       "svg": "",
       "vrml": ""
     },

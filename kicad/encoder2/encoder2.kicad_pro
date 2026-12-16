@@ -529,10 +529,11 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "../../../production/encoder2/",
+      "plot": "../../production/encoder2/",
       "specctra_dsn": "",
-      "step": "../../../3d/encoder2/encoder2.step",
-      "vrml": ""
+      "step": "../../3d/encoder2/encoder2.step",
+      "vrml": "",
+      "pos_files": "../../production/encoder2/"
     },
     "page_layout_descr_file": ""
   },

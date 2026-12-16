@@ -547,10 +547,10 @@
       "gencad": "",
       "idf": "",
       "netlist": "",
-      "plot": "../../../production/palm board/",
-      "pos_files": "../../../production/palm board/",
+      "plot": "../../production/palm board/",
+      "pos_files": "../../production/palm board/",
       "specctra_dsn": "",
-      "step": "../../../3d/palm board/palm_board.step",
+      "step": "../../3d/palm board/palm_board.step",
       "svg": "",
       "vrml": ""
     },

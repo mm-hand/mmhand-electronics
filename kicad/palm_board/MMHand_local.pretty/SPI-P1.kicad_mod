@@ -4392,7 +4392,7 @@
 			(checksum "64FFA416BBB9016922B89EB834946E48")
 		)
 	)
-	(model "${KIPRJMOD}/../../../../models/preserved/hand_ctrl_embedded_CONN-SMD_8P-P0.60_DF53-8S-0.6H.step"
+	(model "${KIPRJMOD}/../../3d/components/hand_ctrl_embedded_CONN-SMD_8P-P0.60_DF53-8S-0.6H.step"
 		(offset
 			(xyz 0 -1.25 0.05)
 		)

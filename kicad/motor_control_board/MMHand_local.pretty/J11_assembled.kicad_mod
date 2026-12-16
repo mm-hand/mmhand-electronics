@@ -456,7 +456,7 @@
 		(uuid "d5148d33-e77f-464c-9846-85e75b6e52cc")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/../../../../models/kicad_components/57ae23dd4c6ff5413037277d1adae8dd09222267e108052e7ec1c67410dc5b63/AMASS_XT30PW-M_PCB_datum.step"
+	(model "${KIPRJMOD}/../../3d/components/AMASS_XT30PW-M_PCB_datum.step"
 		(offset
 			(xyz 0 0 0)
 		)

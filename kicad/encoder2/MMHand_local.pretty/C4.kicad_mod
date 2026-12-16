@@ -248,7 +248,7 @@
 		(uuid "e8ba06dc-1553-49ce-987d-42c4b5306d94")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/../../../../models/components/C2833634.step"
+	(model "${KIPRJMOD}/../../3d/components/C2833634.step"
 		(offset
 			(xyz 0 0 0)
 		)
