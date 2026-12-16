@@ -132,7 +132,7 @@
 			)
 		)
 	)
-	(property "SUPPLIERPART" "C2675550"
+	(property "SUPPLIERPART" ""
 		(at 0 0 0)
 		(unlocked yes)
 		(layer "F.Fab")

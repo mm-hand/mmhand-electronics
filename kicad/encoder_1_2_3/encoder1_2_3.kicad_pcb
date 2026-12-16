@@ -180,6 +180,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C434447" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "a65113ee-477e-59a4-acd2-652bf6d852ed") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC Part" "C434447"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -610,6 +611,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C2833634" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "2465c269-f474-5828-b6fd-a0a2d1ca0bc2") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC" "C2833634"
 			(at 0 0 180)
 			(layer "F.Fab")
@@ -864,6 +866,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C2833634" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "cc28955d-16cf-55d9-844e-b30c7035f722") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC" "C2833634"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -1128,6 +1131,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C434447" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "2c67f10e-a25d-5654-82e9-e3ffd6c34ba3") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC Part" "C434447"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -1608,6 +1612,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C2833634" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "e0c50baf-21f0-539a-bdf2-20f347f44eb9") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC" "C2833634"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -1871,7 +1876,7 @@
 				)
 			)
 		)
-		(attr smd board_only exclude_from_bom)
+		(attr smd board_only exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -2081,6 +2086,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C2833634" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "2a6f8394-9684-50ca-bacc-fb9e15f2b2b3") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC" "C2833634"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -2321,6 +2327,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C5361242" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "947da2c7-5723-5384-a5ce-327cab0c8de7") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC Part" "C5361242"
 			(at 0 0 180)
 			(layer "F.Fab")
@@ -2836,6 +2843,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C434447" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "1dab8287-9225-52e4-91dd-cb6e414c185c") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC Part" "C434447"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -3266,6 +3274,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C2833634" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "76955ef5-7e5b-5c0f-9eaa-c3b6c14a8388") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC" "C2833634"
 			(at 0 0 180)
 			(layer "F.Fab")
@@ -3530,7 +3539,8 @@
 				)
 			)
 		)
-		(property "LCSC" "USER_STOCK"
+		(property "JLCPCB Part" "C962063" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "557c3a51-56ce-5ddb-bc9c-f0ed1a81f342") (effects (font (size 1 1) (thickness 0.15))))
+		(property "LCSC" "C962063"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3554,7 +3564,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "USER_STOCK"
+		(property "LCSC Part" "C962063"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3566,7 +3576,7 @@
 				)
 			)
 		)
-		(property "SUPPLIERPART" "USER_STOCK"
+		(property "SUPPLIERPART" "C962063"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3578,7 +3588,7 @@
 				)
 			)
 		)
-		(property "SUPPLIER PART" "USER_STOCK"
+		(property "SUPPLIER PART" "C962063"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4048,6 +4058,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C5361242" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "2548c4e9-ff36-5be9-b250-f403a0cd5360") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC Part" "C5361242"
 			(at 0 0 180)
 			(layer "F.Fab")
@@ -4338,7 +4349,7 @@
 				)
 			)
 		)
-		(attr smd board_only exclude_from_bom)
+		(attr smd board_only exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -4582,7 +4593,8 @@
 				)
 			)
 		)
-		(property "LCSC" "USER_STOCK"
+		(property "JLCPCB Part" "C962063" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "b0278bae-e1e0-53a0-aa52-370b224af12e") (effects (font (size 1 1) (thickness 0.15))))
+		(property "LCSC" "C962063"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4631,7 +4643,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "USER_STOCK"
+		(property "LCSC Part" "C962063"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4643,7 +4655,7 @@
 				)
 			)
 		)
-		(property "SUPPLIERPART" "USER_STOCK"
+		(property "SUPPLIERPART" "C962063"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4655,7 +4667,7 @@
 				)
 			)
 		)
-		(property "SUPPLIER PART" "USER_STOCK"
+		(property "SUPPLIER PART" "C962063"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -5236,7 +5248,8 @@
 				)
 			)
 		)
-		(property "LCSC" "USER_STOCK"
+		(property "JLCPCB Part" "C962063" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "07ccd2c8-1d96-55f7-8990-c1b5bd13f5a2") (effects (font (size 1 1) (thickness 0.15))))
+		(property "LCSC" "C962063"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -5260,7 +5273,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "USER_STOCK"
+		(property "LCSC Part" "C962063"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -5272,7 +5285,7 @@
 				)
 			)
 		)
-		(property "SUPPLIERPART" "USER_STOCK"
+		(property "SUPPLIERPART" "C962063"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -5284,7 +5297,7 @@
 				)
 			)
 		)
-		(property "SUPPLIER PART" "USER_STOCK"
+		(property "SUPPLIER PART" "C962063"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -5682,6 +5695,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C5361242" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "cffff96b-4432-5d28-b842-6dbd41fccabf") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC Part" "C5361242"
 			(at 0 0 180)
 			(layer "F.Fab")
@@ -6010,6 +6024,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C274872" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "dfe112e2-369e-5a6d-a12a-3559456649a4") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC" "C274872"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -6322,6 +6337,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C434447" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "9fa51f99-37ef-54d2-86fe-82de7edd59cb") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC Part" "C434447"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -6788,6 +6804,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C5361242" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "a3291788-a2ab-582d-b4ec-6049588be90a") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC Part" "C5361242"
 			(at 0 0 180)
 			(layer "F.Fab")
@@ -7079,6 +7096,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C434447" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "1c998e53-4217-5028-b6d0-267cfcf7b463") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC Part" "C434447"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -7509,6 +7527,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C2833634" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "871d91ce-112f-5cdf-aa5d-8f1ffab0f0e7") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC" "C2833634"
 			(at 0 0 180)
 			(layer "F.Fab")
@@ -7895,6 +7914,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C434447" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "c449f9fe-4fcd-5f82-a8ed-5df7679e0f65") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC Part" "C434447"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -8362,6 +8382,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C434447" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "97164909-199d-5ee6-8495-a3f293a0bdf9") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC Part" "C434447"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -8900,7 +8921,8 @@
 				)
 			)
 		)
-		(property "LCSC" "USER_STOCK"
+		(property "JLCPCB Part" "C962063" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "a8925a87-3d55-546d-9f17-c0d0de181cb5") (effects (font (size 1 1) (thickness 0.15))))
+		(property "LCSC" "C962063"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8949,7 +8971,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "USER_STOCK"
+		(property "LCSC Part" "C962063"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -8961,7 +8983,7 @@
 				)
 			)
 		)
-		(property "SUPPLIERPART" "USER_STOCK"
+		(property "SUPPLIERPART" "C962063"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -8973,7 +8995,7 @@
 				)
 			)
 		)
-		(property "SUPPLIER PART" "USER_STOCK"
+		(property "SUPPLIER PART" "C962063"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -9746,6 +9768,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C5361242" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "31723577-25ba-5ad0-b534-b1ffbdaf3277") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC Part" "C5361242"
 			(at 0 0 135)
 			(layer "F.Fab")
@@ -10087,6 +10110,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C2833634" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "858c08a1-fdc7-5706-b8a6-3ed234750015") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC" "C2833634"
 			(at 0 0 180)
 			(layer "F.Fab")
@@ -10364,6 +10388,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C274872" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "0dc98af5-b358-5056-b259-970205efd049") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC" "C274872"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -10604,6 +10629,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C5361242" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "8ac4c837-7a69-5920-b8a5-44308e743e43") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC Part" "C5361242"
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -10943,6 +10969,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C2833634" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "ffb90e06-8400-5fe6-8a64-8b2112187ad1") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC" "C2833634"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -11183,6 +11210,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C5361242" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "40852fc6-5f1e-532a-810c-66cf7f83f271") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC Part" "C5361242"
 			(at 0 0 180)
 			(layer "F.Fab")
@@ -11474,6 +11502,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C434447" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "be9e0700-2a00-5cba-9588-7d717c943667") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC Part" "C434447"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -12305,7 +12334,8 @@
 				)
 			)
 		)
-		(property "LCSC" "USER_STOCK"
+		(property "JLCPCB Part" "C962063" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "93c4b24a-d3cf-5331-9492-ce211fdd448c") (effects (font (size 1 1) (thickness 0.15))))
+		(property "LCSC" "C962063"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12354,7 +12384,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "USER_STOCK"
+		(property "LCSC Part" "C962063"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -12366,7 +12396,7 @@
 				)
 			)
 		)
-		(property "SUPPLIERPART" "USER_STOCK"
+		(property "SUPPLIERPART" "C962063"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -12378,7 +12408,7 @@
 				)
 			)
 		)
-		(property "SUPPLIER PART" "USER_STOCK"
+		(property "SUPPLIER PART" "C962063"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -12786,6 +12816,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C5361242" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "19e9c470-fffb-5b23-a476-745ec18ea0fe") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC Part" "C5361242"
 			(at 0 0 180)
 			(layer "F.Fab")
@@ -13223,7 +13254,8 @@
 				)
 			)
 		)
-		(property "LCSC" "USER_STOCK"
+		(property "JLCPCB Part" "C962063" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "f7d8b1d1-b0c3-5e66-b3a3-d3186172dd3b") (effects (font (size 1 1) (thickness 0.15))))
+		(property "LCSC" "C962063"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -13272,7 +13304,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "USER_STOCK"
+		(property "LCSC Part" "C962063"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -13284,7 +13316,7 @@
 				)
 			)
 		)
-		(property "SUPPLIERPART" "USER_STOCK"
+		(property "SUPPLIERPART" "C962063"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -13296,7 +13328,7 @@
 				)
 			)
 		)
-		(property "SUPPLIER PART" "USER_STOCK"
+		(property "SUPPLIER PART" "C962063"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -13777,6 +13809,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C434447" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "f4fdabeb-096b-5a9f-b7e1-65d5b04bd876") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC Part" "C434447"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -14424,6 +14457,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C274872" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "53db8db3-abe7-552f-a421-e073f3a1e937") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC" "C274872"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -14810,7 +14844,8 @@
 				)
 			)
 		)
-		(property "LCSC" "USER_STOCK"
+		(property "JLCPCB Part" "C962063" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "c877c0d0-e72c-5db6-906f-5e5c8eb1110c") (effects (font (size 1 1) (thickness 0.15))))
+		(property "LCSC" "C962063"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -14859,7 +14894,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "USER_STOCK"
+		(property "LCSC Part" "C962063"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -14871,7 +14906,7 @@
 				)
 			)
 		)
-		(property "SUPPLIERPART" "USER_STOCK"
+		(property "SUPPLIERPART" "C962063"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -14883,7 +14918,7 @@
 				)
 			)
 		)
-		(property "SUPPLIER PART" "USER_STOCK"
+		(property "SUPPLIER PART" "C962063"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -15291,6 +15326,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C5361242" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "b5dcb6f3-22e7-59af-baf7-e51a0f79efa4") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC Part" "C5361242"
 			(at 0 0 180)
 			(layer "F.Fab")
@@ -15751,7 +15787,8 @@
 				)
 			)
 		)
-		(property "LCSC" "USER_STOCK"
+		(property "JLCPCB Part" "C962063" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "71828bc9-7394-5e5e-b5e7-8787672de314") (effects (font (size 1 1) (thickness 0.15))))
+		(property "LCSC" "C962063"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -15775,7 +15812,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "USER_STOCK"
+		(property "LCSC Part" "C962063"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -15787,7 +15824,7 @@
 				)
 			)
 		)
-		(property "SUPPLIERPART" "USER_STOCK"
+		(property "SUPPLIERPART" "C962063"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -15799,7 +15836,7 @@
 				)
 			)
 		)
-		(property "SUPPLIER PART" "USER_STOCK"
+		(property "SUPPLIER PART" "C962063"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -16235,6 +16272,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C274872" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "fde4fb45-b919-52f1-ba88-ec0926b4f9bd") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC" "C274872"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -16475,6 +16513,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C5361242" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "7e2337ca-3d10-54ba-8200-503b79810ccd") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC Part" "C5361242"
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -16864,6 +16903,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C274872" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "4be57e6d-95af-5858-b41c-79d48b8fb9f1") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC" "C274872"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -17142,6 +17182,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C2833634" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "56c3c8eb-f935-54fd-b70b-7427b65dd082") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC" "C2833634"
 			(at 0 0 180)
 			(layer "F.Fab")
@@ -17479,6 +17520,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C5361242" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "295d935e-aca8-59bf-ab4e-80a4ce9838eb") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC Part" "C5361242"
 			(at 0 0 135)
 			(layer "F.Fab")
@@ -17782,6 +17824,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C434447" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "52195b49-6494-5f88-bd0e-f47ad26fe244") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC Part" "C434447"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -18212,6 +18255,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C2833634" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "6e97a98b-9680-5381-a19b-a1d7a17b12c8") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC" "C2833634"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -18452,6 +18496,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C5361242" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "e0b89dc6-11cd-523b-ab42-97a1226b3606") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC Part" "C5361242"
 			(at 0 0 180)
 			(layer "F.Fab")
@@ -18757,6 +18802,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C2833634" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "cb4d907e-bbb2-5b7d-aa1c-8269b510cf6a") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC" "C2833634"
 			(at 0 0 180)
 			(layer "F.Fab")
@@ -19276,6 +19322,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C274872" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "097107dd-d950-56d4-9d06-9362fab7decf") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC" "C274872"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -19662,7 +19709,8 @@
 				)
 			)
 		)
-		(property "LCSC" "USER_STOCK"
+		(property "JLCPCB Part" "C962063" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "6f9a195d-7e53-5cd5-ad2a-87e1a8894a2e") (effects (font (size 1 1) (thickness 0.15))))
+		(property "LCSC" "C962063"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -19711,7 +19759,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "USER_STOCK"
+		(property "LCSC Part" "C962063"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -19723,7 +19771,7 @@
 				)
 			)
 		)
-		(property "SUPPLIERPART" "USER_STOCK"
+		(property "SUPPLIERPART" "C962063"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -19735,7 +19783,7 @@
 				)
 			)
 		)
-		(property "SUPPLIER PART" "USER_STOCK"
+		(property "SUPPLIER PART" "C962063"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -20254,6 +20302,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C274872" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "d85ccee3-4a75-565a-896c-0ca0c95a55ec") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC" "C274872"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -20580,6 +20629,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C2833634" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "66944cc5-73fa-50ba-824f-12421ccbd87f") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC" "C2833634"
 			(at 0 0 180)
 			(layer "F.Fab")
@@ -20918,6 +20968,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C434447" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "d4630ad3-c5b6-5f82-a908-6ef1d5156361") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC Part" "C434447"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -21310,6 +21361,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C5361242" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "eaecb942-b68f-5d4f-aaa1-bbb6309903ab") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC Part" "C5361242"
 			(at 0 0 135)
 			(layer "F.Fab")
@@ -21613,6 +21665,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C5361242" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "18c10655-2f46-52a5-9241-2aa0a42ed56c") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC Part" "C5361242"
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -22002,6 +22055,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C274872" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "3f68c1be-a8a3-541d-b068-02869eee0eaf") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC" "C274872"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -22376,6 +22430,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C2833634" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "9559a7ab-270d-5378-80ef-d5143c429fb0") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC" "C2833634"
 			(at 0 0 180)
 			(layer "F.Fab")
@@ -22616,6 +22671,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C5361242" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "62520e50-b5b2-5fbc-a523-717e506621ce") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC Part" "C5361242"
 			(at 0 0 135)
 			(layer "F.Fab")
@@ -22991,6 +23047,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C434447" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "d9bf8413-9d1f-51e1-8d71-cebe1056cb45") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC Part" "C434447"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -23383,6 +23440,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C434447" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "ea47db49-5046-516f-8330-95821ed405c7") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC Part" "C434447"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -23774,7 +23832,7 @@
 				)
 			)
 		)
-		(attr smd board_only exclude_from_bom)
+		(attr smd board_only exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -23909,6 +23967,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C274872" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "adfc5924-7411-5b56-aa7c-63322f2aef3d") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC" "C274872"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -24149,6 +24208,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C5361242" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "ffc506d7-9f0f-56bd-af64-15e677ec8447") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC Part" "C5361242"
 			(at 0 0 180)
 			(layer "F.Fab")
@@ -24464,7 +24524,8 @@
 				)
 			)
 		)
-		(property "LCSC" "USER_STOCK"
+		(property "JLCPCB Part" "C962063" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "e6df43db-4272-59b2-b877-65f5850f114f") (effects (font (size 1 1) (thickness 0.15))))
+		(property "LCSC" "C962063"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -24488,7 +24549,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "USER_STOCK"
+		(property "LCSC Part" "C962063"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -24500,7 +24561,7 @@
 				)
 			)
 		)
-		(property "SUPPLIERPART" "USER_STOCK"
+		(property "SUPPLIERPART" "C962063"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -24512,7 +24573,7 @@
 				)
 			)
 		)
-		(property "SUPPLIER PART" "USER_STOCK"
+		(property "SUPPLIER PART" "C962063"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -25056,6 +25117,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C434447" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "e02ec8b0-3a27-52fd-bd7c-e14c33a99cd4") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC Part" "C434447"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -25472,7 +25534,8 @@
 				)
 			)
 		)
-		(property "LCSC" "USER_STOCK"
+		(property "JLCPCB Part" "C962063" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "29176f92-f606-514b-aac8-cff29f3d2be2") (effects (font (size 1 1) (thickness 0.15))))
+		(property "LCSC" "C962063"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -25496,7 +25559,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "USER_STOCK"
+		(property "LCSC Part" "C962063"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -25508,7 +25571,7 @@
 				)
 			)
 		)
-		(property "SUPPLIERPART" "USER_STOCK"
+		(property "SUPPLIERPART" "C962063"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -25520,7 +25583,7 @@
 				)
 			)
 		)
-		(property "SUPPLIER PART" "USER_STOCK"
+		(property "SUPPLIER PART" "C962063"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -25956,6 +26019,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C2833634" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "d52e3661-1c46-5986-a12d-c287c7d24598") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC" "C2833634"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -26196,6 +26260,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C5361242" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "fc7c3d72-0514-5957-884a-a751a78ef6cc") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC Part" "C5361242"
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -26572,6 +26637,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C5361242" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "81c7f465-2327-5074-a29b-b20f9317463d") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC Part" "C5361242"
 			(at 0 0 180)
 			(layer "F.Fab")
@@ -27081,7 +27147,8 @@
 				)
 			)
 		)
-		(property "LCSC" "USER_STOCK"
+		(property "JLCPCB Part" "C962063" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "2fb7e3bf-368d-5c37-a733-66d6a3715acb") (effects (font (size 1 1) (thickness 0.15))))
+		(property "LCSC" "C962063"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -27130,7 +27197,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "USER_STOCK"
+		(property "LCSC Part" "C962063"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -27142,7 +27209,7 @@
 				)
 			)
 		)
-		(property "SUPPLIERPART" "USER_STOCK"
+		(property "SUPPLIERPART" "C962063"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -27154,7 +27221,7 @@
 				)
 			)
 		)
-		(property "SUPPLIER PART" "USER_STOCK"
+		(property "SUPPLIER PART" "C962063"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -27576,6 +27643,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C2833634" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "5cdcd084-f180-5e3c-a321-aace9ac6c740") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC" "C2833634"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -27840,6 +27908,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C5361242" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "b983b9f4-be31-5e4a-9bd4-64c0a87986c1") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC Part" "C5361242"
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -28179,6 +28248,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C274872" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "f2814c70-d1db-5346-801f-5256f7cc7bf1") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC" "C274872"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -28637,7 +28707,8 @@
 				)
 			)
 		)
-		(property "LCSC" "USER_STOCK"
+		(property "JLCPCB Part" "C962063" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "31993414-ef1c-5cf7-9aae-0814ccd6d19f") (effects (font (size 1 1) (thickness 0.15))))
+		(property "LCSC" "C962063"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -28686,7 +28757,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "USER_STOCK"
+		(property "LCSC Part" "C962063"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -28698,7 +28769,7 @@
 				)
 			)
 		)
-		(property "SUPPLIERPART" "USER_STOCK"
+		(property "SUPPLIERPART" "C962063"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -28710,7 +28781,7 @@
 				)
 			)
 		)
-		(property "SUPPLIER PART" "USER_STOCK"
+		(property "SUPPLIER PART" "C962063"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -29118,6 +29189,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C5361242" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "f6ca69f0-0f93-5d3f-a4d1-74882870fb15") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC Part" "C5361242"
 			(at 0 0 180)
 			(layer "F.Fab")
@@ -29497,6 +29569,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C2833634" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "1265507c-93a9-50c1-966f-453e7e4a4024") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC" "C2833634"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -29847,6 +29920,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C274872" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "cb8fb678-3952-5a35-ba9b-0b7350119426") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC" "C274872"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -30183,6 +30257,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C5361242" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "a5e5340f-510f-533f-b2a4-870bdd0de0f5") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC Part" "C5361242"
 			(at 0 0 180)
 			(layer "F.Fab")
@@ -30733,6 +30808,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C2833634" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "5fa15d51-01ed-5828-be42-595868e72d75") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC" "C2833634"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -31278,6 +31354,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C2833634" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "31140ba0-4030-5706-b137-b5bb39c5ce0d") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC" "C2833634"
 			(at 0 0 180)
 			(layer "F.Fab")
@@ -31687,6 +31764,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C5361242" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "f2ac38d8-29f8-5850-b66a-45bf5da26458") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC Part" "C5361242"
 			(at 0 0 180)
 			(layer "F.Fab")
@@ -32139,6 +32217,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C2833634" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "bd7beb14-8fd8-555a-a120-809670be3f55") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC" "C2833634"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -32769,7 +32848,8 @@
 				)
 			)
 		)
-		(property "LCSC" "USER_STOCK"
+		(property "JLCPCB Part" "C962063" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "4218e01a-2054-5621-81f7-39fb0ec9bb22") (effects (font (size 1 1) (thickness 0.15))))
+		(property "LCSC" "C962063"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -32818,7 +32898,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "USER_STOCK"
+		(property "LCSC Part" "C962063"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -32830,7 +32910,7 @@
 				)
 			)
 		)
-		(property "SUPPLIERPART" "USER_STOCK"
+		(property "SUPPLIERPART" "C962063"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -32842,7 +32922,7 @@
 				)
 			)
 		)
-		(property "SUPPLIER PART" "USER_STOCK"
+		(property "SUPPLIER PART" "C962063"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -33323,6 +33403,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C434447" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "d56b1d2a-0523-5036-aa7a-c6e30203dd78") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC Part" "C434447"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -33715,6 +33796,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C5361242" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "46ecb6f6-49f9-5e5b-ac26-f823a6f455d3") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC Part" "C5361242"
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -34177,6 +34259,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C2833634" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "9fd5c147-2941-55fe-984e-cd14559e2dfd") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC" "C2833634"
 			(at 0 0 180)
 			(layer "F.Fab")
@@ -34587,7 +34670,8 @@
 				)
 			)
 		)
-		(property "LCSC" "USER_STOCK"
+		(property "JLCPCB Part" "C962063" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "18f1bfe3-dc05-559a-8e57-d5c1722ccef3") (effects (font (size 1 1) (thickness 0.15))))
+		(property "LCSC" "C962063"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -34636,7 +34720,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "USER_STOCK"
+		(property "LCSC Part" "C962063"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -34648,7 +34732,7 @@
 				)
 			)
 		)
-		(property "SUPPLIERPART" "USER_STOCK"
+		(property "SUPPLIERPART" "C962063"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -34660,7 +34744,7 @@
 				)
 			)
 		)
-		(property "SUPPLIER PART" "USER_STOCK"
+		(property "SUPPLIER PART" "C962063"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -35213,6 +35297,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C5361242" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "f5fe0e0f-d288-5f63-a2dc-6a57a0d13145") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC Part" "C5361242"
 			(at 0 0 135)
 			(layer "F.Fab")
@@ -35603,6 +35688,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C274872" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "d654df06-a762-5045-b10a-3ef252d8a5ea") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC" "C274872"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -35939,6 +36025,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C5361242" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "81666a73-91a4-5d00-b4e7-6db9f3928890") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC Part" "C5361242"
 			(at 0 0 180)
 			(layer "F.Fab")
@@ -36565,6 +36652,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C274872" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "d4abd305-2d69-574f-967f-8eb30773aaa3") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC" "C274872"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -36819,6 +36907,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C274872" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "709084cc-790c-5c07-abf8-e602d8c99023") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC" "C274872"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -37083,6 +37172,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C5361242" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "fc30f8ce-03a2-54c2-a401-bddd128865a0") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC Part" "C5361242"
 			(at 0 0 180)
 			(layer "F.Fab")
@@ -37412,6 +37502,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C274872" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "c648dddf-c8f2-551a-851a-4faae6d7d15d") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC" "C274872"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -37724,6 +37815,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C5361242" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "55e34234-4053-5af3-994e-29b36b8abb6f") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC Part" "C5361242"
 			(at 0 0 135)
 			(layer "F.Fab")
@@ -38211,6 +38303,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C274872" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "b75c4a8b-b50c-56bf-b57a-48f0a185dfd4") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC" "C274872"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -38563,6 +38656,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C2833634" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "c943b17e-29d3-5a27-8709-83049f1c1472") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC" "C2833634"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -38950,6 +39044,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C434447" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "d3585529-bea7-5c1d-9dcb-cafc94cfa103") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC Part" "C434447"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -39371,7 +39466,8 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC" "USER_STOCK"
+		(property "JLCPCB Part" "C962063" (at 0 0 0) (layer "B.Fab") (hide yes) (uuid "6b540246-3d02-51b2-b117-e90e84fee9cd") (effects (font (size 1 1) (thickness 0.15))))
+		(property "LCSC" "C962063"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -39397,7 +39493,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC Part" "USER_STOCK"
+		(property "LCSC Part" "C962063"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -39410,7 +39506,7 @@
 				(justify mirror)
 			)
 		)
-		(property "SUPPLIERPART" "USER_STOCK"
+		(property "SUPPLIERPART" "C962063"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -39423,7 +39519,7 @@
 				(justify mirror)
 			)
 		)
-		(property "SUPPLIER PART" "USER_STOCK"
+		(property "SUPPLIER PART" "C962063"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -39858,7 +39954,8 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC" "USER_STOCK"
+		(property "JLCPCB Part" "C962063" (at 0 0 0) (layer "B.Fab") (hide yes) (uuid "1f611567-77bb-559e-981b-fe9a0628a227") (effects (font (size 1 1) (thickness 0.15))))
+		(property "LCSC" "C962063"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -39884,7 +39981,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC Part" "USER_STOCK"
+		(property "LCSC Part" "C962063"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -39897,7 +39994,7 @@
 				(justify mirror)
 			)
 		)
-		(property "SUPPLIERPART" "USER_STOCK"
+		(property "SUPPLIERPART" "C962063"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -39910,7 +40007,7 @@
 				(justify mirror)
 			)
 		)
-		(property "SUPPLIER PART" "USER_STOCK"
+		(property "SUPPLIER PART" "C962063"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -40345,7 +40442,8 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC" "USER_STOCK"
+		(property "JLCPCB Part" "C962063" (at 0 0 0) (layer "B.Fab") (hide yes) (uuid "9ac60af8-f5df-5fff-a1d5-897ae9e22113") (effects (font (size 1 1) (thickness 0.15))))
+		(property "LCSC" "C962063"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -40371,7 +40469,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC Part" "USER_STOCK"
+		(property "LCSC Part" "C962063"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -40384,7 +40482,7 @@
 				(justify mirror)
 			)
 		)
-		(property "SUPPLIERPART" "USER_STOCK"
+		(property "SUPPLIERPART" "C962063"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -40397,7 +40495,7 @@
 				(justify mirror)
 			)
 		)
-		(property "SUPPLIER PART" "USER_STOCK"
+		(property "SUPPLIER PART" "C962063"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -40832,7 +40930,8 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC" "USER_STOCK"
+		(property "JLCPCB Part" "C962063" (at 0 0 0) (layer "B.Fab") (hide yes) (uuid "51e77d0c-8f55-5347-a95b-61690f08e5a6") (effects (font (size 1 1) (thickness 0.15))))
+		(property "LCSC" "C962063"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -40858,7 +40957,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC Part" "USER_STOCK"
+		(property "LCSC Part" "C962063"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -40871,7 +40970,7 @@
 				(justify mirror)
 			)
 		)
-		(property "SUPPLIERPART" "USER_STOCK"
+		(property "SUPPLIERPART" "C962063"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -40884,7 +40983,7 @@
 				(justify mirror)
 			)
 		)
-		(property "SUPPLIER PART" "USER_STOCK"
+		(property "SUPPLIER PART" "C962063"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -41319,7 +41418,8 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC" "USER_STOCK"
+		(property "JLCPCB Part" "C962063" (at 0 0 0) (layer "B.Fab") (hide yes) (uuid "9addb789-1e0d-53f5-9905-2e51f926c7f2") (effects (font (size 1 1) (thickness 0.15))))
+		(property "LCSC" "C962063"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -41345,7 +41445,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC Part" "USER_STOCK"
+		(property "LCSC Part" "C962063"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -41358,7 +41458,7 @@
 				(justify mirror)
 			)
 		)
-		(property "SUPPLIERPART" "USER_STOCK"
+		(property "SUPPLIERPART" "C962063"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -41371,7 +41471,7 @@
 				(justify mirror)
 			)
 		)
-		(property "SUPPLIER PART" "USER_STOCK"
+		(property "SUPPLIER PART" "C962063"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -41806,7 +41906,8 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC" "USER_STOCK"
+		(property "JLCPCB Part" "C962063" (at 0 0 0) (layer "B.Fab") (hide yes) (uuid "3475489c-4024-5ccb-a5e2-290dd59231d3") (effects (font (size 1 1) (thickness 0.15))))
+		(property "LCSC" "C962063"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -41832,7 +41933,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC Part" "USER_STOCK"
+		(property "LCSC Part" "C962063"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -41845,7 +41946,7 @@
 				(justify mirror)
 			)
 		)
-		(property "SUPPLIERPART" "USER_STOCK"
+		(property "SUPPLIERPART" "C962063"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -41858,7 +41959,7 @@
 				(justify mirror)
 			)
 		)
-		(property "SUPPLIER PART" "USER_STOCK"
+		(property "SUPPLIER PART" "C962063"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)

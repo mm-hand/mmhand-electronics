@@ -13521,6 +13521,10 @@
         )
       )
     )
+    (property "LCSC" "C4184" (at 96.52 237.49 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "LCSC Part" "C4184" (at 96.52 237.49 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "JLCPCB Part" "C4184" (at 96.52 237.49 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "MPN" "0603WAF2002T5E" (at 96.52 237.49 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "LCSC Part #" "C4184"
       (at 0 0 0)
       (effects
@@ -14052,7 +14056,7 @@
         )
       )
     )
-    (property "LCSC Part Name" "C17695"
+    (property "LCSC Part Name" "0805W8F4302T5E"
       (at 133.35 351.79 0)
       (hide yes)
       (show_name no)
@@ -14184,7 +14188,7 @@
         )
       )
     )
-    (property "SUPPLIER PART" ""
+    (property "SUPPLIER PART" "C17695"
       (at 133.35 351.79 0)
       (hide yes)
       (show_name no)
@@ -14228,7 +14232,7 @@
         )
       )
     )
-    (property "Supplier Part" ""
+    (property "Supplier Part" "C17695"
       (at 133.35 351.79 0)
       (hide yes)
       (show_name no)
@@ -14349,6 +14353,7 @@
         )
       )
     )
+    (property "JLCPCB Part" "C17695" (at 133.35 351.79 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "LCSC" "C17695"
       (at 0 0 0)
       (hide yes)
@@ -14775,6 +14780,7 @@
         )
       )
     )
+    (property "JLCPCB Part" "C440198" (at 181.61 288.29 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "LCSC" "C440198"
       (at 0 0 0)
       (hide yes)
@@ -14950,7 +14956,7 @@
         )
       )
     )
-    (property "LCSC PART NAME" "C19268030"
+    (property "LCSC PART NAME" "XT30PW(2+2)-M.G.B"
       (at 0 0 0)
       (hide yes)
       (show_name no)
@@ -14961,7 +14967,7 @@
         )
       )
     )
-    (property "JLCPCB PART CLASS" "C19268030"
+    (property "JLCPCB PART CLASS" "Extended"
       (at 0 0 0)
       (hide yes)
       (show_name no)
@@ -14983,7 +14989,7 @@
         )
       )
     )
-    (property "LCSC Part Name" "C19268030"
+    (property "LCSC Part Name" "XT30PW(2+2)-M.G.B"
       (at 0 0 0)
       (hide yes)
       (show_name no)
@@ -15313,7 +15319,7 @@
         (justify left top)
       )
     )
-    (property "SUPPLIERPART" ""
+    (property "SUPPLIERPART" "C165948"
       (at 68.58 68.58 0)
       (hide yes)
       (show_name no)
@@ -15545,7 +15551,7 @@
         )
       )
     )
-    (property "LCSC Part" ""
+    (property "LCSC Part" "C165948"
       (at 0 0 0)
       (hide yes)
       (show_name no)
@@ -15567,7 +15573,7 @@
         )
       )
     )
-    (property "JLCPCB Part" ""
+    (property "JLCPCB Part" "C165948"
       (at 0 0 0)
       (hide yes)
       (show_name no)
@@ -15788,6 +15794,7 @@
         )
       )
     )
+    (property "JLCPCB Part" "C25818" (at 196.85 287.02 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "LCSC" "C25818"
       (at 0 0 0)
       (hide yes)
@@ -15952,7 +15959,7 @@
         )
       )
     )
-    (property "Value" "Conn_01x01_Pin"
+    (property "Value" "Mounting hole 2.5mm"
       (at 518.795 240.8682 0)
       (hide yes)
       (show_name no)
@@ -15985,7 +15992,7 @@
         )
       )
     )
-    (property "Description" "Generic connector, single row, 01x01, script generated"
+    (property "Description" "Plated mounting hole; no component fitted"
       (at 518.16 243.84 0)
       (hide yes)
       (show_name no)
@@ -16985,6 +16992,7 @@
         )
       )
     )
+    (property "JLCPCB Part" "C318672" (at 209.55 288.29 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "LCSC" "C318672"
       (at 0 0 0)
       (hide yes)
@@ -17405,7 +17413,7 @@
         (justify left bottom)
       )
     )
-    (property "LCSC PART NAME" "C88039"
+    (property "LCSC PART NAME" "SN74LVC1G126DCKR"
       (at 179.07 201.93 0)
       (hide yes)
       (show_name no)
@@ -17417,7 +17425,7 @@
         (justify left top)
       )
     )
-    (property "SUPPLIERPART" "C2675549"
+    (property "SUPPLIERPART" "C88039"
       (at 179.07 201.93 0)
       (hide yes)
       (show_name no)
@@ -17465,7 +17473,7 @@
         (justify left top)
       )
     )
-    (property "JLCPCB PART CLASS" "C88039"
+    (property "JLCPCB PART CLASS" "Extended"
       (at 179.07 201.93 0)
       (hide yes)
       (show_name no)
@@ -17961,7 +17969,7 @@
         (justify left bottom)
       )
     )
-    (property "LCSC PART NAME" "C88039"
+    (property "LCSC PART NAME" "SN74LVC1G126DCKR"
       (at 176.53 128.27 0)
       (hide yes)
       (show_name no)
@@ -17973,7 +17981,7 @@
         (justify left top)
       )
     )
-    (property "SUPPLIERPART" "C2675549"
+    (property "SUPPLIERPART" "C88039"
       (at 176.53 128.27 0)
       (hide yes)
       (show_name no)
@@ -18021,7 +18029,7 @@
         (justify left top)
       )
     )
-    (property "JLCPCB PART CLASS" "C88039"
+    (property "JLCPCB PART CLASS" "Extended"
       (at 176.53 128.27 0)
       (hide yes)
       (show_name no)
@@ -18760,7 +18768,7 @@
         )
       )
     )
-    (property "LCSC Part Name" "C440198"
+    (property "LCSC Part Name" "GRM21BR61H106KE43L"
       (at 109.22 346.71 0)
       (hide yes)
       (show_name no)
@@ -18892,7 +18900,7 @@
         )
       )
     )
-    (property "SUPPLIER PART" ""
+    (property "SUPPLIER PART" "C440198"
       (at 109.22 346.71 0)
       (hide yes)
       (show_name no)
@@ -18936,7 +18944,7 @@
         )
       )
     )
-    (property "Supplier Part" ""
+    (property "Supplier Part" "C440198"
       (at 109.22 346.71 0)
       (hide yes)
       (show_name no)
@@ -19057,6 +19065,7 @@
         )
       )
     )
+    (property "JLCPCB Part" "C440198" (at 109.22 346.71 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "LCSC" "C440198"
       (at 0 0 0)
       (hide yes)
@@ -19256,7 +19265,7 @@
         )
       )
     )
-    (property "LCSC Part Name" "C1591"
+    (property "LCSC Part Name" "CL10B104KB8NNNC"
       (at 162.56 321.31 90)
       (hide yes)
       (show_name no)
@@ -19388,7 +19397,7 @@
         )
       )
     )
-    (property "SUPPLIER PART" ""
+    (property "SUPPLIER PART" "C1591"
       (at 162.56 321.31 90)
       (hide yes)
       (show_name no)
@@ -19432,7 +19441,7 @@
         )
       )
     )
-    (property "Supplier Part" ""
+    (property "Supplier Part" "C1591"
       (at 162.56 321.31 90)
       (hide yes)
       (show_name no)
@@ -19553,6 +19562,7 @@
         )
       )
     )
+    (property "JLCPCB Part" "C1591" (at 162.56 321.31 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "LCSC" "C1591"
       (at 0 0 0)
       (hide yes)
@@ -20580,6 +20590,7 @@
         )
       )
     )
+    (property "JLCPCB Part" "C160407" (at 485.14 262.89 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "LCSC" "C160407"
       (at 0 0 0)
       (hide yes)
@@ -21039,7 +21050,7 @@
         )
       )
     )
-    (property "LCSC Part Name" "C137700"
+    (property "LCSC Part Name" "RC0603FR-0753K6L"
       (at 238.76 341.63 0)
       (hide yes)
       (show_name no)
@@ -21171,7 +21182,7 @@
         )
       )
     )
-    (property "SUPPLIER PART" ""
+    (property "SUPPLIER PART" "C137700"
       (at 238.76 341.63 0)
       (hide yes)
       (show_name no)
@@ -21215,7 +21226,7 @@
         )
       )
     )
-    (property "Supplier Part" ""
+    (property "Supplier Part" "C137700"
       (at 238.76 341.63 0)
       (hide yes)
       (show_name no)
@@ -21336,6 +21347,7 @@
         )
       )
     )
+    (property "JLCPCB Part" "C137700" (at 238.76 341.63 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "LCSC" "C137700"
       (at 0 0 0)
       (hide yes)
@@ -21781,6 +21793,10 @@
         )
       )
     )
+    (property "LCSC" "C4184" (at 96.52 162.56 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "LCSC Part" "C4184" (at 96.52 162.56 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "JLCPCB Part" "C4184" (at 96.52 162.56 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "MPN" "0603WAF2002T5E" (at 96.52 162.56 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "LCSC Part #" "C4184"
       (at 0 0 0)
       (effects
@@ -22009,7 +22025,7 @@
         )
       )
     )
-    (property "LCSC Part Name" "C440198"
+    (property "LCSC Part Name" "GRM21BR61H106KE43L"
       (at 96.52 346.71 0)
       (hide yes)
       (show_name no)
@@ -22141,7 +22157,7 @@
         )
       )
     )
-    (property "SUPPLIER PART" ""
+    (property "SUPPLIER PART" "C440198"
       (at 96.52 346.71 0)
       (hide yes)
       (show_name no)
@@ -22185,7 +22201,7 @@
         )
       )
     )
-    (property "Supplier Part" ""
+    (property "Supplier Part" "C440198"
       (at 96.52 346.71 0)
       (hide yes)
       (show_name no)
@@ -22306,6 +22322,7 @@
         )
       )
     )
+    (property "JLCPCB Part" "C440198" (at 96.52 346.71 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "LCSC" "C440198"
       (at 0 0 0)
       (hide yes)
@@ -22565,7 +22582,7 @@
         (justify left bottom)
       )
     )
-    (property "LCSC PART NAME" "C1591"
+    (property "LCSC PART NAME" "CL10B104KB8NNNC"
       (at 415.29 276.86 90)
       (hide yes)
       (show_name no)
@@ -22577,7 +22594,7 @@
         (justify right top)
       )
     )
-    (property "SUPPLIERPART" "C6119867"
+    (property "SUPPLIERPART" "C1591"
       (at 415.29 276.86 90)
       (hide yes)
       (show_name no)
@@ -22625,7 +22642,7 @@
         (justify right top)
       )
     )
-    (property "JLCPCB PART CLASS" "C1591"
+    (property "JLCPCB PART CLASS" "Extended"
       (at 415.29 276.86 90)
       (hide yes)
       (show_name no)
@@ -23164,6 +23181,7 @@
         )
       )
     )
+    (property "JLCPCB Part" "C36409" (at 171.45 281.94 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "LCSC" "C36409"
       (at 0 0 0)
       (hide yes)
@@ -23399,6 +23417,10 @@
         )
       )
     )
+    (property "LCSC" "C163219" (at 157.48 284.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "LCSC Part" "C163219" (at 157.48 284.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "JLCPCB Part" "C163219" (at 157.48 284.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "MPN" "TLV62568DBVR" (at 157.48 284.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "LCSC Part #" "C163219"
       (at 0 0 0)
       (effects
@@ -23989,7 +24011,7 @@
         (justify left bottom)
       )
     )
-    (property "LCSC PART NAME" "C1591"
+    (property "LCSC PART NAME" "CL10B104KB8NNNC"
       (at 402.59 276.86 90)
       (hide yes)
       (show_name no)
@@ -24001,7 +24023,7 @@
         (justify right top)
       )
     )
-    (property "SUPPLIERPART" "C6119867"
+    (property "SUPPLIERPART" "C1591"
       (at 402.59 276.86 90)
       (hide yes)
       (show_name no)
@@ -24049,7 +24071,7 @@
         (justify right top)
       )
     )
-    (property "JLCPCB PART CLASS" "C1591"
+    (property "JLCPCB PART CLASS" "Extended"
       (at 402.59 276.86 90)
       (hide yes)
       (show_name no)
@@ -24498,7 +24520,7 @@
         (justify left bottom)
       )
     )
-    (property "LCSC PART NAME" "C1591"
+    (property "LCSC PART NAME" "CL10B104KB8NNNC"
       (at 427.99 276.86 90)
       (hide yes)
       (show_name no)
@@ -24510,7 +24532,7 @@
         (justify right top)
       )
     )
-    (property "SUPPLIERPART" "C6119867"
+    (property "SUPPLIERPART" "C1591"
       (at 427.99 276.86 90)
       (hide yes)
       (show_name no)
@@ -24558,7 +24580,7 @@
         (justify right top)
       )
     )
-    (property "JLCPCB PART CLASS" "C1591"
+    (property "JLCPCB PART CLASS" "Extended"
       (at 427.99 276.86 90)
       (hide yes)
       (show_name no)
@@ -27311,7 +27333,7 @@
         (justify left bottom)
       )
     )
-    (property "Value" ""
+    (property "Value" "KH-2.54FH-1X20P-H8.5" (hide yes)
       (at 387.35 113.03 0)
       (show_name no)
       (do_not_autoplace no)
@@ -27439,7 +27461,7 @@
         (justify left top)
       )
     )
-    (property "SUPPLIERPART" "C50984"
+    (property "SUPPLIERPART" "C2905423"
       (at 388.62 83.82 0)
       (hide yes)
       (show_name no)
@@ -27881,7 +27903,7 @@
         (justify left bottom)
       )
     )
-    (property "Value" ""
+    (property "Value" "KH-2.54FH-1X20P-H8.5" (hide yes)
       (at 350.52 113.03 0)
       (show_name no)
       (do_not_autoplace no)
@@ -28009,7 +28031,7 @@
         (justify left top)
       )
     )
-    (property "SUPPLIERPART" "C50984"
+    (property "SUPPLIERPART" "C2905423"
       (at 351.79 83.82 0)
       (hide yes)
       (show_name no)
@@ -30595,6 +30617,10 @@
         )
       )
     )
+    (property "LCSC" "C2827688" (at 107.95 68.58 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "LCSC Part" "C2827688" (at 107.95 68.58 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "JLCPCB Part" "C2827688" (at 107.95 68.58 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "MPN" "PRTR5V0U2X" (at 107.95 68.58 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "LCSC Part #" "C2827688"
       (at 0 0 0)
       (effects
@@ -30918,6 +30944,10 @@
         )
       )
     )
+    (property "LCSC" "C4184" (at 232.41 233.68 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "LCSC Part" "C4184" (at 232.41 233.68 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "JLCPCB Part" "C4184" (at 232.41 233.68 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "MPN" "0603WAF2002T5E" (at 232.41 233.68 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "LCSC Part #" "C4184"
       (at 0 0 0)
       (effects
@@ -32158,7 +32188,7 @@
         )
       )
     )
-    (property "Value" "Conn_01x01_Pin"
+    (property "Value" "Mounting hole 2.5mm"
       (at 527.685 245.9482 0)
       (hide yes)
       (show_name no)
@@ -32191,7 +32221,7 @@
         )
       )
     )
-    (property "Description" "Generic connector, single row, 01x01, script generated"
+    (property "Description" "Plated mounting hole; no component fitted"
       (at 527.05 248.92 0)
       (hide yes)
       (show_name no)
@@ -32434,7 +32464,7 @@
         )
       )
     )
-    (property "LCSC Part Name" "C137586"
+    (property "LCSC Part Name" "RC0805FR-07180KL"
       (at 133.35 344.17 0)
       (hide yes)
       (show_name no)
@@ -32566,7 +32596,7 @@
         )
       )
     )
-    (property "SUPPLIER PART" ""
+    (property "SUPPLIER PART" "C137586"
       (at 133.35 344.17 0)
       (hide yes)
       (show_name no)
@@ -32610,7 +32640,7 @@
         )
       )
     )
-    (property "Supplier Part" ""
+    (property "Supplier Part" "C137586"
       (at 133.35 344.17 0)
       (hide yes)
       (show_name no)
@@ -32731,6 +32761,7 @@
         )
       )
     )
+    (property "JLCPCB Part" "C137586" (at 133.35 344.17 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "LCSC" "C137586"
       (at 0 0 0)
       (hide yes)
@@ -32930,7 +32961,7 @@
         )
       )
     )
-    (property "LCSC Part Name" "C18734458"
+    (property "LCSC Part Name" "HMS0630-6R8M"
       (at 175.26 336.55 90)
       (hide yes)
       (show_name no)
@@ -33062,7 +33093,7 @@
         )
       )
     )
-    (property "SUPPLIER PART" ""
+    (property "SUPPLIER PART" "C18734458"
       (at 175.26 336.55 90)
       (hide yes)
       (show_name no)
@@ -33106,7 +33137,7 @@
         )
       )
     )
-    (property "Supplier Part" ""
+    (property "Supplier Part" "C18734458"
       (at 175.26 336.55 90)
       (hide yes)
       (show_name no)
@@ -33227,6 +33258,7 @@
         )
       )
     )
+    (property "JLCPCB Part" "C18734458" (at 175.26 336.55 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "LCSC" "C18734458"
       (at 0 0 0)
       (hide yes)
@@ -33881,7 +33913,7 @@
         )
       )
     )
-    (property "LCSC Part Name" "C21122"
+    (property "LCSC Part Name" "CL10B223KB8NNNC"
       (at 170.18 346.71 0)
       (hide yes)
       (show_name no)
@@ -34013,7 +34045,7 @@
         )
       )
     )
-    (property "SUPPLIER PART" ""
+    (property "SUPPLIER PART" "C21122"
       (at 170.18 346.71 0)
       (hide yes)
       (show_name no)
@@ -34057,7 +34089,7 @@
         )
       )
     )
-    (property "Supplier Part" ""
+    (property "Supplier Part" "C21122"
       (at 170.18 346.71 0)
       (hide yes)
       (show_name no)
@@ -34178,6 +34210,7 @@
         )
       )
     )
+    (property "JLCPCB Part" "C21122" (at 170.18 346.71 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "LCSC" "C21122"
       (at 0 0 0)
       (hide yes)
@@ -34374,7 +34407,7 @@
         (justify left top)
       )
     )
-    (property "SUPPLIERPART" "C2675550"
+    (property "SUPPLIERPART" "C7833"
       (at 86.36 132.08 0)
       (hide yes)
       (show_name no)
@@ -34726,6 +34759,10 @@
         )
       )
     )
+    (property "LCSC" "C7833" (at 86.36 132.08 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "LCSC Part" "C7833" (at 86.36 132.08 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "JLCPCB Part" "C7833" (at 86.36 132.08 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "MPN" "SN74LVC1G125DCKR" (at 86.36 132.08 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "LCSC Part #" "C7833"
       (at 0 0 0)
       (effects
@@ -34950,7 +34987,7 @@
         (justify left top)
       )
     )
-    (property "SUPPLIERPART" "C2675550"
+    (property "SUPPLIERPART" "C7833"
       (at 219.71 129.54 0)
       (hide yes)
       (show_name no)
@@ -35302,6 +35339,10 @@
         )
       )
     )
+    (property "LCSC" "C7833" (at 219.71 129.54 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "LCSC Part" "C7833" (at 219.71 129.54 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "JLCPCB Part" "C7833" (at 219.71 129.54 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "MPN" "SN74LVC1G125DCKR" (at 219.71 129.54 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "LCSC Part #" "C7833"
       (at 0 0 0)
       (effects
@@ -35514,7 +35555,7 @@
         (justify left bottom)
       )
     )
-    (property "LCSC PART NAME" "C88039"
+    (property "LCSC PART NAME" "SN74LVC1G126DCKR"
       (at 43.18 130.81 0)
       (hide yes)
       (show_name no)
@@ -35526,7 +35567,7 @@
         (justify left top)
       )
     )
-    (property "SUPPLIERPART" "C2675549"
+    (property "SUPPLIERPART" "C88039"
       (at 43.18 130.81 0)
       (hide yes)
       (show_name no)
@@ -35574,7 +35615,7 @@
         (justify left top)
       )
     )
-    (property "JLCPCB PART CLASS" "C88039"
+    (property "JLCPCB PART CLASS" "Extended"
       (at 43.18 130.81 0)
       (hide yes)
       (show_name no)
@@ -36161,7 +36202,7 @@
         )
       )
     )
-    (property "LCSC Part Name" "C1591"
+    (property "LCSC Part Name" "CL10B104KB8NNNC"
       (at 120.65 346.71 0)
       (hide yes)
       (show_name no)
@@ -36293,7 +36334,7 @@
         )
       )
     )
-    (property "SUPPLIER PART" ""
+    (property "SUPPLIER PART" "C1591"
       (at 120.65 346.71 0)
       (hide yes)
       (show_name no)
@@ -36337,7 +36378,7 @@
         )
       )
     )
-    (property "Supplier Part" ""
+    (property "Supplier Part" "C1591"
       (at 120.65 346.71 0)
       (hide yes)
       (show_name no)
@@ -36458,6 +36499,7 @@
         )
       )
     )
+    (property "JLCPCB Part" "C1591" (at 120.65 346.71 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "LCSC" "C1591"
       (at 0 0 0)
       (hide yes)
@@ -36659,6 +36701,7 @@
         )
       )
     )
+    (property "JLCPCB Part" "C25803" (at 196.85 298.45 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "LCSC" "C25803"
       (at 0 0 0)
       (hide yes)
@@ -36929,7 +36972,7 @@
         (justify left bottom)
       )
     )
-    (property "LCSC PART NAME" "C12084"
+    (property "LCSC PART NAME" "SN65HVD230DR"
       (at 335.28 217.17 0)
       (hide yes)
       (show_name no)
@@ -36941,7 +36984,7 @@
         (justify left top)
       )
     )
-    (property "SUPPLIERPART" "C23069945"
+    (property "SUPPLIERPART" "C12084"
       (at 335.28 217.17 0)
       (hide yes)
       (show_name no)
@@ -36989,7 +37032,7 @@
         (justify left top)
       )
     )
-    (property "JLCPCB PART CLASS" "C12084"
+    (property "JLCPCB PART CLASS" "Extended"
       (at 335.28 217.17 0)
       (hide yes)
       (show_name no)
@@ -38358,7 +38401,7 @@
         (justify left bottom)
       )
     )
-    (property "LCSC PART NAME" "C17909"
+    (property "LCSC PART NAME" "1206W4F1200T5E"
       (at 360.68 215.9 90)
       (hide yes)
       (show_name no)
@@ -38370,7 +38413,7 @@
         (justify left top)
       )
     )
-    (property "SUPPLIERPART" "C3963370"
+    (property "SUPPLIERPART" "C17909"
       (at 360.68 215.9 90)
       (hide yes)
       (show_name no)
@@ -38418,7 +38461,7 @@
         (justify left top)
       )
     )
-    (property "JLCPCB PART CLASS" "C17909"
+    (property "JLCPCB PART CLASS" "Basic"
       (at 360.68 215.9 90)
       (hide yes)
       (show_name no)
@@ -39711,6 +39754,7 @@
         )
       )
     )
+    (property "JLCPCB Part" "C431092" (at 485.14 223.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "LCSC" "C431092"
       (at 0 0 0)
       (hide yes)
@@ -39993,7 +40037,7 @@
         (justify left top)
       )
     )
-    (property "SUPPLIERPART" "C2675550"
+    (property "SUPPLIERPART" "C7833"
       (at 86.36 207.01 0)
       (hide yes)
       (show_name no)
@@ -40345,6 +40389,10 @@
         )
       )
     )
+    (property "LCSC" "C7833" (at 86.36 207.01 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "LCSC Part" "C7833" (at 86.36 207.01 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "JLCPCB Part" "C7833" (at 86.36 207.01 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "MPN" "SN74LVC1G125DCKR" (at 86.36 207.01 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "LCSC Part #" "C7833"
       (at 0 0 0)
       (effects
@@ -41404,6 +41452,7 @@
         )
       )
     )
+    (property "JLCPCB Part" "C1779" (at 139.7 285.75 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "LCSC" "C1779"
       (at 0 0 0)
       (hide yes)
@@ -41611,7 +41660,7 @@
         (justify left top)
       )
     )
-    (property "SUPPLIERPART" "C2675550"
+    (property "SUPPLIERPART" "C7833"
       (at 222.25 203.2 0)
       (hide yes)
       (show_name no)
@@ -41963,6 +42012,10 @@
         )
       )
     )
+    (property "LCSC" "C7833" (at 222.25 203.2 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "LCSC Part" "C7833" (at 222.25 203.2 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "JLCPCB Part" "C7833" (at 222.25 203.2 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "MPN" "SN74LVC1G125DCKR" (at 222.25 203.2 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "LCSC Part #" "C7833"
       (at 0 0 0)
       (effects
@@ -43392,7 +43445,7 @@
         )
       )
     )
-    (property "LCSC Part Name" "C25811"
+    (property "LCSC Part Name" "0603WAF2003T5E"
       (at 139.7 351.79 0)
       (hide yes)
       (show_name no)
@@ -43524,7 +43577,7 @@
         )
       )
     )
-    (property "SUPPLIER PART" ""
+    (property "SUPPLIER PART" "C25811"
       (at 139.7 351.79 0)
       (hide yes)
       (show_name no)
@@ -43568,7 +43621,7 @@
         )
       )
     )
-    (property "Supplier Part" ""
+    (property "Supplier Part" "C25811"
       (at 139.7 351.79 0)
       (hide yes)
       (show_name no)
@@ -43689,6 +43742,7 @@
         )
       )
     )
+    (property "JLCPCB Part" "C25811" (at 139.7 351.79 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "LCSC" "C25811"
       (at 0 0 0)
       (hide yes)
@@ -43966,7 +44020,7 @@
         )
       )
     )
-    (property "LCSC Part Name" "C778721"
+    (property "LCSC Part Name" "GMK325BJ226MM-P"
       (at 62.23 346.71 0)
       (hide yes)
       (show_name no)
@@ -44263,6 +44317,7 @@
         )
       )
     )
+    (property "JLCPCB Part" "C778721" (at 62.23 346.71 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "LCSC" "C778721"
       (at 0 0 0)
       (hide yes)
@@ -45106,7 +45161,7 @@
         )
       )
     )
-    (property "Value" "Conn_01x01_Pin"
+    (property "Value" "Mounting hole 2.5mm"
       (at 518.795 245.9482 0)
       (hide yes)
       (show_name no)
@@ -45139,7 +45194,7 @@
         )
       )
     )
-    (property "Description" "Generic connector, single row, 01x01, script generated"
+    (property "Description" "Plated mounting hole; no component fitted"
       (at 518.16 248.92 0)
       (hide yes)
       (show_name no)
@@ -46211,7 +46266,7 @@
         )
       )
     )
-    (property "LCSC Part Name" "C90142"
+    (property "LCSC Part Name" "TMK325ABJ476MM-P"
       (at 193.04 346.71 0)
       (hide yes)
       (show_name no)
@@ -46343,7 +46398,7 @@
         )
       )
     )
-    (property "SUPPLIER PART" ""
+    (property "SUPPLIER PART" "C90142"
       (at 193.04 346.71 0)
       (hide yes)
       (show_name no)
@@ -46387,7 +46442,7 @@
         )
       )
     )
-    (property "Supplier Part" ""
+    (property "Supplier Part" "C90142"
       (at 193.04 346.71 0)
       (hide yes)
       (show_name no)
@@ -46508,6 +46563,7 @@
         )
       )
     )
+    (property "JLCPCB Part" "C90142" (at 193.04 346.71 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "LCSC" "C90142"
       (at 0 0 0)
       (hide yes)
@@ -46692,7 +46748,7 @@
         (justify left bottom)
       )
     )
-    (property "LCSC PART NAME" "C88039"
+    (property "LCSC PART NAME" "SN74LVC1G126DCKR"
       (at 43.18 205.74 0)
       (hide yes)
       (show_name no)
@@ -46704,7 +46760,7 @@
         (justify left top)
       )
     )
-    (property "SUPPLIERPART" "C2675549"
+    (property "SUPPLIERPART" "C88039"
       (at 43.18 205.74 0)
       (hide yes)
       (show_name no)
@@ -46752,7 +46808,7 @@
         (justify left top)
       )
     )
-    (property "JLCPCB PART CLASS" "C88039"
+    (property "JLCPCB PART CLASS" "Extended"
       (at 43.18 205.74 0)
       (hide yes)
       (show_name no)
@@ -47718,7 +47774,7 @@
         )
       )
     )
-    (property "LCSC Part Name" "C778721"
+    (property "LCSC Part Name" "GMK325BJ226MM-P"
       (at 85.09 346.71 0)
       (hide yes)
       (show_name no)
@@ -48015,6 +48071,7 @@
         )
       )
     )
+    (property "JLCPCB Part" "C778721" (at 85.09 346.71 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "LCSC" "C778721"
       (at 0 0 0)
       (hide yes)
@@ -48525,7 +48582,7 @@
         )
       )
     )
-    (property "LCSC Part Name" "C1591"
+    (property "LCSC Part Name" "CL10B104KB8NNNC"
       (at 219.71 346.71 0)
       (hide yes)
       (show_name no)
@@ -48657,7 +48714,7 @@
         )
       )
     )
-    (property "SUPPLIER PART" ""
+    (property "SUPPLIER PART" "C1591"
       (at 219.71 346.71 0)
       (hide yes)
       (show_name no)
@@ -48701,7 +48758,7 @@
         )
       )
     )
-    (property "Supplier Part" ""
+    (property "Supplier Part" "C1591"
       (at 219.71 346.71 0)
       (hide yes)
       (show_name no)
@@ -48822,6 +48879,7 @@
         )
       )
     )
+    (property "JLCPCB Part" "C1591" (at 219.71 346.71 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "LCSC" "C1591"
       (at 0 0 0)
       (hide yes)
@@ -49250,7 +49308,7 @@
         )
       )
     )
-    (property "LCSC Part Name" "C509398"
+    (property "LCSC Part Name" "SCT2432STER"
       (at 151.13 339.09 0)
       (hide yes)
       (show_name no)
@@ -49382,7 +49440,7 @@
         )
       )
     )
-    (property "SUPPLIER PART" ""
+    (property "SUPPLIER PART" "C509398"
       (at 151.13 339.09 0)
       (hide yes)
       (show_name no)
@@ -49426,7 +49484,7 @@
         )
       )
     )
-    (property "Supplier Part" ""
+    (property "Supplier Part" "C509398"
       (at 151.13 339.09 0)
       (hide yes)
       (show_name no)
@@ -49547,6 +49605,7 @@
         )
       )
     )
+    (property "JLCPCB Part" "C509398" (at 151.13 339.09 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "LCSC" "C509398"
       (at 0 0 0)
       (hide yes)
@@ -50147,7 +50206,7 @@
         )
       )
     )
-    (property "LCSC Part Name" "C183219"
+    (property "LCSC Part Name" "RC0603FR-0710K2L"
       (at 238.76 351.79 0)
       (hide yes)
       (show_name no)
@@ -50279,7 +50338,7 @@
         )
       )
     )
-    (property "SUPPLIER PART" ""
+    (property "SUPPLIER PART" "C183219"
       (at 238.76 351.79 0)
       (hide yes)
       (show_name no)
@@ -50323,7 +50382,7 @@
         )
       )
     )
-    (property "Supplier Part" ""
+    (property "Supplier Part" "C183219"
       (at 238.76 351.79 0)
       (hide yes)
       (show_name no)
@@ -50444,6 +50503,7 @@
         )
       )
     )
+    (property "JLCPCB Part" "C183219" (at 238.76 351.79 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "LCSC" "C183219"
       (at 0 0 0)
       (hide yes)
@@ -50869,7 +50929,7 @@
         )
       )
     )
-    (property "LCSC Part Name" "C90142"
+    (property "LCSC Part Name" "TMK325ABJ476MM-P"
       (at 205.74 346.71 0)
       (hide yes)
       (show_name no)
@@ -51001,7 +51061,7 @@
         )
       )
     )
-    (property "SUPPLIER PART" ""
+    (property "SUPPLIER PART" "C90142"
       (at 205.74 346.71 0)
       (hide yes)
       (show_name no)
@@ -51045,7 +51105,7 @@
         )
       )
     )
-    (property "Supplier Part" ""
+    (property "Supplier Part" "C90142"
       (at 205.74 346.71 0)
       (hide yes)
       (show_name no)
@@ -51166,6 +51226,7 @@
         )
       )
     )
+    (property "JLCPCB Part" "C90142" (at 205.74 346.71 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "LCSC" "C90142"
       (at 0 0 0)
       (hide yes)
@@ -51244,7 +51305,7 @@
         )
       )
     )
-    (property "Value" "Conn_01x01_Pin"
+    (property "Value" "Mounting hole 2.5mm"
       (at 527.685 240.8682 0)
       (hide yes)
       (show_name no)
@@ -51277,7 +51338,7 @@
         )
       )
     )
-    (property "Description" "Generic connector, single row, 01x01, script generated"
+    (property "Description" "Plated mounting hole; no component fitted"
       (at 527.05 243.84 0)
       (hide yes)
       (show_name no)
@@ -51579,7 +51640,7 @@
         (justify left bottom)
       )
     )
-    (property "LCSC PART NAME" "C2996487"
+    (property "LCSC PART NAME" "SMCJ18A"
       (at 78.74 303.53 90)
       (hide yes)
       (show_name no)
@@ -51591,7 +51652,7 @@
         (justify right top)
       )
     )
-    (property "SUPPLIERPART" ""
+    (property "SUPPLIERPART" "C2996487"
       (at 78.74 303.53 90)
       (hide yes)
       (show_name no)
@@ -51639,7 +51700,7 @@
         (justify right top)
       )
     )
-    (property "JLCPCB PART CLASS" "C2996487"
+    (property "JLCPCB PART CLASS" "Extended"
       (at 78.74 303.53 90)
       (hide yes)
       (show_name no)
@@ -51896,7 +51957,7 @@
         )
       )
     )
-    (property "LCSC Part Name" "C2996487"
+    (property "LCSC Part Name" "SMCJ18A"
       (at 78.74 303.53 0)
       (hide yes)
       (show_name no)
@@ -52028,7 +52089,7 @@
         )
       )
     )
-    (property "SUPPLIER PART" ""
+    (property "SUPPLIER PART" "C2996487"
       (at 78.74 303.53 0)
       (hide yes)
       (show_name no)
@@ -52072,7 +52133,7 @@
         )
       )
     )
-    (property "Supplier Part" ""
+    (property "Supplier Part" "C2996487"
       (at 78.74 303.53 0)
       (hide yes)
       (show_name no)
@@ -52193,6 +52254,7 @@
         )
       )
     )
+    (property "JLCPCB Part" "C2996487" (at 78.74 303.53 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "LCSC" "C2996487"
       (at 0 0 0)
       (hide yes)
@@ -52713,6 +52775,10 @@
         )
       )
     )
+    (property "LCSC" "C4184" (at 229.87 160.02 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "LCSC Part" "C4184" (at 229.87 160.02 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "JLCPCB Part" "C4184" (at 229.87 160.02 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "MPN" "0603WAF2002T5E" (at 229.87 160.02 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "LCSC Part #" "C4184"
       (at 0 0 0)
       (effects
@@ -53245,7 +53311,7 @@
         )
       )
     )
-    (property "LCSC Part Name" "C778721"
+    (property "LCSC Part Name" "GMK325BJ226MM-P"
       (at 73.66 346.71 0)
       (hide yes)
       (show_name no)
@@ -53542,6 +53608,7 @@
         )
       )
     )
+    (property "JLCPCB Part" "C778721" (at 73.66 346.71 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "LCSC" "C778721"
       (at 0 0 0)
       (hide yes)
@@ -53804,6 +53871,8 @@
         (hide yes)
       )
     )
+    (property "LCSC Part #" "C2649810" (at 662.94 60.96 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "JLCPCB Part" "C2649810" (at 662.94 60.96 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "LCSC" "C2649810"
       (at 0 0 0)
       (effects
@@ -54223,6 +54292,8 @@
         (hide yes)
       )
     )
+    (property "LCSC Part #" "C1591" (at 788.67 54.61 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "JLCPCB Part" "C1591" (at 788.67 54.61 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "LCSC" "C1591"
       (at 0 0 0)
       (effects
@@ -54351,6 +54422,8 @@
         (hide yes)
       )
     )
+    (property "LCSC Part #" "C15849" (at 788.67 73.66 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "JLCPCB Part" "C15849" (at 788.67 73.66 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "LCSC" "C15849"
       (at 0 0 0)
       (effects
@@ -54478,6 +54551,8 @@
         (hide yes)
       )
     )
+    (property "LCSC Part #" "C2649810" (at 662.94 130.81 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "JLCPCB Part" "C2649810" (at 662.94 130.81 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "LCSC" "C2649810"
       (at 0 0 0)
       (effects
@@ -54897,6 +54972,8 @@
         (hide yes)
       )
     )
+    (property "LCSC Part #" "C1591" (at 788.67 124.46000000000001 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "JLCPCB Part" "C1591" (at 788.67 124.46000000000001 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "LCSC" "C1591"
       (at 0 0 0)
       (effects
@@ -55025,6 +55102,8 @@
         (hide yes)
       )
     )
+    (property "LCSC Part #" "C15849" (at 788.67 143.51 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "JLCPCB Part" "C15849" (at 788.67 143.51 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "LCSC" "C15849"
       (at 0 0 0)
       (effects
@@ -55152,6 +55231,8 @@
         (hide yes)
       )
     )
+    (property "LCSC Part #" "C2649810" (at 662.94 200.66 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "JLCPCB Part" "C2649810" (at 662.94 200.66 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "LCSC" "C2649810"
       (at 0 0 0)
       (effects
@@ -55571,6 +55652,8 @@
         (hide yes)
       )
     )
+    (property "LCSC Part #" "C1591" (at 788.67 194.31 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "JLCPCB Part" "C1591" (at 788.67 194.31 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "LCSC" "C1591"
       (at 0 0 0)
       (effects
@@ -55699,6 +55782,8 @@
         (hide yes)
       )
     )
+    (property "LCSC Part #" "C15849" (at 788.67 213.35999999999999 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "JLCPCB Part" "C15849" (at 788.67 213.35999999999999 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "LCSC" "C15849"
       (at 0 0 0)
       (effects

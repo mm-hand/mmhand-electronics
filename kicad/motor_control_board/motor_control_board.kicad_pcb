@@ -247,7 +247,7 @@
 				)
 			)
 		)
-		(property "SUPPLIER PART" ""
+		(property "SUPPLIER PART" "C98220"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -962,7 +962,7 @@
 				)
 			)
 		)
-		(property "Value" "Conn_01x01_Pin"
+		(property "Value" "Mounting hole 2.5mm"
 			(at -8.1 7.025 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -988,7 +988,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x01, script generated"
+		(property "Description" "Plated mounting hole; no component fitted"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1298,6 +1298,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C1779" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "f06598cb-1bf2-545f-ace5-e9c77fae61d9") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC" "C1779"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -1534,6 +1535,8 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C1591" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "cddb77ad-bd36-5a7b-96f6-fb5f2fbda60d") (effects (font (size 1 1) (thickness 0.15))))
+		(property "JLCPCB Part" "C1591" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "84933222-3ba7-574a-abbb-4331889edbf5") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC" "C1591"
 			(at 0 0 90)
 			(layer "F.SilkS")
@@ -1738,7 +1741,7 @@
 				)
 			)
 		)
-		(property "SUPPLIER PART" ""
+		(property "SUPPLIER PART" "C1591"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2595,7 +2598,7 @@
 				)
 			)
 		)
-		(property "LCSC Part Name" "C21122"
+		(property "LCSC Part Name" "CL10B223KB8NNNC"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2751,7 +2754,7 @@
 				)
 			)
 		)
-		(property "SUPPLIER PART" ""
+		(property "SUPPLIER PART" "C21122"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2803,7 +2806,7 @@
 				)
 			)
 		)
-		(property "Supplier Part" ""
+		(property "Supplier Part" "C21122"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2946,6 +2949,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C21122" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "f5fff846-af27-500e-a521-6d2850af3e5c") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC" "C21122"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -3170,6 +3174,8 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C15849" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "d8decc70-8cb9-5707-9918-cf24887c9bc7") (effects (font (size 1 1) (thickness 0.15))))
+		(property "JLCPCB Part" "C15849" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "0cafb300-6924-552d-999e-9d27c005dfd7") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC" "C15849"
 			(at 0 0 0)
 			(layer "F.SilkS")
@@ -3424,7 +3430,7 @@
 				)
 			)
 		)
-		(property "LCSC Part Name" "C1591"
+		(property "LCSC Part Name" "CL10B104KB8NNNC"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3580,7 +3586,7 @@
 				)
 			)
 		)
-		(property "SUPPLIER PART" ""
+		(property "SUPPLIER PART" "C1591"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3632,7 +3638,7 @@
 				)
 			)
 		)
-		(property "Supplier Part" ""
+		(property "Supplier Part" "C1591"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3775,6 +3781,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C1591" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "47ce0429-4b6c-5f79-9dd4-d8d00eeda76d") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC" "C1591"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -4018,7 +4025,7 @@
 				)
 			)
 		)
-		(property "SUPPLIER PART" ""
+		(property "SUPPLIER PART" "C1591"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4875,6 +4882,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C318672" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "87fc245a-1c55-5645-95bf-770e232c84b8") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC" "C318672"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -5820,7 +5828,7 @@
 				)
 			)
 		)
-		(property "SUPPLIER PART" ""
+		(property "SUPPLIER PART" "C4184"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6093,6 +6101,8 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C4184" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "96f44e52-15dc-5c27-bf07-2fa0cba3e043") (effects (font (size 1 1) (thickness 0.15))))
+		(property "MPN" "0603WAF2002T5E" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "422970d1-995d-5407-9fa0-c61373611b6c") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC" "C4184"
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -6627,7 +6637,7 @@
 				)
 			)
 		)
-		(property "LCSC Part Name" "C440198"
+		(property "LCSC Part Name" "GRM21BR61H106KE43L"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6783,7 +6793,7 @@
 				)
 			)
 		)
-		(property "SUPPLIER PART" ""
+		(property "SUPPLIER PART" "C440198"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6835,7 +6845,7 @@
 				)
 			)
 		)
-		(property "Supplier Part" ""
+		(property "Supplier Part" "C440198"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6978,6 +6988,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C440198" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "0a9d1538-4818-5aff-8802-367781f86ab1") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC" "C440198"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -7180,6 +7191,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C25818" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "9dcceddc-3464-5fd9-ac90-3d872043d030") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC" "C25818"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -7495,6 +7507,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C160407" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "bf7c6c2d-7ee9-50cb-89b8-bb3a697965e1") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC" "C160407"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -8013,6 +8026,8 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C2649810" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "6c2818e6-870c-579a-98ad-40103f2104c1") (effects (font (size 1 1) (thickness 0.15))))
+		(property "JLCPCB Part" "C2649810" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "831b4a61-284b-5fa9-90f9-e2895b84d252") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC Part" "C2649810"
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -8605,7 +8620,7 @@
 				)
 			)
 		)
-		(property "LCSC Part Name" "C778721"
+		(property "LCSC Part Name" "GMK325BJ226MM-P"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8956,6 +8971,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C778721" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "e4c45186-ab94-5aeb-8333-724436725d3f") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC" "C778721"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -9291,7 +9307,7 @@
 				)
 			)
 		)
-		(property "LCSC PART NAME" "C2996487"
+		(property "LCSC PART NAME" "SMCJ18A"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -9304,7 +9320,7 @@
 				)
 			)
 		)
-		(property "SUPPLIERPART" ""
+		(property "SUPPLIERPART" "C2996487"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -9356,7 +9372,7 @@
 				)
 			)
 		)
-		(property "JLCPCB PART CLASS" "C2996487"
+		(property "JLCPCB PART CLASS" "Extended"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -9642,7 +9658,7 @@
 				)
 			)
 		)
-		(property "LCSC Part Name" "C2996487"
+		(property "LCSC Part Name" "SMCJ18A"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -9798,7 +9814,7 @@
 				)
 			)
 		)
-		(property "SUPPLIER PART" ""
+		(property "SUPPLIER PART" "C2996487"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -9850,7 +9866,7 @@
 				)
 			)
 		)
-		(property "Supplier Part" ""
+		(property "Supplier Part" "C2996487"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -9993,6 +10009,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C2996487" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "fa1fc489-5362-598a-a04a-725b532714bb") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC" "C2996487"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -10366,7 +10383,7 @@
 				)
 			)
 		)
-		(property "SUPPLIER PART" ""
+		(property "SUPPLIER PART" "C98220"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -11159,7 +11176,7 @@
 				)
 			)
 		)
-		(property "SUPPLIER PART" ""
+		(property "SUPPLIER PART" "C23186"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -11952,7 +11969,7 @@
 				)
 			)
 		)
-		(property "SUPPLIER PART" ""
+		(property "SUPPLIER PART" "C4184"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12225,6 +12242,8 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C4184" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "0677723d-e2d3-5654-8281-b764a9d30aaa") (effects (font (size 1 1) (thickness 0.15))))
+		(property "MPN" "0603WAF2002T5E" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "cabe3875-766d-5543-bd0b-9ea0b6ebfb15") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC" "C4184"
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -12709,7 +12728,7 @@
 				)
 			)
 		)
-		(property "SUPPLIER PART" ""
+		(property "SUPPLIER PART" "C1591"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -13516,7 +13535,7 @@
 				)
 			)
 		)
-		(property "SUPPLIER PART" ""
+		(property "SUPPLIER PART" "C98220"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -14359,7 +14378,7 @@
 				)
 			)
 		)
-		(property "LCSC Part Name" "C137700"
+		(property "LCSC Part Name" "RC0603FR-0753K6L"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -14515,7 +14534,7 @@
 				)
 			)
 		)
-		(property "SUPPLIER PART" ""
+		(property "SUPPLIER PART" "C137700"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -14567,7 +14586,7 @@
 				)
 			)
 		)
-		(property "Supplier Part" ""
+		(property "Supplier Part" "C137700"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -14619,6 +14638,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C137700" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "79fdc203-1775-5796-b03f-5afd0347de9c") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC" "C137700"
 			(at 0 0 270)
 			(layer "F.Fab")
@@ -14912,6 +14932,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C25803" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "53c4a4d5-057f-55b5-b6e8-f30d95fb7673") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC" "C25803"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -15258,7 +15279,7 @@
 				)
 			)
 		)
-		(property "SUPPLIER PART" ""
+		(property "SUPPLIER PART" "C1591"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -16416,6 +16437,8 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C2827688" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "ddf6d6f5-7275-5551-ae85-c0fbe2156bef") (effects (font (size 1 1) (thickness 0.15))))
+		(property "MPN" "PRTR5V0U2X" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "e66553da-8f93-520b-8fe2-32d69d473603") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC" "C2827688"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -17022,7 +17045,7 @@
 				)
 			)
 		)
-		(property "SUPPLIERPART" ""
+		(property "SUPPLIERPART" "C165948"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -17190,7 +17213,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Part" ""
+		(property "JLCPCB Part" "C165948"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -17286,7 +17309,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" ""
+		(property "LCSC Part" "C165948"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -17589,6 +17612,8 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C2649810" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "fe46029d-81ea-5eb7-94d9-db0136b509ff") (effects (font (size 1 1) (thickness 0.15))))
+		(property "JLCPCB Part" "C2649810" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "e4ac5f31-d23e-575b-9141-9979f9385c82") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC Part" "C2649810"
 			(at 0 0 180)
 			(layer "F.Fab")
@@ -18131,7 +18156,7 @@
 				)
 			)
 		)
-		(property "SUPPLIER PART" ""
+		(property "SUPPLIER PART" "C23186"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -18905,6 +18930,8 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C1591" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "d03a7a1e-1081-5e88-9363-76c977e52167") (effects (font (size 1 1) (thickness 0.15))))
+		(property "JLCPCB Part" "C1591" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "118fa0b3-e0a8-5c62-9dec-24d0d5adf472") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC" "C1591"
 			(at 0 0 0)
 			(layer "F.SilkS")
@@ -19109,7 +19136,7 @@
 				)
 			)
 		)
-		(property "SUPPLIER PART" ""
+		(property "SUPPLIER PART" "C98220"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -19902,7 +19929,7 @@
 				)
 			)
 		)
-		(property "SUPPLIER PART" ""
+		(property "SUPPLIER PART" "C98220"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -20676,6 +20703,8 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C15849" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "9f13abab-00d0-5667-b3fe-a89b349221b1") (effects (font (size 1 1) (thickness 0.15))))
+		(property "JLCPCB Part" "C15849" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "85d175b8-7a49-52c2-97f5-1303eea8ac52") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC" "C15849"
 			(at 0 0 0)
 			(layer "F.SilkS")
@@ -20839,6 +20868,9 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C163219" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "7fe80379-6a73-58bc-9cb1-e2809a051367") (effects (font (size 1 1) (thickness 0.15))))
+		(property "JLCPCB Part" "C163219" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "9e89d58d-2007-546e-89f5-a41ecc4e7f05") (effects (font (size 1 1) (thickness 0.15))))
+		(property "MPN" "TLV62568DBVR" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "f3774b4a-3629-5d23-946f-6090a0c9f204") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC" "C163219"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -21449,7 +21481,7 @@
 				)
 			)
 		)
-		(property "LCSC Part Name" "C1591"
+		(property "LCSC Part Name" "CL10B104KB8NNNC"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -21605,7 +21637,7 @@
 				)
 			)
 		)
-		(property "SUPPLIER PART" ""
+		(property "SUPPLIER PART" "C1591"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -21657,7 +21689,7 @@
 				)
 			)
 		)
-		(property "Supplier Part" ""
+		(property "Supplier Part" "C1591"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -21800,6 +21832,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C1591" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "380b27ce-aeab-5f44-9502-ae209430bc55") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC" "C1591"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -22043,7 +22076,7 @@
 				)
 			)
 		)
-		(property "SUPPLIER PART" ""
+		(property "SUPPLIER PART" "C98220"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -22792,6 +22825,8 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C2649810" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "a0830c64-4f70-5b5e-ada1-25cc8a248f7c") (effects (font (size 1 1) (thickness 0.15))))
+		(property "JLCPCB Part" "C2649810" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "1057ccf2-20ce-56a3-b199-eb3184c4165a") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC Part" "C2649810"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -23373,7 +23408,7 @@
 				)
 			)
 		)
-		(property "SUPPLIERPART" "C2675550"
+		(property "SUPPLIERPART" "C7833"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -23659,6 +23694,8 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C7833" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "99b7f711-2dcc-5ac7-a7ae-f8f4e43cb69c") (effects (font (size 1 1) (thickness 0.15))))
+		(property "MPN" "SN74LVC1G125DCKR" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "46922a1d-248d-51eb-9a2b-8809bac7c01e") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC" "C7833"
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -24251,6 +24288,8 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C15849" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "7f5f3efe-476f-5eae-8629-b887a29a9d93") (effects (font (size 1 1) (thickness 0.15))))
+		(property "JLCPCB Part" "C15849" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "b8ec8804-c46f-56a2-a23b-42d1b79cb4d9") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC" "C15849"
 			(at 0 0 0)
 			(layer "F.SilkS")
@@ -24455,7 +24494,7 @@
 				)
 			)
 		)
-		(property "SUPPLIER PART" ""
+		(property "SUPPLIER PART" "C98220"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -25287,7 +25326,7 @@
 				)
 			)
 		)
-		(property "SUPPLIERPART" "C2675550"
+		(property "SUPPLIERPART" "C7833"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -25573,6 +25612,8 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C7833" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "81ebdec4-f9cd-5a24-b1d1-ad2f184ba319") (effects (font (size 1 1) (thickness 0.15))))
+		(property "MPN" "SN74LVC1G125DCKR" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "09c92910-ae77-5fab-8e54-720c1729e2e3") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC" "C7833"
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -26210,7 +26251,7 @@
 				)
 			)
 		)
-		(property "LCSC PART NAME" "C88039"
+		(property "LCSC PART NAME" "SN74LVC1G126DCKR"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -26223,7 +26264,7 @@
 				)
 			)
 		)
-		(property "SUPPLIERPART" "C2675549"
+		(property "SUPPLIERPART" "C88039"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -26275,7 +26316,7 @@
 				)
 			)
 		)
-		(property "JLCPCB PART CLASS" "C88039"
+		(property "JLCPCB PART CLASS" "Extended"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -27195,7 +27236,7 @@
 				)
 			)
 		)
-		(property "SUPPLIER PART" ""
+		(property "SUPPLIER PART" "C1591"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -27390,7 +27431,7 @@
 				)
 			)
 		)
-		(property "LCSC PART NAME" "C1591"
+		(property "LCSC PART NAME" "CL10B104KB8NNNC"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -27403,7 +27444,7 @@
 				)
 			)
 		)
-		(property "SUPPLIERPART" "C6119867"
+		(property "SUPPLIERPART" "C1591"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -27455,7 +27496,7 @@
 				)
 			)
 		)
-		(property "JLCPCB PART CLASS" "C1591"
+		(property "JLCPCB PART CLASS" "Extended"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -28132,7 +28173,7 @@
 				)
 			)
 		)
-		(property "SUPPLIER PART" ""
+		(property "SUPPLIER PART" "C98220"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -28847,7 +28888,7 @@
 				)
 			)
 		)
-		(property "Value" "Conn_01x01_Pin"
+		(property "Value" "Mounting hole 2.5mm"
 			(at -0.48 -2.98 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -28873,7 +28914,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x01, script generated"
+		(property "Description" "Plated mounting hole; no component fitted"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -29133,7 +29174,7 @@
 				)
 			)
 		)
-		(property "SUPPLIER PART" ""
+		(property "SUPPLIER PART" "C1591"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -29328,7 +29369,7 @@
 				)
 			)
 		)
-		(property "LCSC PART NAME" "C1591"
+		(property "LCSC PART NAME" "CL10B104KB8NNNC"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -29341,7 +29382,7 @@
 				)
 			)
 		)
-		(property "SUPPLIERPART" "C6119867"
+		(property "SUPPLIERPART" "C1591"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -29393,7 +29434,7 @@
 				)
 			)
 		)
-		(property "JLCPCB PART CLASS" "C1591"
+		(property "JLCPCB PART CLASS" "Extended"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -30070,7 +30111,7 @@
 				)
 			)
 		)
-		(property "SUPPLIER PART" ""
+		(property "SUPPLIER PART" "C22935"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -30863,7 +30904,7 @@
 				)
 			)
 		)
-		(property "SUPPLIER PART" ""
+		(property "SUPPLIER PART" "C98220"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -31675,7 +31716,7 @@
 				)
 			)
 		)
-		(property "SUPPLIERPART" "C2675550"
+		(property "SUPPLIERPART" "C7833"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -31961,6 +32002,8 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C7833" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "2f210bd6-e406-5c13-96d8-930a7f403317") (effects (font (size 1 1) (thickness 0.15))))
+		(property "MPN" "SN74LVC1G125DCKR" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "35ef6a85-9005-5856-87f2-44b9a85fc2de") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC" "C7833"
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -32572,7 +32615,7 @@
 				)
 			)
 		)
-		(property "SUPPLIER PART" ""
+		(property "SUPPLIER PART" "C98220"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -33365,7 +33408,7 @@
 				)
 			)
 		)
-		(property "SUPPLIER PART" ""
+		(property "SUPPLIER PART" "C98220"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -34158,7 +34201,7 @@
 				)
 			)
 		)
-		(property "SUPPLIER PART" ""
+		(property "SUPPLIER PART" "C1591"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -34965,7 +35008,7 @@
 				)
 			)
 		)
-		(property "SUPPLIER PART" ""
+		(property "SUPPLIER PART" "C98220"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -35758,7 +35801,7 @@
 				)
 			)
 		)
-		(property "SUPPLIER PART" ""
+		(property "SUPPLIER PART" "C98220"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -36601,7 +36644,7 @@
 				)
 			)
 		)
-		(property "LCSC Part Name" "C137586"
+		(property "LCSC Part Name" "RC0805FR-07180KL"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -36757,7 +36800,7 @@
 				)
 			)
 		)
-		(property "SUPPLIER PART" ""
+		(property "SUPPLIER PART" "C137586"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -36809,7 +36852,7 @@
 				)
 			)
 		)
-		(property "Supplier Part" ""
+		(property "Supplier Part" "C137586"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -36861,6 +36904,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C137586" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "6a29d4c4-bef9-525c-9e2d-3210c0fc4888") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC" "C137586"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -37866,6 +37910,8 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C1591" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "b9a8f5f6-5f26-5301-b51a-f7021a0e4f51") (effects (font (size 1 1) (thickness 0.15))))
+		(property "JLCPCB Part" "C1591" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "6f5a8645-9ebf-59c6-8074-80fbb2019746") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC" "C1591"
 			(at 0 0 0)
 			(layer "F.SilkS")
@@ -38120,7 +38166,7 @@
 				)
 			)
 		)
-		(property "LCSC Part Name" "C17695"
+		(property "LCSC Part Name" "0805W8F4302T5E"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -38276,7 +38322,7 @@
 				)
 			)
 		)
-		(property "SUPPLIER PART" ""
+		(property "SUPPLIER PART" "C17695"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -38328,7 +38374,7 @@
 				)
 			)
 		)
-		(property "Supplier Part" ""
+		(property "Supplier Part" "C17695"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -38380,6 +38426,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C17695" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "ae7576dc-a6ed-5284-ae13-0216e8d84b54") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC" "C17695"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -39432,7 +39479,7 @@
 				)
 			)
 		)
-		(property "LCSC PART NAME" "C12084"
+		(property "LCSC PART NAME" "SN65HVD230DR"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -39445,7 +39492,7 @@
 				)
 			)
 		)
-		(property "SUPPLIERPART" "C23069945"
+		(property "SUPPLIERPART" "C12084"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -39497,7 +39544,7 @@
 				)
 			)
 		)
-		(property "JLCPCB PART CLASS" "C12084"
+		(property "JLCPCB PART CLASS" "Extended"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -40421,7 +40468,7 @@
 				)
 			)
 		)
-		(property "LCSC Part Name" "C1591"
+		(property "LCSC Part Name" "CL10B104KB8NNNC"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -40577,7 +40624,7 @@
 				)
 			)
 		)
-		(property "SUPPLIER PART" ""
+		(property "SUPPLIER PART" "C1591"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -40629,7 +40676,7 @@
 				)
 			)
 		)
-		(property "Supplier Part" ""
+		(property "Supplier Part" "C1591"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -40772,6 +40819,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C1591" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "481a62da-3fd9-554d-805e-398bd8883a61") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC" "C1591"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -41015,7 +41063,7 @@
 				)
 			)
 		)
-		(property "SUPPLIER PART" ""
+		(property "SUPPLIER PART" "C98220"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -41831,7 +41879,7 @@
 				)
 			)
 		)
-		(property "LCSC PART NAME" "C19268030"
+		(property "LCSC PART NAME" "XT30PW(2+2)-M.G.B"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -41896,7 +41944,7 @@
 				)
 			)
 		)
-		(property "JLCPCB PART CLASS" "C19268030"
+		(property "JLCPCB PART CLASS" "Extended"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -42117,7 +42165,7 @@
 				)
 			)
 		)
-		(property "LCSC Part Name" "C19268030"
+		(property "LCSC Part Name" "XT30PW(2+2)-M.G.B"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -42325,7 +42373,7 @@
 				)
 			)
 		)
-		(property "Supplier Part" ""
+		(property "Supplier Part" "C19268030"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -42856,6 +42904,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C431092" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "f7df1aaa-461a-5b3b-835c-218cf482a43b") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC" "C431092"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -43429,7 +43478,7 @@
 				)
 			)
 		)
-		(property "LCSC Part Name" "C90142"
+		(property "LCSC Part Name" "TMK325ABJ476MM-P"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -43585,7 +43634,7 @@
 				)
 			)
 		)
-		(property "SUPPLIER PART" ""
+		(property "SUPPLIER PART" "C90142"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -43637,7 +43686,7 @@
 				)
 			)
 		)
-		(property "Supplier Part" ""
+		(property "Supplier Part" "C90142"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -43780,6 +43829,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C90142" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "bcfb13ae-e6e0-5805-a9c6-57457875422a") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC" "C90142"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -43945,7 +43995,7 @@
 				)
 			)
 		)
-		(property "Value" "Conn_01x01_Pin"
+		(property "Value" "Mounting hole 2.5mm"
 			(at -8.1 7.025 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -43971,7 +44021,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x01, script generated"
+		(property "Description" "Plated mounting hole; no component fitted"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -44281,6 +44331,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C440198" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "24cf75c0-aba4-52ce-97fd-e86f0eef6b18") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC" "C440198"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -44458,7 +44509,7 @@
 				)
 			)
 		)
-		(property "Value" "Conn_01x01_Pin"
+		(property "Value" "Mounting hole 2.5mm"
 			(at -0.9 8.77 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -44484,7 +44535,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x01, script generated"
+		(property "Description" "Plated mounting hole; no component fitted"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -44744,7 +44795,7 @@
 				)
 			)
 		)
-		(property "SUPPLIER PART" ""
+		(property "SUPPLIER PART" "C1591"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -45551,7 +45602,7 @@
 				)
 			)
 		)
-		(property "SUPPLIER PART" ""
+		(property "SUPPLIER PART" "C4184"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -45824,6 +45875,8 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C4184" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "f98545e6-d935-53dd-88d7-3be1ae8d4776") (effects (font (size 1 1) (thickness 0.15))))
+		(property "MPN" "0603WAF2002T5E" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "be96e10a-b53a-5ee7-bf92-123096a8b877") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC" "C4184"
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -46358,7 +46411,7 @@
 				)
 			)
 		)
-		(property "LCSC Part Name" "C25811"
+		(property "LCSC Part Name" "0603WAF2003T5E"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -46514,7 +46567,7 @@
 				)
 			)
 		)
-		(property "SUPPLIER PART" ""
+		(property "SUPPLIER PART" "C25811"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -46566,7 +46619,7 @@
 				)
 			)
 		)
-		(property "Supplier Part" ""
+		(property "Supplier Part" "C25811"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -46618,6 +46671,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C25811" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "0b5bdd7b-0c18-515c-bf7e-4e00f6b9058f") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC" "C25811"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -47565,7 +47619,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "~"
+		(property "Value" "KH-2.54FH-1X20P-H8.5"
 			(at 161.22269 123.317 0)
 			(unlocked yes)
 			(layer "F.SilkS")
@@ -47694,7 +47748,7 @@
 				)
 			)
 		)
-		(property "SUPPLIERPART" "C50984"
+		(property "SUPPLIERPART" "C2905423"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -48622,6 +48676,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C36409" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "39fea6c4-e38c-531f-abf8-d25a8f0a4e30") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC" "C36409"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -49169,7 +49224,7 @@
 				)
 			)
 		)
-		(property "LCSC Part Name" "C440198"
+		(property "LCSC Part Name" "GRM21BR61H106KE43L"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -49325,7 +49380,7 @@
 				)
 			)
 		)
-		(property "SUPPLIER PART" ""
+		(property "SUPPLIER PART" "C440198"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -49377,7 +49432,7 @@
 				)
 			)
 		)
-		(property "Supplier Part" ""
+		(property "Supplier Part" "C440198"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -49520,6 +49575,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C440198" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "182077d9-16b4-5caa-9382-3e222ba0e2cb") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC" "C440198"
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -49789,7 +49845,7 @@
 				)
 			)
 		)
-		(property "LCSC PART NAME" "C88039"
+		(property "LCSC PART NAME" "SN74LVC1G126DCKR"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -49802,7 +49858,7 @@
 				)
 			)
 		)
-		(property "SUPPLIERPART" "C2675549"
+		(property "SUPPLIERPART" "C88039"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -49854,7 +49910,7 @@
 				)
 			)
 		)
-		(property "JLCPCB PART CLASS" "C88039"
+		(property "JLCPCB PART CLASS" "Extended"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -50733,6 +50789,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C509398" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "05acf09f-884f-53be-8422-68540d2283e8") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC" "C509398"
 			(at 0 0 270)
 			(unlocked yes)
@@ -50837,7 +50894,7 @@
 				)
 			)
 		)
-		(property "LCSC Part Name" "C509398"
+		(property "LCSC Part Name" "SCT2432STER"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -50993,7 +51050,7 @@
 				)
 			)
 		)
-		(property "SUPPLIER PART" ""
+		(property "SUPPLIER PART" "C509398"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -51045,7 +51102,7 @@
 				)
 			)
 		)
-		(property "Supplier Part" ""
+		(property "Supplier Part" "C509398"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -52173,7 +52230,7 @@
 				)
 			)
 		)
-		(property "LCSC Part Name" "C778721"
+		(property "LCSC Part Name" "GMK325BJ226MM-P"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -52524,6 +52581,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C778721" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "b205c8e6-5310-551b-a1d5-14dde06061d8") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC" "C778721"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -52865,7 +52923,7 @@
 				)
 			)
 		)
-		(property "LCSC PART NAME" "C17909"
+		(property "LCSC PART NAME" "1206W4F1200T5E"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -52878,7 +52936,7 @@
 				)
 			)
 		)
-		(property "SUPPLIERPART" "C3963370"
+		(property "SUPPLIERPART" "C17909"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -52930,7 +52988,7 @@
 				)
 			)
 		)
-		(property "JLCPCB PART CLASS" "C17909"
+		(property "JLCPCB PART CLASS" "Basic"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -54292,7 +54350,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "~"
+		(property "Value" "KH-2.54FH-1X20P-H8.5"
 			(at 161.22269 141.097 0)
 			(unlocked yes)
 			(layer "F.SilkS")
@@ -54421,7 +54479,7 @@
 				)
 			)
 		)
-		(property "SUPPLIERPART" "C50984"
+		(property "SUPPLIERPART" "C2905423"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -55426,7 +55484,7 @@
 				)
 			)
 		)
-		(property "LCSC PART NAME" "C88039"
+		(property "LCSC PART NAME" "SN74LVC1G126DCKR"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -55439,7 +55497,7 @@
 				)
 			)
 		)
-		(property "SUPPLIERPART" "C2675549"
+		(property "SUPPLIERPART" "C88039"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -55491,7 +55549,7 @@
 				)
 			)
 		)
-		(property "JLCPCB PART CLASS" "C88039"
+		(property "JLCPCB PART CLASS" "Extended"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -56411,7 +56469,7 @@
 				)
 			)
 		)
-		(property "SUPPLIER PART" ""
+		(property "SUPPLIER PART" "C1591"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -57218,7 +57276,7 @@
 				)
 			)
 		)
-		(property "SUPPLIER PART" ""
+		(property "SUPPLIER PART" "C98220"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -58050,7 +58108,7 @@
 				)
 			)
 		)
-		(property "SUPPLIERPART" "C2675550"
+		(property "SUPPLIERPART" "C7833"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -58336,6 +58394,8 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C7833" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "3e9430d0-403f-5272-967a-f916372a73e1") (effects (font (size 1 1) (thickness 0.15))))
+		(property "MPN" "SN74LVC1G125DCKR" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "23870439-71f9-579b-86fc-1fe33e565feb") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC" "C7833"
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -58997,7 +59057,7 @@
 				)
 			)
 		)
-		(property "LCSC Part Name" "C90142"
+		(property "LCSC Part Name" "TMK325ABJ476MM-P"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -59153,7 +59213,7 @@
 				)
 			)
 		)
-		(property "SUPPLIER PART" ""
+		(property "SUPPLIER PART" "C90142"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -59205,7 +59265,7 @@
 				)
 			)
 		)
-		(property "Supplier Part" ""
+		(property "Supplier Part" "C90142"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -59348,6 +59408,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C90142" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "7efd05e4-16da-5709-b945-5ddf95b188c7") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC" "C90142"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -59641,7 +59702,7 @@
 				)
 			)
 		)
-		(property "LCSC Part Name" "C18734458"
+		(property "LCSC Part Name" "HMS0630-6R8M"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -59797,7 +59858,7 @@
 				)
 			)
 		)
-		(property "SUPPLIER PART" ""
+		(property "SUPPLIER PART" "C18734458"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -59849,7 +59910,7 @@
 				)
 			)
 		)
-		(property "Supplier Part" ""
+		(property "Supplier Part" "C18734458"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -59901,6 +59962,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C18734458" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "9c7dd8b1-3ce7-55c4-9482-38cbfcc47ac4") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC" "C18734458"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -60436,7 +60498,7 @@
 				)
 			)
 		)
-		(property "LCSC Part Name" "C778721"
+		(property "LCSC Part Name" "GMK325BJ226MM-P"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -60787,6 +60849,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C778721" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "810461c3-0d5f-5779-b965-7654a99e7494") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC" "C778721"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -61100,7 +61163,7 @@
 				)
 			)
 		)
-		(property "SUPPLIER PART" ""
+		(property "SUPPLIER PART" "C98220"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -61893,7 +61956,7 @@
 				)
 			)
 		)
-		(property "SUPPLIER PART" ""
+		(property "SUPPLIER PART" "C1591"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -62700,7 +62763,7 @@
 				)
 			)
 		)
-		(property "SUPPLIER PART" ""
+		(property "SUPPLIER PART" "C1591"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -62895,7 +62958,7 @@
 				)
 			)
 		)
-		(property "LCSC PART NAME" "C1591"
+		(property "LCSC PART NAME" "CL10B104KB8NNNC"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -62908,7 +62971,7 @@
 				)
 			)
 		)
-		(property "SUPPLIERPART" "C6119867"
+		(property "SUPPLIERPART" "C1591"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -62960,7 +63023,7 @@
 				)
 			)
 		)
-		(property "JLCPCB PART CLASS" "C1591"
+		(property "JLCPCB PART CLASS" "Extended"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -63637,7 +63700,7 @@
 				)
 			)
 		)
-		(property "SUPPLIER PART" ""
+		(property "SUPPLIER PART" "C4184"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -63910,6 +63973,8 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C4184" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "dbbb9afb-244b-5142-8e59-ee96addb6b58") (effects (font (size 1 1) (thickness 0.15))))
+		(property "MPN" "0603WAF2002T5E" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "cf7c1e7c-462a-5857-8bdf-049cf5c8512c") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC" "C4184"
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -64420,7 +64485,7 @@
 				)
 			)
 		)
-		(property "LCSC PART NAME" "C88039"
+		(property "LCSC PART NAME" "SN74LVC1G126DCKR"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -64433,7 +64498,7 @@
 				)
 			)
 		)
-		(property "SUPPLIERPART" "C2675549"
+		(property "SUPPLIERPART" "C88039"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -64485,7 +64550,7 @@
 				)
 			)
 		)
-		(property "JLCPCB PART CLASS" "C88039"
+		(property "JLCPCB PART CLASS" "Extended"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -65455,7 +65520,7 @@
 				)
 			)
 		)
-		(property "LCSC Part Name" "C183219"
+		(property "LCSC Part Name" "RC0603FR-0710K2L"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -65611,7 +65676,7 @@
 				)
 			)
 		)
-		(property "SUPPLIER PART" ""
+		(property "SUPPLIER PART" "C183219"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -65663,7 +65728,7 @@
 				)
 			)
 		)
-		(property "Supplier Part" ""
+		(property "Supplier Part" "C183219"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -65715,6 +65780,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C183219" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "162bbbd2-55bf-5222-8bd8-1b7936696f98") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC" "C183219"
 			(at 0 0 90)
 			(layer "F.Fab")

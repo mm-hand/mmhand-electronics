@@ -3611,6 +3611,7 @@
         (hide yes)
       )
     )
+    (property "JLCPCB Part" "C2833634" (at 142.24 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "LCSC" "C2833634"
       (at -33.02 -6.35 0)
       (effects
@@ -3880,7 +3881,8 @@
         (hide yes)
       )
     )
-    (property "LCSC" "USER_STOCK"
+    (property "JLCPCB Part" "C962063" (at 104.14 97.79 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "LCSC" "C962063"
       (at -33.02 -6.35 0)
       (effects
         (font
@@ -3898,7 +3900,7 @@
         (hide yes)
       )
     )
-    (property "LCSC Part" "USER_STOCK"
+    (property "LCSC Part" "C962063"
       (at 0 0 0)
       (effects
         (font
@@ -3907,7 +3909,7 @@
         (hide yes)
       )
     )
-    (property "SUPPLIERPART" "USER_STOCK"
+    (property "SUPPLIERPART" "C962063"
       (at 0 0 0)
       (effects
         (font
@@ -3916,7 +3918,7 @@
         (hide yes)
       )
     )
-    (property "SUPPLIER PART" "USER_STOCK"
+    (property "SUPPLIER PART" "C962063"
       (at 0 0 0)
       (effects
         (font
@@ -4208,6 +4210,7 @@
         (hide yes)
       )
     )
+    (property "JLCPCB Part" "C5361242" (at 21.59 92.71 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "LCSC" "C5361242"
       (at -33.02 -6.35 0)
       (effects
@@ -4447,6 +4450,7 @@
         (hide yes)
       )
     )
+    (property "JLCPCB Part" "C274872" (at 80.01 127.0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "LCSC" "C274872"
       (at -33.02 -6.35 0)
       (effects
@@ -4614,6 +4618,7 @@
         (hide yes)
       )
     )
+    (property "JLCPCB Part" "C434447" (at 97.79 127.0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "LCSC" "C434447"
       (at -33.02 -6.35 0)
       (effects
@@ -4793,6 +4798,7 @@
         (hide yes)
       )
     )
+    (property "JLCPCB Part" "C5361242" (at 21.59 67.31 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "LCSC" "C5361242"
       (at -33.02 -6.35 0)
       (effects

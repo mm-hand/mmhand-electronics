@@ -215,6 +215,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C274872" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "c3f0cd8d-a7eb-538f-97b3-86f0cc42f7f6") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC" "C274872"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -562,6 +563,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C2833634" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "c8ac7a97-ac00-5e43-8dd8-9d5859cb3b13") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC" "C2833634"
 			(at 0 0 180)
 			(layer "F.Fab")
@@ -800,6 +802,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C434447" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "057fdb1c-e896-51b8-be94-3c293083c0fa") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC Part" "C434447"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -1334,6 +1337,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C5361242" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "6af1d2ac-3fd7-5545-b58a-1059fa104ad1") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC Part" "C5361242"
 			(at 0 0 180)
 			(layer "F.Fab")
@@ -1648,7 +1652,8 @@
 				)
 			)
 		)
-		(property "LCSC" "USER_STOCK"
+		(property "JLCPCB Part" "C962063" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "d4e31796-5de5-5ac1-9def-50f775250175") (effects (font (size 1 1) (thickness 0.15))))
+		(property "LCSC" "C962063"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -1672,7 +1677,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "USER_STOCK"
+		(property "LCSC Part" "C962063"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -1684,7 +1689,7 @@
 				)
 			)
 		)
-		(property "SUPPLIERPART" "USER_STOCK"
+		(property "SUPPLIERPART" "C962063"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -1696,7 +1701,7 @@
 				)
 			)
 		)
-		(property "SUPPLIER PART" "USER_STOCK"
+		(property "SUPPLIER PART" "C962063"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -2307,6 +2312,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C5361242" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "dfd045a7-ce35-504c-8e3c-2aa8e7b091fd") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC Part" "C5361242"
 			(at 0 0 180)
 			(layer "F.Fab")

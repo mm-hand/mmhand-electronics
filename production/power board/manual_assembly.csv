@@ -1,7 +1,7 @@
 ﻿Designator,Val,Package,Mid X,Mid Y,Rotation,Layer,LCSC,Assembly
-C16,1500uF/35V,C_Radial_D12.5mm_H20.0mm_P5.00mm,42.8,78.9,0.0,top,C442892,factory THT or hybrid
-C3,1500uF/35V,C_Radial_D12.5mm_H20.0mm_P5.00mm,32.1,92.5,0.0,top,C442892,factory THT or hybrid
-C4,1500uF/35V,C_Radial_D12.5mm_H20.0mm_P5.00mm,45.7,92.5,0.0,top,C442892,factory THT or hybrid
+C16,1500uF/35V,CP_Polymer_D10_H17_P5mm,42.8,78.9,0.0,top,C49232905,factory THT or hybrid
+C3,1500uF/35V,CP_Polymer_D10_H17_P5mm,32.1,92.5,0.0,top,C49232905,factory THT or hybrid
+C4,1500uF/35V,CP_Polymer_D10_H17_P5mm,45.7,92.5,0.0,top,C49232905,factory THT or hybrid
 CN1,22035035,CONN-TH_22035035,20.0288,58.642486,90.0,top,C293315,"THT; latch +X, pin 1 GND, pin 2 +12V, pin 3 DATA"
 CN10,22035035,CONN-TH_22035035,3.0574,46.599943,90.0,top,C293315,"THT; latch +X, pin 1 GND, pin 2 +12V, pin 3 DATA"
 CN11,22035035,CONN-TH_22035035,25.7574,58.642486,90.0,top,C293315,"THT; latch +X, pin 1 GND, pin 2 +12V, pin 3 DATA"

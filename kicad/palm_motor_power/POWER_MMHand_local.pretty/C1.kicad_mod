@@ -133,7 +133,7 @@
 			)
 		)
 	)
-	(property "SUPPLIERPART" "C15849"
+	(property "SUPPLIERPART" "C1591"
 		(at 0 0 0)
 		(unlocked yes)
 		(layer "F.Fab")
@@ -380,7 +380,7 @@
 			)
 		)
 	)
-	(property "LCSC" "C15849"
+	(property "LCSC" "C1591"
 		(at 0 0 270)
 		(layer "F.SilkS")
 		(hide yes)
@@ -428,7 +428,7 @@
 			)
 		)
 	)
-	(property "SUPPLIER PART" "C15849"
+	(property "SUPPLIER PART" "C1591"
 		(at 0 0 270)
 		(layer "F.SilkS")
 		(hide yes)
@@ -440,7 +440,7 @@
 			)
 		)
 	)
-	(property "LCSC Part" "C15849"
+	(property "LCSC Part" "C1591"
 		(at 0 0 90)
 		(layer "F.Fab")
 		(hide yes)

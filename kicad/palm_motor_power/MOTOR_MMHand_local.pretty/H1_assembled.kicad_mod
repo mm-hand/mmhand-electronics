@@ -17,7 +17,7 @@
 			(justify left bottom)
 		)
 	)
-	(property "Value" "~"
+	(property "Value" "KH-2.54FH-1X20P-H8.5"
 		(at 161.22269 123.317 90)
 		(unlocked yes)
 		(layer "F.SilkS")
@@ -146,7 +146,7 @@
 			)
 		)
 	)
-	(property "SUPPLIERPART" "C50984"
+	(property "SUPPLIERPART" "C2905423"
 		(at 0 0 0)
 		(unlocked yes)
 		(layer "F.Fab")

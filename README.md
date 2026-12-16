@@ -26,18 +26,25 @@ KiCad 10.0.8 designs for the MM-Hand dexterous hand. For one hand, fabricate **o
 
 - [Fabrication and assembly instructions (Chinese)](production/MM-Hand_V10_%E7%94%9F%E4%BA%A7%E5%B7%A5%E5%8D%95%E4%B8%8E%E5%B7%A5%E8%89%BA%E5%9B%BE.pdf)
 - [Assembly reference designator drawings](production/MM-Hand_V10_%E5%85%83%E5%99%A8%E4%BB%B6%E4%BD%8D%E5%8F%B7%E5%9B%BE.pdf)
-- [All reference designators (CSV)](production/%E5%85%A8%E6%9D%BF%E4%BD%8D%E5%8F%B7%E6%A0%B8%E5%AF%B9.csv)
+- [Reference designators, LCSC codes and manufacturer part numbers (CSV)](production/%E5%85%A8%E6%9D%BF%E4%BD%8D%E5%8F%B7%E6%A0%B8%E5%AF%B9.csv)
 - [Assembly stock snapshot (CSV)](production/%E5%98%89%E7%AB%8B%E5%88%9B%E5%BA%93%E5%AD%98%E6%A0%B8%E5%AF%B9.csv)
 
 The encoder array is 110 × 100 mm, 2 layers, 0.80 mm, with routed slots and through V-scores. The main array is 183.5 × 82 mm, 4 layers, 1.60 mm, **1 oz on every layer**, with routed slots and perforated tabs. Match each panel's own BOM/CPL and instance map. For the main array, solder the six overhanging connectors marked `post-depanel THT` [after separation](production/palm_motor_power/manual_assembly.csv). The encoder array requires 21 customer-supplied AS5047P devices (15 top, 6 bottom).
 
 All eight standalone projects passed ERC, DRC, connectivity and schematic parity checks. The two PCB-only panel projects passed DRC, connectivity and instance checks. Fabrication files were exported with Bouni JLCPCB Tools 2026.04.03. The [3D directory](3d/) contains board assemblies, flat flex models and shared parts; install the KiCad 10 standard model libraries for the remaining library references.
 
+## Checking part assignments in JLCPCB Tools
+
+Open the PCB and choose **Hide excluded BOM**. The encoder panel should show 101 fitted parts and the main panel 181, all with LCSC numbers. Mounting holes (including motor J2–J5), tooling, fiducials and bare flex contacts do not require parts. A bare flex has no assembly rows.
+
+The plugin's full list includes through-hole and customer-supplied parts. `C962063` identifies the AS5047P-ATSM; its supply remains `USER_STOCK`. Use the separate SMT, customer and manual-assembly lists in [production](production/) to avoid ordering customer stock twice.
+
 ## Before ordering or assembling
 
 - Request CAM confirmation of [FPC2 reverse contacts](https://www.jlc.com/portal/server_guide_43385.html), [PI layers](https://jlcpcb.com/help/article/fpc-stiffener-emi-guide) and finished thickness including coverlay steps. The 14 December 2026 reference geometry retains a 0.175 mm axial offset at all four [mating ends](production/FPC_registration.csv), leaving about 1.125 mm nominal insertion. Test the bottom-contact C5361242 sockets, lock travel, engagement and continuity through full motion on a first article.
-- Inspect mounting clearance, connector orientation and temperature rise under load. At 30 A split equally across 18 branches the estimated hot-copper drop is 50.7–51.2 mV at CN19, excluding MOSFET, joints, connectors and cables. This is not a continuous current rating.
-- Stock is not reserved. At the 16 December 2026 check, six sets needed 42 units of `C17702241` and 32 were available. Recheck before ordering.
+- Inspect mounting clearance, connector orientation and temperature rise under load. At 30 A split equally across 18 branches the estimated hot-copper drop is 51.4–52.9 mV at CN19, excluding MOSFET, joints, connectors and cables. This is not a continuous current rating.
+- Use the [updated power-board assembly notes](production/power%20board/装配核对.md) and matching fabrication files. The seven Murata KRM capacitors require 6.7 mm plus assembly clearance. Check polarity of the three 1,500 µF polymer capacitors (2,000 h at 105 °C) and pin 1 of the new SO-8FL MOSFET before assembly.
+- Do not substitute Hirose DF53-8S-0.6H (`C36131486`). At 2026-12-16 22:37 UTC+8, the minimum JLC stock across 63 part numbers was 635. This is not reserved inventory. Confirm `C125205` (temporaryNo) and `C132148` (zero pre-order quantity) with the assembler before ordering.
 
 ## License
 

@@ -16,7 +16,7 @@
 			)
 		)
 	)
-	(property "Value" "Conn_01x01_Pin"
+	(property "Value" "Mounting hole 2.5mm"
 		(at -8.1 7.025 0)
 		(unlocked yes)
 		(layer "F.Fab")
@@ -42,7 +42,7 @@
 			)
 		)
 	)
-	(property "Description" "Generic connector, single row, 01x01, script generated"
+	(property "Description" "Plated mounting hole; no component fitted"
 		(at 0 0 0)
 		(unlocked yes)
 		(layer "F.Fab")
@@ -162,6 +162,7 @@
 	(property ki_fp_filters "Connector*:*_1x??_*")
 	(sheetname "/")
 	(sheetfile "motor1.kicad_sch")
+	(attr exclude_from_pos_files exclude_from_bom)
 	(duplicate_pad_numbers_are_jumpers no)
 	(fp_circle
 		(center -0.2 0.38)

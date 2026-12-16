@@ -177,6 +177,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C5361242" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "c2522acd-2e60-59c7-aa5a-53558ac7f2d8") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC Part" "C5361242"
 			(at 0 0 225)
 			(layer "F.Fab")
@@ -587,6 +588,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C274872" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "0ee9ad56-1755-5334-ad68-0a7c70074b72") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC" "C274872"
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -863,6 +865,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C2833634" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "80ebe121-f439-52aa-9041-a95a329d5a31") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC" "C2833634"
 			(at 0 0 270)
 			(layer "F.Fab")
@@ -1171,6 +1174,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C434447" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "73a54f4f-a7e2-5b4f-b891-c36572b1535d") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC Part" "C434447"
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -1703,6 +1707,7 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C5361242" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "910823e2-2020-54cb-9919-422b7d2a7f3a") (effects (font (size 1 1) (thickness 0.15))))
 		(property "LCSC Part" "C5361242"
 			(at 0 0 180)
 			(layer "F.Fab")
@@ -2032,7 +2037,8 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC" "USER_STOCK"
+		(property "JLCPCB Part" "C962063" (at 0 0 0) (layer "B.Fab") (hide yes) (uuid "9bd23be5-06e5-5eab-af37-b11d4bb59769") (effects (font (size 1 1) (thickness 0.15))))
+		(property "LCSC" "C962063"
 			(at 0 0 270)
 			(layer "B.Fab")
 			(hide yes)
@@ -2058,7 +2064,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC Part" "USER_STOCK"
+		(property "LCSC Part" "C962063"
 			(at 0 0 270)
 			(layer "B.Fab")
 			(hide yes)
@@ -2071,7 +2077,7 @@
 				(justify mirror)
 			)
 		)
-		(property "SUPPLIERPART" "USER_STOCK"
+		(property "SUPPLIERPART" "C962063"
 			(at 0 0 270)
 			(layer "B.Fab")
 			(hide yes)
@@ -2084,7 +2090,7 @@
 				(justify mirror)
 			)
 		)
-		(property "SUPPLIER PART" "USER_STOCK"
+		(property "SUPPLIER PART" "C962063"
 			(at 0 0 270)
 			(layer "B.Fab")
 			(hide yes)

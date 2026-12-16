@@ -2245,7 +2245,7 @@
       )
       (embedded_fonts no)
     )
-    (symbol "MMHand_power:V9_Reverse_Q1"
+    (symbol "MMHand_power:NTMFS5C612NL_SO8FL"
       (pin_numbers
         (hide yes)
       )
@@ -2268,7 +2268,7 @@
           (justify left)
         )
       )
-      (property "Value" "NMOS"
+      (property "Value" "NTMFS5C612NL"
         (at 5.08 -1.27 0)
         (show_name no)
         (do_not_autoplace no)
@@ -2279,7 +2279,7 @@
           (justify left)
         )
       )
-      (property "Footprint" ""
+      (property "Footprint" "MMHand_local:SO-8FL_488AA_1_SSSGD"
         (at 5.08 2.54 0)
         (show_name no)
         (do_not_autoplace no)
@@ -2290,7 +2290,7 @@
           )
         )
       )
-      (property "Datasheet" "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#cha_MOSFETs"
+      (property "Datasheet" ""
         (at 0 -12.7 0)
         (show_name no)
         (do_not_autoplace no)
@@ -2301,7 +2301,7 @@
           )
         )
       )
-      (property "Description" "N-MOSFET transistor, drain/source/gate"
+      (property "Description" "60 V N-MOSFET; SO-8FL 488AA style 1; 1/2/3 source, 4 gate, 5 exposed drain; 1.5 mOhm max at 10 V"
         (at 0 0 0)
         (show_name no)
         (do_not_autoplace no)
@@ -2334,7 +2334,7 @@
           )
         )
       )
-      (property "Sim.Pins" "1=D 2=G 3=S"
+      (property "Sim.Pins" "5=D 4=G 3=S"
         (at 0 -15.24 0)
         (show_name no)
         (do_not_autoplace no)
@@ -2356,7 +2356,7 @@
           )
         )
       )
-      (symbol "V9_Reverse_Q1_0_1"
+      (symbol "NTMFS5C612NL_SO8FL_0_1"
         (polyline
           (pts
             (xy 0.254 1.905)
@@ -2543,7 +2543,7 @@
           )
         )
       )
-      (symbol "V9_Reverse_Q1_1_1"
+      (symbol "NTMFS5C612NL_SO8FL_1_1"
         (pin passive line
           (at 2.54 5.08 270)
           (length 2.54)
@@ -2554,7 +2554,7 @@
               )
             )
           )
-          (number "1"
+          (number "5"
             (effects
               (font
                 (size 1.27 1.27)
@@ -2572,7 +2572,7 @@
               )
             )
           )
-          (number "2"
+          (number "4"
             (effects
               (font
                 (size 1.27 1.27)
@@ -2591,6 +2591,42 @@
             )
           )
           (number "3"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at 2.54 -5.08 90)
+          (length 2.54) (hide yes)
+          (name "S"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at 2.54 -5.08 90)
+          (length 2.54) (hide yes)
+          (name "S"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "2"
             (effects
               (font
                 (size 1.27 1.27)
@@ -13501,6 +13537,7 @@
         (hide yes)
       )
     )
+    (property "JLCPCB Part" "C98732" (at 35.56 69.85 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "LCSC" "C98732"
       (at 0 -1.27 0)
       (effects
@@ -13618,6 +13655,8 @@
         )
       )
     )
+    (property "LCSC Part" "C2913282" (at 43.18 208.28 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "JLCPCB Part" "C2913282" (at 43.18 208.28 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "LCSC Part #" "C2913282"
       (at 0 21.59 0)
       (effects
@@ -13721,6 +13760,7 @@
         (hide yes)
       )
     )
+    (property "JLCPCB Part" "C160407" (at 91.44 208.28 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "LCSC" "C160407"
       (at 0 21.59 0)
       (effects
@@ -14277,6 +14317,7 @@
         (hide yes)
       )
     )
+    (property "JLCPCB Part" "C2941042" (at 66.04 80.01 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "LCSC" "C2941042"
       (at 3.81 30.48 0)
       (effects
@@ -14435,6 +14476,7 @@
         (hide yes)
       )
     )
+    (property "JLCPCB Part" "C22859" (at 85.09 80.01 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "LCSC" "C22859"
       (at 3.81 30.48 0)
       (effects
@@ -14593,6 +14635,7 @@
         (hide yes)
       )
     )
+    (property "JLCPCB Part" "C1591" (at 74.93 64.77 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "LCSC" "C1591"
       (at 3.81 30.48 0)
       (effects
@@ -14620,7 +14663,7 @@
         (hide yes)
       )
     )
-    (property "LCSC PART NAME" "C1591"
+    (property "LCSC PART NAME" "CL10B104KB8NNNC"
       (at 0 0 0)
       (effects
         (font
@@ -14629,7 +14672,7 @@
         (hide yes)
       )
     )
-    (property "JLCPCB PART CLASS" "C1591"
+    (property "JLCPCB PART CLASS" "Extended"
       (at 0 0 0)
       (effects
         (font
@@ -14803,7 +14846,7 @@
     )
   )
   (symbol
-    (lib_id "MMHand_power:V9_Reverse_Q1")
+    (lib_id "MMHand_power:NTMFS5C612NL_SO8FL")
     (at 92.71 57.15 270)
     (mirror x)
     (unit 1)
@@ -14824,7 +14867,7 @@
         )
       )
     )
-    (property "Value" "HSBA6074"
+    (property "Value" "NTMFS5C612NL"
       (at 92.71 50.8 90)
       (show_name no)
       (do_not_autoplace no)
@@ -14834,7 +14877,7 @@
         )
       )
     )
-    (property "Footprint" "MMHand_local:V9_DFN-8_L5.7-W5.1-P1.27-LS6.1-BL-2"
+    (property "Footprint" "MMHand_local:SO-8FL_488AA_1_SSSGD"
       (at 95.25 52.07 0)
       (hide yes)
       (show_name no)
@@ -14845,7 +14888,7 @@
         )
       )
     )
-    (property "Datasheet" "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#cha_MOSFETs"
+    (property "Datasheet" "https://www.onsemi.com/download/data-sheet/pdf/ntmfs5c612nl-d.pdf"
       (at 80.01 57.15 0)
       (hide yes)
       (show_name no)
@@ -14856,7 +14899,7 @@
         )
       )
     )
-    (property "Description" "JLC: C531197, N-MOSFET transistor, drain/source/gate"
+    (property "Description" "60 V N-MOSFET; SO-8FL 488AA style 1; 1/2/3 source, 4 gate, 5 exposed drain; 1.5 mOhm max at 10 V"
       (at 92.71 57.15 0)
       (hide yes)
       (show_name no)
@@ -14889,7 +14932,7 @@
         )
       )
     )
-    (property "Sim.Pins" "1=G 2=S 3=D"
+    (property "Sim.Pins" "5=D 4=G 3=S"
       (at 77.47 57.15 0)
       (hide yes)
       (show_name no)
@@ -14922,26 +14965,17 @@
         )
       )
     )
-    (property "DATASHEET" ""
-      (at 92.71 57.15 90)
-      (hide yes)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-        (font
-          (size 1.27 1.27)
-        )
-      )
-    )
     (pin "3"
       (uuid "97e05ba4-8e40-407f-93ea-8be614f76b65")
     )
-    (pin "2"
+    (pin "4"
       (uuid "21a670f4-79e9-45d0-af15-a43b2a79fe2c")
     )
-    (pin "1"
+    (pin "5"
       (uuid "cd817172-231f-4585-a86e-1f09041bd670")
     )
+    (pin "1" (uuid "0e04d9cc-c98d-5e97-aba9-e644af0aa882"))
+    (pin "2" (uuid "409fae7c-3dc3-50f2-8db4-c53c5dd6916c"))
     (instances
       (project "power_board"
         (path "/429145fc-c0ba-48ea-9170-418c09e4207c"
@@ -14950,7 +14984,7 @@
         )
       )
     )
-    (property "MPN" "HSBA6074"
+    (property "MPN" "NTMFS5C612NLT1G"
       (at 3.81 30.48 0)
       (effects
         (font
@@ -14959,7 +14993,8 @@
         (hide yes)
       )
     )
-    (property "LCSC" "C2903566"
+    (property "JLCPCB Part" "C348543" (at 92.71 57.15 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "LCSC" "C348543"
       (at 3.81 30.48 0)
       (effects
         (font
@@ -14968,7 +15003,7 @@
         (hide yes)
       )
     )
-    (property "Manufacturer" "HUASHUO"
+    (property "Manufacturer" "onsemi"
       (at 3.81 30.48 0)
       (effects
         (font
@@ -14977,7 +15012,7 @@
         (hide yes)
       )
     )
-    (property "LCSC Part" "C2903566"
+    (property "LCSC Part" "C348543"
       (at 0 0 0)
       (effects
         (font
@@ -14986,7 +15021,7 @@
         (hide yes)
       )
     )
-    (property "LCSC Part #" "C2903566"
+    (property "LCSC Part #" "C348543"
       (at 0 0 0)
       (effects
         (font
@@ -15119,6 +15154,7 @@
         (hide yes)
       )
     )
+    (property "JLCPCB Part" "C25803" (at 49.53 59.69 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "LCSC" "C25803"
       (at 3.81 30.48 0)
       (effects
@@ -18285,6 +18321,8 @@
         )
       )
     )
+    (property "LCSC Part" "C2913282" (at 43.18 245.11 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "JLCPCB Part" "C2913282" (at 43.18 245.11 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "LCSC Part #" "C2913282"
       (at 0 21.59 0)
       (effects
@@ -20598,6 +20636,9 @@
         (hide yes)
       )
     )
+    (property "LCSC Part #" "C2996487" (at 41.91 59.69 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "LCSC Part" "C2996487" (at 41.91 59.69 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "JLCPCB Part" "C2996487" (at 41.91 59.69 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "LCSC" "C2996487"
       (at 0 0 0)
       (effects
@@ -20731,7 +20772,7 @@
         (justify left bottom)
       )
     )
-    (property "Footprint" "Capacitor_THT:C_Radial_D12.5mm_H20.0mm_P5.00mm"
+    (property "Footprint" "MMHand_local:CP_Polymer_D10_H17_P5mm"
       (at 41.91 120.65 0)
       (hide yes)
       (show_name no)
@@ -20743,7 +20784,7 @@
         (hide yes)
       )
     )
-    (property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_Ymin-LKML2001V152MF_C442892.pdf"
+    (property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/8685f4e01f0a8e82f7069acefad17517.pdf?productCode=C49232905"
       (at 41.91 120.65 90)
       (hide yes)
       (show_name no)
@@ -20756,7 +20797,7 @@
         (hide yes)
       )
     )
-    (property "Description" "1500 uF, 35 V, radial electrolytic, D12.5 x 20 mm, 5 mm pitch"
+    (property "Description" "Polarized solid aluminum polymer, 1500 uF 35 V; D10 H17 mm, P5; pad 1 positive, pad 2 negative; 2000 h at 105 C"
       (at 41.91 120.65 0)
       (hide yes)
       (show_name no)
@@ -20782,7 +20823,7 @@
         )
       )
     )
-    (property "MPN" "LKML2001V152MF"
+    (property "MPN" "PA35V1500M10X17"
       (at -336.55 -88.9 0)
       (effects
         (font
@@ -20791,7 +20832,7 @@
         (hide yes)
       )
     )
-    (property "Manufacturer" "Ymin"
+    (property "Manufacturer" "JIERR"
       (at -336.55 -88.9 0)
       (effects
         (font
@@ -20800,7 +20841,10 @@
         (hide yes)
       )
     )
-    (property "LCSC" "C442892"
+    (property "LCSC Part #" "C49232905" (at 41.91 120.65 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "LCSC Part" "C49232905" (at 41.91 120.65 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "JLCPCB Part" "C49232905" (at 41.91 120.65 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "LCSC" "C49232905"
       (at -336.55 -88.9 0)
       (effects
         (font
@@ -20865,7 +20909,7 @@
         (justify left bottom)
       )
     )
-    (property "Footprint" "Capacitor_THT:C_Radial_D12.5mm_H20.0mm_P5.00mm"
+    (property "Footprint" "MMHand_local:CP_Polymer_D10_H17_P5mm"
       (at 76.2 120.65 0)
       (hide yes)
       (show_name no)
@@ -20877,7 +20921,7 @@
         (hide yes)
       )
     )
-    (property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_Ymin-LKML2001V152MF_C442892.pdf"
+    (property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/8685f4e01f0a8e82f7069acefad17517.pdf?productCode=C49232905"
       (at 76.2 120.65 90)
       (hide yes)
       (show_name no)
@@ -20890,7 +20934,7 @@
         (hide yes)
       )
     )
-    (property "Description" "1500 uF, 35 V, radial electrolytic, D12.5 x 20 mm, 5 mm pitch"
+    (property "Description" "Polarized solid aluminum polymer, 1500 uF 35 V; D10 H17 mm, P5; pad 1 positive, pad 2 negative; 2000 h at 105 C"
       (at 76.2 120.65 0)
       (hide yes)
       (show_name no)
@@ -20916,7 +20960,7 @@
         )
       )
     )
-    (property "MPN" "LKML2001V152MF"
+    (property "MPN" "PA35V1500M10X17"
       (at -330.2 -88.9 0)
       (effects
         (font
@@ -20925,7 +20969,7 @@
         (hide yes)
       )
     )
-    (property "Manufacturer" "Ymin"
+    (property "Manufacturer" "JIERR"
       (at -330.2 -88.9 0)
       (effects
         (font
@@ -20934,7 +20978,10 @@
         (hide yes)
       )
     )
-    (property "LCSC" "C442892"
+    (property "LCSC Part #" "C49232905" (at 76.2 120.65 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "LCSC Part" "C49232905" (at 76.2 120.65 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "JLCPCB Part" "C49232905" (at 76.2 120.65 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "LCSC" "C49232905"
       (at -330.2 -88.9 0)
       (effects
         (font
@@ -20999,7 +21046,7 @@
         (justify left bottom)
       )
     )
-    (property "Footprint" "Capacitor_THT:C_Radial_D12.5mm_H20.0mm_P5.00mm"
+    (property "Footprint" "MMHand_local:CP_Polymer_D10_H17_P5mm"
       (at 110.49 120.65 0)
       (hide yes)
       (show_name no)
@@ -21011,7 +21058,7 @@
         (hide yes)
       )
     )
-    (property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_Ymin-LKML2001V152MF_C442892.pdf"
+    (property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/8685f4e01f0a8e82f7069acefad17517.pdf?productCode=C49232905"
       (at 110.49 120.65 90)
       (hide yes)
       (show_name no)
@@ -21024,7 +21071,7 @@
         (hide yes)
       )
     )
-    (property "Description" "1500 uF, 35 V, radial electrolytic, D12.5 x 20 mm, 5 mm pitch"
+    (property "Description" "Polarized solid aluminum polymer, 1500 uF 35 V; D10 H17 mm, P5; pad 1 positive, pad 2 negative; 2000 h at 105 C"
       (at 110.49 120.65 0)
       (hide yes)
       (show_name no)
@@ -21050,7 +21097,7 @@
         )
       )
     )
-    (property "MPN" "LKML2001V152MF"
+    (property "MPN" "PA35V1500M10X17"
       (at -323.85 -88.9 0)
       (effects
         (font
@@ -21059,7 +21106,7 @@
         (hide yes)
       )
     )
-    (property "Manufacturer" "Ymin"
+    (property "Manufacturer" "JIERR"
       (at -323.85 -88.9 0)
       (effects
         (font
@@ -21068,7 +21115,10 @@
         (hide yes)
       )
     )
-    (property "LCSC" "C442892"
+    (property "LCSC Part #" "C49232905" (at 110.49 120.65 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "LCSC Part" "C49232905" (at 110.49 120.65 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "JLCPCB Part" "C49232905" (at 110.49 120.65 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "LCSC" "C49232905"
       (at -323.85 -88.9 0)
       (effects
         (font
@@ -21302,7 +21352,7 @@
         (justify left)
       )
     )
-    (property "Value" "47uF/35V"
+    (property "Value" "47uF/50V"
       (at 35.56 148.5899 0)
       (show_name no)
       (do_not_autoplace no)
@@ -21313,7 +21363,7 @@
         (justify left)
       )
     )
-    (property "Footprint" "Capacitor_SMD:C_2220_5750Metric"
+    (property "Footprint" "MMHand_local:C_Murata_KRM55W_6.1x5.3mm"
       (at 32.7152 151.13 0)
       (hide yes)
       (show_name no)
@@ -21325,7 +21375,7 @@
         (hide yes)
       )
     )
-    (property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2309121402_TDK-C5750X7R1V476MT000E_C17702241.pdf"
+    (property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/403d4f7025fefd5466b69d4a1bfcfc0a.pdf?productCode=C20044610"
       (at 31.75 147.32 0)
       (hide yes)
       (show_name no)
@@ -21337,7 +21387,7 @@
         (hide yes)
       )
     )
-    (property "Description" "47 uF, 35 V, X7R, 2220"
+    (property "Description" "47 uF 50 V X7R 20%, Murata KRM55W metal terminals, 6.1 x 5.3 x 6.4 mm; reflow only"
       (at 31.75 147.32 0)
       (hide yes)
       (show_name no)
@@ -21363,7 +21413,7 @@
         )
       )
     )
-    (property "MPN" "C5750X7R1V476MT000E"
+    (property "MPN" "KRM55WR71H476MH13L"
       (at -346.71 -91.44 0)
       (effects
         (font
@@ -21372,7 +21422,7 @@
         (hide yes)
       )
     )
-    (property "Manufacturer" "TDK"
+    (property "Manufacturer" "Murata"
       (at -346.71 -91.44 0)
       (effects
         (font
@@ -21381,7 +21431,10 @@
         (hide yes)
       )
     )
-    (property "LCSC" "C17702241"
+    (property "LCSC Part #" "C20044610" (at 31.75 147.32 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "LCSC Part" "C20044610" (at 31.75 147.32 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "JLCPCB Part" "C20044610" (at 31.75 147.32 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "LCSC" "C20044610"
       (at -346.71 -91.44 0)
       (effects
         (font
@@ -21436,7 +21489,7 @@
         (justify left)
       )
     )
-    (property "Value" "47uF/35V"
+    (property "Value" "47uF/50V"
       (at 52.07 148.5899 0)
       (show_name no)
       (do_not_autoplace no)
@@ -21447,7 +21500,7 @@
         (justify left)
       )
     )
-    (property "Footprint" "Capacitor_SMD:C_2220_5750Metric"
+    (property "Footprint" "MMHand_local:C_Murata_KRM55W_6.1x5.3mm"
       (at 49.2252 151.13 0)
       (hide yes)
       (show_name no)
@@ -21459,7 +21512,7 @@
         (hide yes)
       )
     )
-    (property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2309121402_TDK-C5750X7R1V476MT000E_C17702241.pdf"
+    (property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/403d4f7025fefd5466b69d4a1bfcfc0a.pdf?productCode=C20044610"
       (at 48.26 147.32 0)
       (hide yes)
       (show_name no)
@@ -21471,7 +21524,7 @@
         (hide yes)
       )
     )
-    (property "Description" "47 uF, 35 V, X7R, 2220"
+    (property "Description" "47 uF 50 V X7R 20%, Murata KRM55W metal terminals, 6.1 x 5.3 x 6.4 mm; reflow only"
       (at 48.26 147.32 0)
       (hide yes)
       (show_name no)
@@ -21497,7 +21550,7 @@
         )
       )
     )
-    (property "MPN" "C5750X7R1V476MT000E"
+    (property "MPN" "KRM55WR71H476MH13L"
       (at -358.14 -91.44 0)
       (effects
         (font
@@ -21506,7 +21559,7 @@
         (hide yes)
       )
     )
-    (property "Manufacturer" "TDK"
+    (property "Manufacturer" "Murata"
       (at -358.14 -91.44 0)
       (effects
         (font
@@ -21515,7 +21568,10 @@
         (hide yes)
       )
     )
-    (property "LCSC" "C17702241"
+    (property "LCSC Part #" "C20044610" (at 48.26 147.32 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "LCSC Part" "C20044610" (at 48.26 147.32 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "JLCPCB Part" "C20044610" (at 48.26 147.32 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "LCSC" "C20044610"
       (at -358.14 -91.44 0)
       (effects
         (font
@@ -21570,7 +21626,7 @@
         (justify left)
       )
     )
-    (property "Value" "47uF/35V"
+    (property "Value" "47uF/50V"
       (at 68.58 148.5899 0)
       (show_name no)
       (do_not_autoplace no)
@@ -21581,7 +21637,7 @@
         (justify left)
       )
     )
-    (property "Footprint" "Capacitor_SMD:C_2220_5750Metric"
+    (property "Footprint" "MMHand_local:C_Murata_KRM55W_6.1x5.3mm"
       (at 65.7352 151.13 0)
       (hide yes)
       (show_name no)
@@ -21593,7 +21649,7 @@
         (hide yes)
       )
     )
-    (property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2309121402_TDK-C5750X7R1V476MT000E_C17702241.pdf"
+    (property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/403d4f7025fefd5466b69d4a1bfcfc0a.pdf?productCode=C20044610"
       (at 64.77 147.32 0)
       (hide yes)
       (show_name no)
@@ -21605,7 +21661,7 @@
         (hide yes)
       )
     )
-    (property "Description" "47 uF, 35 V, X7R, 2220"
+    (property "Description" "47 uF 50 V X7R 20%, Murata KRM55W metal terminals, 6.1 x 5.3 x 6.4 mm; reflow only"
       (at 64.77 147.32 0)
       (hide yes)
       (show_name no)
@@ -21631,7 +21687,7 @@
         )
       )
     )
-    (property "MPN" "C5750X7R1V476MT000E"
+    (property "MPN" "KRM55WR71H476MH13L"
       (at -369.57 -91.44 0)
       (effects
         (font
@@ -21640,7 +21696,7 @@
         (hide yes)
       )
     )
-    (property "Manufacturer" "TDK"
+    (property "Manufacturer" "Murata"
       (at -369.57 -91.44 0)
       (effects
         (font
@@ -21649,7 +21705,10 @@
         (hide yes)
       )
     )
-    (property "LCSC" "C17702241"
+    (property "LCSC Part #" "C20044610" (at 64.77 147.32 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "LCSC Part" "C20044610" (at 64.77 147.32 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "JLCPCB Part" "C20044610" (at 64.77 147.32 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "LCSC" "C20044610"
       (at -369.57 -91.44 0)
       (effects
         (font
@@ -21704,7 +21763,7 @@
         (justify left)
       )
     )
-    (property "Value" "47uF/35V"
+    (property "Value" "47uF/50V"
       (at 85.09 148.5899 0)
       (show_name no)
       (do_not_autoplace no)
@@ -21715,7 +21774,7 @@
         (justify left)
       )
     )
-    (property "Footprint" "Capacitor_SMD:C_2220_5750Metric"
+    (property "Footprint" "MMHand_local:C_Murata_KRM55W_6.1x5.3mm"
       (at 82.2452 151.13 0)
       (hide yes)
       (show_name no)
@@ -21727,7 +21786,7 @@
         (hide yes)
       )
     )
-    (property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2309121402_TDK-C5750X7R1V476MT000E_C17702241.pdf"
+    (property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/403d4f7025fefd5466b69d4a1bfcfc0a.pdf?productCode=C20044610"
       (at 81.28 147.32 0)
       (hide yes)
       (show_name no)
@@ -21739,7 +21798,7 @@
         (hide yes)
       )
     )
-    (property "Description" "47 uF, 35 V, X7R, 2220"
+    (property "Description" "47 uF 50 V X7R 20%, Murata KRM55W metal terminals, 6.1 x 5.3 x 6.4 mm; reflow only"
       (at 81.28 147.32 0)
       (hide yes)
       (show_name no)
@@ -21765,7 +21824,7 @@
         )
       )
     )
-    (property "MPN" "C5750X7R1V476MT000E"
+    (property "MPN" "KRM55WR71H476MH13L"
       (at -381.0 -91.44 0)
       (effects
         (font
@@ -21774,7 +21833,7 @@
         (hide yes)
       )
     )
-    (property "Manufacturer" "TDK"
+    (property "Manufacturer" "Murata"
       (at -381.0 -91.44 0)
       (effects
         (font
@@ -21783,7 +21842,10 @@
         (hide yes)
       )
     )
-    (property "LCSC" "C17702241"
+    (property "LCSC Part #" "C20044610" (at 81.28 147.32 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "LCSC Part" "C20044610" (at 81.28 147.32 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "JLCPCB Part" "C20044610" (at 81.28 147.32 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "LCSC" "C20044610"
       (at -381.0 -91.44 0)
       (effects
         (font
@@ -21837,7 +21899,7 @@
         (justify left)
       )
     )
-    (property "Value" "47uF/35V"
+    (property "Value" "47uF/50V"
       (at 101.6 148.5899 0)
       (show_name no)
       (do_not_autoplace no)
@@ -21848,7 +21910,7 @@
         (justify left)
       )
     )
-    (property "Footprint" "Capacitor_SMD:C_2220_5750Metric"
+    (property "Footprint" "MMHand_local:C_Murata_KRM55W_6.1x5.3mm"
       (at 98.7552 151.13 0)
       (hide yes)
       (show_name no)
@@ -21860,7 +21922,7 @@
         (hide yes)
       )
     )
-    (property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2309121402_TDK-C5750X7R1V476MT000E_C17702241.pdf"
+    (property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/403d4f7025fefd5466b69d4a1bfcfc0a.pdf?productCode=C20044610"
       (at 97.79 147.32 0)
       (hide yes)
       (show_name no)
@@ -21872,7 +21934,7 @@
         (hide yes)
       )
     )
-    (property "Description" "47 uF, 35 V, X7R, 2220"
+    (property "Description" "47 uF 50 V X7R 20%, Murata KRM55W metal terminals, 6.1 x 5.3 x 6.4 mm; reflow only"
       (at 97.79 147.32 0)
       (hide yes)
       (show_name no)
@@ -21898,7 +21960,7 @@
         )
       )
     )
-    (property "MPN" "C5750X7R1V476MT000E"
+    (property "MPN" "KRM55WR71H476MH13L"
       (at -392.43 -91.44 0)
       (effects
         (font
@@ -21907,7 +21969,7 @@
         (hide yes)
       )
     )
-    (property "Manufacturer" "TDK"
+    (property "Manufacturer" "Murata"
       (at -392.43 -91.44 0)
       (effects
         (font
@@ -21916,7 +21978,10 @@
         (hide yes)
       )
     )
-    (property "LCSC" "C17702241"
+    (property "LCSC Part #" "C20044610" (at 97.79 147.32 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "LCSC Part" "C20044610" (at 97.79 147.32 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "JLCPCB Part" "C20044610" (at 97.79 147.32 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "LCSC" "C20044610"
       (at -392.43 -91.44 0)
       (effects
         (font
@@ -21971,7 +22036,7 @@
         (justify left)
       )
     )
-    (property "Value" "47uF/35V"
+    (property "Value" "47uF/50V"
       (at 118.11 148.5899 0)
       (show_name no)
       (do_not_autoplace no)
@@ -21982,7 +22047,7 @@
         (justify left)
       )
     )
-    (property "Footprint" "Capacitor_SMD:C_2220_5750Metric"
+    (property "Footprint" "MMHand_local:C_Murata_KRM55W_6.1x5.3mm"
       (at 115.2652 151.13 0)
       (hide yes)
       (show_name no)
@@ -21994,7 +22059,7 @@
         (hide yes)
       )
     )
-    (property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2309121402_TDK-C5750X7R1V476MT000E_C17702241.pdf"
+    (property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/403d4f7025fefd5466b69d4a1bfcfc0a.pdf?productCode=C20044610"
       (at 114.3 147.32 0)
       (hide yes)
       (show_name no)
@@ -22006,7 +22071,7 @@
         (hide yes)
       )
     )
-    (property "Description" "47 uF, 35 V, X7R, 2220"
+    (property "Description" "47 uF 50 V X7R 20%, Murata KRM55W metal terminals, 6.1 x 5.3 x 6.4 mm; reflow only"
       (at 114.3 147.32 0)
       (hide yes)
       (show_name no)
@@ -22032,7 +22097,7 @@
         )
       )
     )
-    (property "MPN" "C5750X7R1V476MT000E"
+    (property "MPN" "KRM55WR71H476MH13L"
       (at -403.86 -91.44 0)
       (effects
         (font
@@ -22041,7 +22106,7 @@
         (hide yes)
       )
     )
-    (property "Manufacturer" "TDK"
+    (property "Manufacturer" "Murata"
       (at -403.86 -91.44 0)
       (effects
         (font
@@ -22050,7 +22115,10 @@
         (hide yes)
       )
     )
-    (property "LCSC" "C17702241"
+    (property "LCSC Part #" "C20044610" (at 114.3 147.32 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "LCSC Part" "C20044610" (at 114.3 147.32 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "JLCPCB Part" "C20044610" (at 114.3 147.32 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "LCSC" "C20044610"
       (at -403.86 -91.44 0)
       (effects
         (font
@@ -22104,7 +22172,7 @@
         (justify left)
       )
     )
-    (property "Value" "47uF/35V"
+    (property "Value" "47uF/50V"
       (at 134.62 148.5899 0)
       (show_name no)
       (do_not_autoplace no)
@@ -22115,7 +22183,7 @@
         (justify left)
       )
     )
-    (property "Footprint" "Capacitor_SMD:C_2220_5750Metric"
+    (property "Footprint" "MMHand_local:C_Murata_KRM55W_6.1x5.3mm"
       (at 131.7752 151.13 0)
       (hide yes)
       (show_name no)
@@ -22127,7 +22195,7 @@
         (hide yes)
       )
     )
-    (property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2309121402_TDK-C5750X7R1V476MT000E_C17702241.pdf"
+    (property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/403d4f7025fefd5466b69d4a1bfcfc0a.pdf?productCode=C20044610"
       (at 130.81 147.32 0)
       (hide yes)
       (show_name no)
@@ -22139,7 +22207,7 @@
         (hide yes)
       )
     )
-    (property "Description" "47 uF, 35 V, X7R, 2220"
+    (property "Description" "47 uF 50 V X7R 20%, Murata KRM55W metal terminals, 6.1 x 5.3 x 6.4 mm; reflow only"
       (at 130.81 147.32 0)
       (hide yes)
       (show_name no)
@@ -22165,7 +22233,7 @@
         )
       )
     )
-    (property "MPN" "C5750X7R1V476MT000E"
+    (property "MPN" "KRM55WR71H476MH13L"
       (at -415.29 -91.44 0)
       (effects
         (font
@@ -22174,7 +22242,7 @@
         (hide yes)
       )
     )
-    (property "Manufacturer" "TDK"
+    (property "Manufacturer" "Murata"
       (at -415.29 -91.44 0)
       (effects
         (font
@@ -22183,7 +22251,10 @@
         (hide yes)
       )
     )
-    (property "LCSC" "C17702241"
+    (property "LCSC Part #" "C20044610" (at 130.81 147.32 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "LCSC Part" "C20044610" (at 130.81 147.32 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "JLCPCB Part" "C20044610" (at 130.81 147.32 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "LCSC" "C20044610"
       (at -415.29 -91.44 0)
       (effects
         (font
@@ -22614,6 +22685,7 @@
         )
       )
     )
+    (property "JLCPCB Part" "C1591" (at 31.75 172.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "LCSC" "C1591"
       (at -109.22 96.52 0)
       (effects
@@ -22819,6 +22891,7 @@
         )
       )
     )
+    (property "JLCPCB Part" "C1591" (at 45.72 172.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "LCSC" "C1591"
       (at -96.52 66.04 0)
       (effects
@@ -23025,6 +23098,7 @@
         )
       )
     )
+    (property "JLCPCB Part" "C1591" (at 59.69 172.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "LCSC" "C1591"
       (at -82.55 33.02 0)
       (effects
@@ -23231,6 +23305,7 @@
         )
       )
     )
+    (property "JLCPCB Part" "C1591" (at 73.66 172.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "LCSC" "C1591"
       (at -92.71 96.52 0)
       (effects
@@ -23437,6 +23512,7 @@
         )
       )
     )
+    (property "JLCPCB Part" "C1591" (at 87.63 172.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "LCSC" "C1591"
       (at -80.01 66.04 0)
       (effects
@@ -23643,6 +23719,7 @@
         )
       )
     )
+    (property "JLCPCB Part" "C1591" (at 101.6 172.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "LCSC" "C1591"
       (at -77.47 33.02 0)
       (effects
@@ -23848,6 +23925,7 @@
         )
       )
     )
+    (property "JLCPCB Part" "C1591" (at 115.57 172.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "LCSC" "C1591"
       (at -90.17 33.02 0)
       (effects
@@ -24054,6 +24132,7 @@
         )
       )
     )
+    (property "JLCPCB Part" "C1591" (at 129.54 172.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "LCSC" "C1591"
       (at -101.6 33.02 0)
       (effects

@@ -5340,7 +5340,7 @@
     )
     (embedded_fonts no)
   )
-  (symbol "V9_Reverse_Q1"
+  (symbol "NTMFS5C612NL_SO8FL"
     (pin_numbers
       (hide yes)
     )
@@ -5363,7 +5363,7 @@
         (justify left)
       )
     )
-    (property "Value" "NMOS"
+    (property "Value" "NTMFS5C612NL"
       (at 5.08 -1.27 0)
       (show_name no)
       (do_not_autoplace no)
@@ -5374,7 +5374,7 @@
         (justify left)
       )
     )
-    (property "Footprint" ""
+    (property "Footprint" "MMHand_local:SO-8FL_488AA_1_SSSGD"
       (at 5.08 2.54 0)
       (show_name no)
       (do_not_autoplace no)
@@ -5385,7 +5385,7 @@
         )
       )
     )
-    (property "Datasheet" "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#cha_MOSFETs"
+    (property "Datasheet" ""
       (at 0 -12.7 0)
       (show_name no)
       (do_not_autoplace no)
@@ -5396,7 +5396,7 @@
         )
       )
     )
-    (property "Description" "N-MOSFET transistor, drain/source/gate"
+    (property "Description" "60 V N-MOSFET; SO-8FL 488AA style 1; 1/2/3 source, 4 gate, 5 exposed drain; 1.5 mOhm max at 10 V"
       (at 0 0 0)
       (show_name no)
       (do_not_autoplace no)
@@ -5429,7 +5429,7 @@
         )
       )
     )
-    (property "Sim.Pins" "1=D 2=G 3=S"
+    (property "Sim.Pins" "5=D 4=G 3=S"
       (at 0 -15.24 0)
       (show_name no)
       (do_not_autoplace no)
@@ -5451,7 +5451,7 @@
         )
       )
     )
-    (symbol "V9_Reverse_Q1_0_1"
+    (symbol "NTMFS5C612NL_SO8FL_0_1"
       (polyline
         (pts
           (xy 0.254 1.905)
@@ -5638,7 +5638,7 @@
         )
       )
     )
-    (symbol "V9_Reverse_Q1_1_1"
+    (symbol "NTMFS5C612NL_SO8FL_1_1"
       (pin passive line
         (at 2.54 5.08 270)
         (length 2.54)
@@ -5649,7 +5649,7 @@
             )
           )
         )
-        (number "1"
+        (number "5"
           (effects
             (font
               (size 1.27 1.27)
@@ -5667,7 +5667,7 @@
             )
           )
         )
-        (number "2"
+        (number "4"
           (effects
             (font
               (size 1.27 1.27)
@@ -5686,6 +5686,42 @@
           )
         )
         (number "3"
+          (effects
+            (font
+              (size 1.27 1.27)
+            )
+          )
+        )
+      )
+      (pin passive line
+        (at 2.54 -5.08 90)
+        (length 2.54) (hide yes)
+        (name "S"
+          (effects
+            (font
+              (size 1.27 1.27)
+            )
+          )
+        )
+        (number "1"
+          (effects
+            (font
+              (size 1.27 1.27)
+            )
+          )
+        )
+      )
+      (pin passive line
+        (at 2.54 -5.08 90)
+        (length 2.54) (hide yes)
+        (name "S"
+          (effects
+            (font
+              (size 1.27 1.27)
+            )
+          )
+        )
+        (number "2"
           (effects
             (font
               (size 1.27 1.27)
