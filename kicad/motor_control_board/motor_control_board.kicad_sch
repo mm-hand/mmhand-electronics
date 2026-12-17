@@ -40598,7 +40598,7 @@
         )
       )
     )
-    (property "Datasheet" ""
+    (property "Datasheet" "https://product.samsungsem.com/mlcc/CL31B475KAHNNN.do"
       (at 189.23 59.69 0)
       (hide yes)
       (show_name no)
@@ -40609,7 +40609,7 @@
         )
       )
     )
-    (property "Description" ""
+    (property "Description" "4.7uF ±10% 25V X7R 1206 (3216 metric) MLCC; body thickness 1.60 ±0.20 mm"
       (at 189.23 59.69 0)
       (hide yes)
       (show_name no)
@@ -40620,7 +40620,7 @@
         )
       )
     )
-    (property "ALTIUM_VALUE" "FCC1206B475K500HT"
+    (property "ALTIUM_VALUE" "CL31B475KAHNNNE"
       (at 189.23 59.69 0)
       (hide yes)
       (show_name no)
@@ -40740,7 +40740,7 @@
         (justify right top)
       )
     )
-    (property "MODELID" "e4be705b945545a48e666415e3682bd8"
+    (property "MODELID" ""
       (at 189.23 59.69 90)
       (hide yes)
       (show_name no)
@@ -40752,7 +40752,7 @@
         (justify right top)
       )
     )
-    (property "MODELNAME" "C1206_L3.2-W1.6-H1.3"
+    (property "MODELNAME" "C1206_L3.2-W1.6-H1.6"
       (at 189.23 59.69 90)
       (hide yes)
       (show_name no)
@@ -40853,7 +40853,7 @@
         )
       )
     )
-    (property "LCSC" "C132148"
+    (property "LCSC" "C1872"
       (at 0 0 0)
       (hide yes)
       (show_name no)
@@ -40864,7 +40864,7 @@
         )
       )
     )
-    (property "MPN" "1206B475K250NT"
+    (property "MPN" "CL31B475KAHNNNE"
       (at 0 0 0)
       (hide yes)
       (show_name no)
@@ -40875,7 +40875,7 @@
         )
       )
     )
-    (property "Manufacturer" "FH(风华)"
+    (property "Manufacturer" "Samsung Electro-Mechanics"
       (at 0 0 0)
       (hide yes)
       (show_name no)
@@ -40886,7 +40886,7 @@
         )
       )
     )
-    (property "LCSC Part" "C132148"
+    (property "LCSC Part" "C1872"
       (at 0 0 0)
       (hide yes)
       (show_name no)
@@ -40897,7 +40897,7 @@
         )
       )
     )
-    (property "JLCPCB Part" "C132148"
+    (property "JLCPCB Part" "C1872"
       (at 0 0 0)
       (hide yes)
       (show_name no)
@@ -40922,7 +40922,7 @@
         )
       )
     )
-    (property "LCSC Part #" "C132148"
+    (property "LCSC Part #" "C1872"
       (at 0 0 0)
       (effects
         (font

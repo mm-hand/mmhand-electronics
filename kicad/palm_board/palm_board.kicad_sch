@@ -31584,7 +31584,7 @@
         )
       )
     )
-    (property "Datasheet" ""
+    (property "Datasheet" "https://product.samsungsem.com/mlcc/CL10B104KB8NNN.do"
       (at 109.22 210.82 0)
       (hide yes)
       (show_name no)
@@ -31595,7 +31595,7 @@
         )
       )
     )
-    (property "Description" "耐压50V"
+    (property "Description" "100nF ±10% 50V X7R 0603 (1608 metric) MLCC; body thickness 0.80 ±0.10 mm"
       (at 109.22 210.82 0)
       (hide yes)
       (show_name no)
@@ -31683,7 +31683,7 @@
         )
       )
     )
-    (property "LCSC Part Name" "CT41G-0603-2X1-50V-0.1uF-K(N)"
+    (property "LCSC Part Name" "CL10B104KB8NNNC"
       (at 109.22 210.82 90)
       (hide yes)
       (show_name no)
@@ -31694,7 +31694,7 @@
         )
       )
     )
-    (property "MANUFACTURER PART" ""
+    (property "MANUFACTURER PART" "CL10B104KB8NNNC"
       (at 109.22 210.82 90)
       (hide yes)
       (show_name no)
@@ -31705,7 +31705,7 @@
         )
       )
     )
-    (property "Manufacturer" ""
+    (property "Manufacturer" "Samsung Electro-Mechanics"
       (at 109.22 210.82 90)
       (hide yes)
       (show_name no)
@@ -31716,7 +31716,7 @@
         )
       )
     )
-    (property "Manufacturer Part" ""
+    (property "Manufacturer Part" "CL10B104KB8NNNC"
       (at 109.22 210.82 90)
       (hide yes)
       (show_name no)
@@ -31815,7 +31815,7 @@
         )
       )
     )
-    (property "SUPPLIER PART" "C125205"
+    (property "SUPPLIER PART" "C1591"
       (at 109.22 210.82 90)
       (hide yes)
       (show_name no)
@@ -31848,7 +31848,7 @@
         )
       )
     )
-    (property "Supplier" ""
+    (property "Supplier" "LCSC"
       (at 109.22 210.82 90)
       (hide yes)
       (show_name no)
@@ -31859,7 +31859,7 @@
         )
       )
     )
-    (property "Supplier Part" "C125205"
+    (property "Supplier Part" "C1591"
       (at 109.22 210.82 90)
       (hide yes)
       (show_name no)
@@ -31909,9 +31909,9 @@
     (pin "2"
       (uuid "bea9b828-205a-43e8-8a5f-b4463fdfcd69")
     )
-    (property "JLCPCB Part" "C125205" (at 109.22 210.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (property "MPN" "CT41G-0603-2X1-50V-0.1uF-K(N)" (at 109.22 210.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (property "LCSC" "C125205"
+    (property "JLCPCB Part" "C1591" (at 109.22 210.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "MPN" "CL10B104KB8NNNC" (at 109.22 210.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "LCSC" "C1591"
       (at 0 0 0)
       (effects
         (font
@@ -31920,7 +31920,7 @@
         (hide yes)
       )
     )
-    (property "LCSC Part" "C125205"
+    (property "LCSC Part" "C1591"
       (at 0 0 0)
       (effects
         (font
@@ -31937,7 +31937,7 @@
         )
       )
     )
-    (property "LCSC Part #" "C125205"
+    (property "LCSC Part #" "C1591"
       (at 0 0 0)
       (effects
         (font
@@ -34736,7 +34736,7 @@
         )
       )
     )
-    (property "Datasheet" ""
+    (property "Datasheet" "https://product.samsungsem.com/mlcc/CL10B104KB8NNN.do"
       (at 67.31 236.22 0)
       (hide yes)
       (show_name no)
@@ -34747,7 +34747,7 @@
         )
       )
     )
-    (property "Description" "耐压50V"
+    (property "Description" "100nF ±10% 50V X7R 0603 (1608 metric) MLCC; body thickness 0.80 ±0.10 mm"
       (at 67.31 236.22 0)
       (hide yes)
       (show_name no)
@@ -34835,7 +34835,7 @@
         )
       )
     )
-    (property "LCSC Part Name" "CT41G-0603-2X1-50V-0.1uF-K(N)"
+    (property "LCSC Part Name" "CL10B104KB8NNNC"
       (at 67.31 236.22 0)
       (hide yes)
       (show_name no)
@@ -34846,7 +34846,7 @@
         )
       )
     )
-    (property "MANUFACTURER PART" ""
+    (property "MANUFACTURER PART" "CL10B104KB8NNNC"
       (at 67.31 236.22 0)
       (hide yes)
       (show_name no)
@@ -34857,7 +34857,7 @@
         )
       )
     )
-    (property "Manufacturer" ""
+    (property "Manufacturer" "Samsung Electro-Mechanics"
       (at 67.31 236.22 0)
       (hide yes)
       (show_name no)
@@ -34868,7 +34868,7 @@
         )
       )
     )
-    (property "Manufacturer Part" ""
+    (property "Manufacturer Part" "CL10B104KB8NNNC"
       (at 67.31 236.22 0)
       (hide yes)
       (show_name no)
@@ -34967,7 +34967,7 @@
         )
       )
     )
-    (property "SUPPLIER PART" "C125205"
+    (property "SUPPLIER PART" "C1591"
       (at 67.31 236.22 0)
       (hide yes)
       (show_name no)
@@ -35000,7 +35000,7 @@
         )
       )
     )
-    (property "Supplier" ""
+    (property "Supplier" "LCSC"
       (at 67.31 236.22 0)
       (hide yes)
       (show_name no)
@@ -35011,7 +35011,7 @@
         )
       )
     )
-    (property "Supplier Part" "C125205"
+    (property "Supplier Part" "C1591"
       (at 67.31 236.22 0)
       (hide yes)
       (show_name no)
@@ -35061,9 +35061,9 @@
     (pin "2"
       (uuid "20bfc131-4294-4561-8c0b-3fd2ffe566b8")
     )
-    (property "JLCPCB Part" "C125205" (at 67.31 236.22 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (property "MPN" "CT41G-0603-2X1-50V-0.1uF-K(N)" (at 67.31 236.22 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (property "LCSC" "C125205"
+    (property "JLCPCB Part" "C1591" (at 67.31 236.22 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "MPN" "CL10B104KB8NNNC" (at 67.31 236.22 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "LCSC" "C1591"
       (at 0 0 0)
       (effects
         (font
@@ -35072,7 +35072,7 @@
         (hide yes)
       )
     )
-    (property "LCSC Part" "C125205"
+    (property "LCSC Part" "C1591"
       (at 0 0 0)
       (effects
         (font
@@ -35089,7 +35089,7 @@
         )
       )
     )
-    (property "LCSC Part #" "C125205"
+    (property "LCSC Part #" "C1591"
       (at 0 0 0)
       (effects
         (font
@@ -36483,7 +36483,7 @@
         )
       )
     )
-    (property "Datasheet" ""
+    (property "Datasheet" "https://product.samsungsem.com/mlcc/CL10B104KB8NNN.do"
       (at 166.37 236.22 0)
       (hide yes)
       (show_name no)
@@ -36494,7 +36494,7 @@
         )
       )
     )
-    (property "Description" "耐压25V"
+    (property "Description" "100nF ±10% 50V X7R 0603 (1608 metric) MLCC; body thickness 0.80 ±0.10 mm"
       (at 166.37 236.22 0)
       (hide yes)
       (show_name no)
@@ -36582,7 +36582,7 @@
         )
       )
     )
-    (property "LCSC Part Name" "CT41G-0603-2X1-50V-0.1uF-K(N)"
+    (property "LCSC Part Name" "CL10B104KB8NNNC"
       (at 166.37 236.22 0)
       (hide yes)
       (show_name no)
@@ -36593,7 +36593,7 @@
         )
       )
     )
-    (property "MANUFACTURER PART" ""
+    (property "MANUFACTURER PART" "CL10B104KB8NNNC"
       (at 166.37 236.22 0)
       (hide yes)
       (show_name no)
@@ -36604,7 +36604,7 @@
         )
       )
     )
-    (property "Manufacturer" ""
+    (property "Manufacturer" "Samsung Electro-Mechanics"
       (at 166.37 236.22 0)
       (hide yes)
       (show_name no)
@@ -36615,7 +36615,7 @@
         )
       )
     )
-    (property "Manufacturer Part" ""
+    (property "Manufacturer Part" "CL10B104KB8NNNC"
       (at 166.37 236.22 0)
       (hide yes)
       (show_name no)
@@ -36714,7 +36714,7 @@
         )
       )
     )
-    (property "SUPPLIER PART" "C125205"
+    (property "SUPPLIER PART" "C1591"
       (at 166.37 236.22 0)
       (hide yes)
       (show_name no)
@@ -36747,7 +36747,7 @@
         )
       )
     )
-    (property "Supplier" ""
+    (property "Supplier" "LCSC"
       (at 166.37 236.22 0)
       (hide yes)
       (show_name no)
@@ -36758,7 +36758,7 @@
         )
       )
     )
-    (property "Supplier Part" "C125205"
+    (property "Supplier Part" "C1591"
       (at 166.37 236.22 0)
       (hide yes)
       (show_name no)
@@ -36808,9 +36808,9 @@
     (pin "2"
       (uuid "a3e6308d-68a4-48d4-bf7d-28dc3052cbbd")
     )
-    (property "JLCPCB Part" "C125205" (at 166.37 236.22 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (property "MPN" "CT41G-0603-2X1-50V-0.1uF-K(N)" (at 166.37 236.22 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (property "LCSC" "C125205"
+    (property "JLCPCB Part" "C1591" (at 166.37 236.22 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "MPN" "CL10B104KB8NNNC" (at 166.37 236.22 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "LCSC" "C1591"
       (at 0 0 0)
       (effects
         (font
@@ -36819,7 +36819,7 @@
         (hide yes)
       )
     )
-    (property "LCSC Part" "C125205"
+    (property "LCSC Part" "C1591"
       (at 0 0 0)
       (effects
         (font
@@ -36836,7 +36836,7 @@
         )
       )
     )
-    (property "LCSC Part #" "C125205"
+    (property "LCSC Part #" "C1591"
       (at 0 0 0)
       (effects
         (font

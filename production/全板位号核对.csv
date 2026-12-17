@@ -184,12 +184,12 @@ encoder1_2_3,U1604,bottom,rear,AS5047P-ATSM,C962063,AS5047P-ATSM
 palm_motor_power,C1002,top,smt,100nF,C1591,CL10B104KB8NNNC
 palm_motor_power,C1010,top,smt,10uF,C440198,GRM21BR61H106KE43L
 palm_motor_power,C1011,top,smt,10uF,C440198,GRM21BR61H106KE43L
-palm_motor_power,C1012,top,smt,0.1uF,C125205,CT41G-0603-2X1-50V-0.1uF-K(N)
-palm_motor_power,C1013,top,smt,0.1uF,C125205,CT41G-0603-2X1-50V-0.1uF-K(N)
+palm_motor_power,C1012,top,smt,0.1uF,C1591,CL10B104KB8NNNC
+palm_motor_power,C1013,top,smt,0.1uF,C1591,CL10B104KB8NNNC
 palm_motor_power,C1014,top,smt,22nF,C21122,CL10B223KB8NNNC
 palm_motor_power,C1019,top,smt,47uF,C90142,TMK325ABJ476MM-P
 palm_motor_power,C1020,top,smt,47uF,C90142,TMK325ABJ476MM-P
-palm_motor_power,C1021,top,smt,0.1uF,C125205,CT41G-0603-2X1-50V-0.1uF-K(N)
+palm_motor_power,C1021,top,smt,0.1uF,C1591,CL10B104KB8NNNC
 palm_motor_power,C1030,top,smt,100nF,C2833634,TCC0201X5R104K6R3ZT
 palm_motor_power,C1031,top,smt,100nF,C2833634,TCC0201X5R104K6R3ZT
 palm_motor_power,C2002,top,smt,104,C1591,CL10B104KB8NNNC
@@ -203,7 +203,7 @@ palm_motor_power,C2009,top,smt,4.7uF,C1779,CL21A475KAQNNNE
 palm_motor_power,C2010,top,smt,0.1uF,C1591,CL10B104KB8NNNC
 palm_motor_power,C2011,top,smt,22nF,C21122,CL10B223KB8NNNC
 palm_motor_power,C2012,top,smt,10uF,C440198,GRM21BR61H106KE43L
-palm_motor_power,C2013,top,smt,4.7uf,C132148,1206B475K250NT
+palm_motor_power,C2013,top,smt,4.7uf,C1872,CL31B475KAHNNNE
 palm_motor_power,C2014,top,smt,104,C1591,CL10B104KB8NNNC
 palm_motor_power,C2015,top,smt,104,C1591,CL10B104KB8NNNC
 palm_motor_power,C2016,top,smt,47uF,C90142,TMK325ABJ476MM-P
@@ -526,12 +526,12 @@ encoder3,U4,bottom,rear,AS5047P-ATSM,C962063,AS5047P-ATSM
 palm board,C2,top,smt,100nF,C1591,CL10B104KB8NNNC
 palm board,C10,top,smt,10uF,C440198,GRM21BR61H106KE43L
 palm board,C11,top,smt,10uF,C440198,GRM21BR61H106KE43L
-palm board,C12,top,smt,0.1uF,C125205,CT41G-0603-2X1-50V-0.1uF-K(N)
-palm board,C13,top,smt,0.1uF,C125205,CT41G-0603-2X1-50V-0.1uF-K(N)
+palm board,C12,top,smt,0.1uF,C1591,CL10B104KB8NNNC
+palm board,C13,top,smt,0.1uF,C1591,CL10B104KB8NNNC
 palm board,C14,top,smt,22nF,C21122,CL10B223KB8NNNC
 palm board,C19,top,smt,47uF,C90142,TMK325ABJ476MM-P
 palm board,C20,top,smt,47uF,C90142,TMK325ABJ476MM-P
-palm board,C21,top,smt,0.1uF,C125205,CT41G-0603-2X1-50V-0.1uF-K(N)
+palm board,C21,top,smt,0.1uF,C1591,CL10B104KB8NNNC
 palm board,C30,top,smt,100nF,C2833634,TCC0201X5R104K6R3ZT
 palm board,C31,top,smt,100nF,C2833634,TCC0201X5R104K6R3ZT
 palm board,CN1,top,tht,XT30PW(2+2)-M.G.B,C19268030,XT30PW(2+2)-M.G.B
@@ -581,7 +581,7 @@ motor control board,C9,top,smt,4.7uF,C1779,CL21A475KAQNNNE
 motor control board,C10,top,smt,0.1uF,C1591,CL10B104KB8NNNC
 motor control board,C11,top,smt,22nF,C21122,CL10B223KB8NNNC
 motor control board,C12,top,smt,10uF,C440198,GRM21BR61H106KE43L
-motor control board,C13,top,smt,4.7uf,C132148,1206B475K250NT
+motor control board,C13,top,smt,4.7uf,C1872,CL31B475KAHNNNE
 motor control board,C14,top,smt,104,C1591,CL10B104KB8NNNC
 motor control board,C15,top,smt,104,C1591,CL10B104KB8NNNC
 motor control board,C16,top,smt,47uF,C90142,TMK325ABJ476MM-P

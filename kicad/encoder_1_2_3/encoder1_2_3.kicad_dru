@@ -14,11 +14,11 @@
 # The right-hand 0.46 mm score margin on both layers also excludes SMD pads.
 (rule "Front score pad margin"
   (layer "F.Cu")
-  (condition "A.Type == 'Pad' && A.intersectsArea('F.Cu_V_SCORE_0.46')")
+  (condition "A.Type == 'Pad' && A.intersectsArea('F.Cu_V_SCORE_0.46_1')")
   (constraint disallow pad))
 (rule "Back score pad margin"
   (layer "B.Cu")
-  (condition "A.Type == 'Pad' && A.intersectsArea('B.Cu_V_SCORE_0.46')")
+  (condition "A.Type == 'Pad' && A.intersectsArea('B.Cu_V_SCORE_0.46_1')")
   (constraint disallow pad))
 
 
@@ -27,5 +27,5 @@
 # Also enforce the full head exclusion against electrically connected pads.
 (rule "Rear screw heads - electrical pads"
   (layer "B.Cu")
-  (condition "A.Type == 'Pad' && A.NetName != '' && A.intersectsArea('*_REAR_HEAD_GND_CLEAR')")
+  (condition "A.Type == 'Pad' && A.NetName != '' && A.intersectsArea('*_REAR_HEAD_GND_CLEAR_1')")
   (constraint disallow pad))
