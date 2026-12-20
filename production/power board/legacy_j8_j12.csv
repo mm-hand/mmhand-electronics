@@ -1,0 +1,9 @@
+﻿J8,R2 net,J12,V10 net,Legacy UART via J8,R2 local UART on corresponding branch
+1,GND,8,GND,,
+2,/TEST6,7,/DATA6,4,4
+3,/TEST5,6,/DATA5,3,4
+4,/TEST4,5,/DATA4,4,4
+5,/TEST3,4,/DATA3,3,3
+6,/TEST2,3,/DATA2,2,2
+7,/TEST1,2,/DATA1,1,1
+8,GND,1,GND,,

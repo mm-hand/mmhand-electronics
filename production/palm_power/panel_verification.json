@@ -1,0 +1,3223 @@
+{
+  "revision": "R2",
+  "donor_drc": {
+    "palm board": {
+      "violations": 0,
+      "unconnected_items": 0,
+      "schematic_parity": 0,
+      "ignored_checks": 0
+    },
+    "power board": {
+      "violations": 0,
+      "unconnected_items": 0,
+      "schematic_parity": 0,
+      "ignored_checks": 0
+    }
+  },
+  "pcb_sha256": "ef13442cdfd6277e26a48eed9b35e2873c3788c0d13246da736fe1f8c769c979",
+  "csv_sha256": "9568f46c9d414361d8f7c639e655e86e8119cfd8d54381fb55faaa5292c3fd75",
+  "input_sha256": {
+    "palm board": "59b4906f8a9110a9e8d8feccd8ee827f38cf208d8a2e0b6738f12c934140f52d",
+    "power board": "7b16f34e895ad5df35652e8b412a6d91ec83ea00f71b734e0753e566556a723e"
+  },
+  "settings": {
+    "copper_layers": 4,
+    "copper_um": [
+      35,
+      35,
+      35,
+      35
+    ],
+    "thickness_mm": 1.6,
+    "classes": {
+      "PALM": 1310,
+      "POWER": 987
+    },
+    "csv_rows": 192,
+    "stackup_source": "palm board",
+    "drc_exclusions": 0,
+    "top_level_sheets": [],
+    "contract": {
+      "model_links_checked": 244,
+      "model_types": {
+        "project": 208,
+        "kicad": 30,
+        "embedded": 6
+      },
+      "placed": 185,
+      "post_depanel_tht": [
+        "CN1001",
+        "J2009",
+        "J2010",
+        "U2001"
+      ],
+      "added": [
+        "C143",
+        "C144",
+        "C145",
+        "R152",
+        "R153",
+        "U40",
+        "U41",
+        "U42"
+      ],
+      "removed": [
+        "C122",
+        "C126",
+        "C137",
+        "C138",
+        "C139",
+        "C140",
+        "C141",
+        "C142",
+        "D4",
+        "R150",
+        "R151",
+        "U33",
+        "U34",
+        "U35"
+      ],
+      "palm_pcb_sha256": "59b4906f8a9110a9e8d8feccd8ee827f38cf208d8a2e0b6738f12c934140f52d",
+      "fitted_per_board": {
+        "palm board": 44,
+        "power board": 141
+      },
+      "tht_or_mixed": [
+        "C2003",
+        "C2004",
+        "C2016",
+        "CN1001",
+        "CN2001",
+        "CN2002",
+        "CN2003",
+        "CN2005",
+        "CN2006",
+        "CN2007",
+        "CN2009",
+        "CN2010",
+        "CN2011",
+        "CN2012",
+        "CN2013",
+        "CN2015",
+        "CN2017",
+        "CN2018",
+        "CN2019",
+        "CN2020",
+        "CN2021",
+        "CN2022",
+        "H2001",
+        "H2002",
+        "J2009",
+        "J2010",
+        "U1001",
+        "U1002",
+        "U2001",
+        "U2003"
+      ],
+      "other_tht_mixed": [
+        "C2003",
+        "C2004",
+        "C2016",
+        "CN2001",
+        "CN2002",
+        "CN2003",
+        "CN2005",
+        "CN2006",
+        "CN2007",
+        "CN2009",
+        "CN2010",
+        "CN2011",
+        "CN2012",
+        "CN2013",
+        "CN2015",
+        "CN2017",
+        "CN2018",
+        "CN2019",
+        "CN2020",
+        "CN2021",
+        "CN2022",
+        "H2001",
+        "H2002",
+        "U1001",
+        "U1002",
+        "U2003"
+      ],
+      "fields_match_donors": true,
+      "mapping_rows": 192
+    }
+  },
+  "electrical": {
+    "boards": {
+      "palm board": {
+        "refs": 47,
+        "pads": 266,
+        "models": 44,
+        "nets": 78,
+        "tracks": {
+          "line": 1126,
+          "via": 162,
+          "arc": 22
+        },
+        "silk_graphics": 4,
+        "zones": [
+          {
+            "net": "PALM_GND",
+            "layer": "F.Cu",
+            "priority": 0,
+            "donor_mm2": 1136.84915,
+            "panel_mm2": 1136.84915,
+            "symmetric_delta_mm2": 1e-06,
+            "copper_edge_mm": 0.5
+          },
+          {
+            "net": "PALM_GND",
+            "layer": "B.Cu",
+            "priority": 0,
+            "donor_mm2": 1483.977163,
+            "panel_mm2": 1483.97716,
+            "symmetric_delta_mm2": 5e-06,
+            "copper_edge_mm": 0.5
+          },
+          {
+            "net": "PALM_GND",
+            "layer": "In1.Cu",
+            "priority": 0,
+            "donor_mm2": 1544.925159,
+            "panel_mm2": 1544.925159,
+            "symmetric_delta_mm2": 0.0,
+            "copper_edge_mm": 0.5
+          },
+          {
+            "net": "PALM_3.3V",
+            "layer": "In2.Cu",
+            "priority": 0,
+            "donor_mm2": 1284.723771,
+            "panel_mm2": 1284.723771,
+            "symmetric_delta_mm2": 0.0,
+            "copper_edge_mm": 1.1
+          }
+        ]
+      },
+      "power board": {
+        "refs": 145,
+        "pads": 509,
+        "models": 141,
+        "nets": 108,
+        "tracks": {
+          "line": 711,
+          "via": 252,
+          "arc": 24
+        },
+        "silk_graphics": 153,
+        "zones": [
+          {
+            "net": "POWER_/12V",
+            "layer": "F.Cu",
+            "priority": 2,
+            "donor_mm2": 2516.194516,
+            "panel_mm2": 2516.19473,
+            "symmetric_delta_mm2": 0.000216,
+            "copper_edge_mm": 0.5085
+          },
+          {
+            "net": "POWER_Net-(U6-SW)",
+            "layer": "F.Cu",
+            "priority": 6,
+            "donor_mm2": 20.947433,
+            "panel_mm2": 20.947433,
+            "symmetric_delta_mm2": 0.0,
+            "copper_edge_mm": 20.52
+          },
+          {
+            "net": "POWER_/12V",
+            "layer": "F.Cu",
+            "priority": 3,
+            "donor_mm2": 118.998838,
+            "panel_mm2": 118.998838,
+            "symmetric_delta_mm2": 0.0,
+            "copper_edge_mm": 18.0
+          },
+          {
+            "net": "POWER_GND",
+            "layer": "F.Cu",
+            "priority": 6,
+            "donor_mm2": 27.679097,
+            "panel_mm2": 27.679097,
+            "symmetric_delta_mm2": 0.0,
+            "copper_edge_mm": 9.7
+          },
+          {
+            "net": "POWER_/5V",
+            "layer": "F.Cu",
+            "priority": 7,
+            "donor_mm2": 62.988539,
+            "panel_mm2": 62.988539,
+            "symmetric_delta_mm2": 0.0,
+            "copper_edge_mm": 13.89
+          },
+          {
+            "net": "POWER_3.3V",
+            "layer": "F.Cu",
+            "priority": 4,
+            "donor_mm2": 26.891611,
+            "panel_mm2": 26.891611,
+            "symmetric_delta_mm2": 0.0,
+            "copper_edge_mm": 25.75
+          },
+          {
+            "net": "POWER_/VIN+",
+            "layer": "F.Cu",
+            "priority": 5,
+            "donor_mm2": 289.850205,
+            "panel_mm2": 289.850205,
+            "symmetric_delta_mm2": 0.0,
+            "copper_edge_mm": 4.0
+          },
+          {
+            "net": "POWER_/12V",
+            "layer": "F.Cu",
+            "priority": 5,
+            "donor_mm2": 55.053697,
+            "panel_mm2": 55.053697,
+            "symmetric_delta_mm2": 0.0,
+            "copper_edge_mm": 6.45
+          },
+          {
+            "net": "POWER_GND",
+            "layer": "F.Cu",
+            "priority": 0,
+            "donor_mm2": 3104.45433,
+            "panel_mm2": 3104.454293,
+            "symmetric_delta_mm2": 4.1e-05,
+            "copper_edge_mm": 0.5085
+          },
+          {
+            "net": "POWER_/12V",
+            "layer": "B.Cu",
+            "priority": 2,
+            "donor_mm2": 867.284726,
+            "panel_mm2": 867.284726,
+            "symmetric_delta_mm2": 0.0,
+            "copper_edge_mm": 3.1
+          },
+          {
+            "net": "POWER_GND",
+            "layer": "B.Cu",
+            "priority": 0,
+            "donor_mm2": 5223.547552,
+            "panel_mm2": 5223.547552,
+            "symmetric_delta_mm2": 4e-06,
+            "copper_edge_mm": 0.5085
+          },
+          {
+            "net": "POWER_/VIN+",
+            "layer": "B.Cu",
+            "priority": 5,
+            "donor_mm2": 350.418959,
+            "panel_mm2": 350.418959,
+            "symmetric_delta_mm2": 0.0,
+            "copper_edge_mm": 4.0
+          },
+          {
+            "net": "POWER_GND",
+            "layer": "In1.Cu",
+            "priority": 0,
+            "donor_mm2": 6937.451804,
+            "panel_mm2": 6937.451804,
+            "symmetric_delta_mm2": 2e-06,
+            "copper_edge_mm": 0.5085
+          },
+          {
+            "net": "POWER_3.3V",
+            "layer": "In2.Cu",
+            "priority": 1,
+            "donor_mm2": 2304.528461,
+            "panel_mm2": 2304.528459,
+            "symmetric_delta_mm2": 5e-06,
+            "copper_edge_mm": 0.51
+          },
+          {
+            "net": "POWER_/12V",
+            "layer": "In2.Cu",
+            "priority": 1,
+            "donor_mm2": 4162.303397,
+            "panel_mm2": 4162.303395,
+            "symmetric_delta_mm2": 5e-06,
+            "copper_edge_mm": 0.5085
+          },
+          {
+            "net": "POWER_/VIN+",
+            "layer": "In2.Cu",
+            "priority": 5,
+            "donor_mm2": 361.789145,
+            "panel_mm2": 361.789145,
+            "symmetric_delta_mm2": 0.0,
+            "copper_edge_mm": 4.0
+          }
+        ],
+        "j9_notch_copper": {
+          "donor": {
+            "layers": {
+              "F.Cu": {
+                "clearance_mm": 0.508499,
+                "nearest": "zone /12V"
+              },
+              "In1.Cu": {
+                "clearance_mm": 0.508499,
+                "nearest": "zone GND"
+              },
+              "In2.Cu": {
+                "clearance_mm": 0.508499,
+                "nearest": "zone /12V"
+              },
+              "B.Cu": {
+                "clearance_mm": 0.508499,
+                "nearest": "zone GND"
+              }
+            },
+            "min_required_mm": 0.508,
+            "anchor_pads": [
+              {
+                "board_xy_mm": [
+                  39.5,
+                  71.6
+                ],
+                "copper_mm": 1.45
+              },
+              {
+                "board_xy_mm": [
+                  50.5,
+                  71.6
+                ],
+                "copper_mm": 1.45
+              }
+            ]
+          },
+          "panel": {
+            "layers": {
+              "F.Cu": {
+                "clearance_mm": 0.508499,
+                "nearest": "zone POWER_/12V"
+              },
+              "In1.Cu": {
+                "clearance_mm": 0.508499,
+                "nearest": "zone POWER_GND"
+              },
+              "In2.Cu": {
+                "clearance_mm": 0.508499,
+                "nearest": "zone POWER_/12V"
+              },
+              "B.Cu": {
+                "clearance_mm": 0.508499,
+                "nearest": "zone POWER_GND"
+              }
+            },
+            "min_required_mm": 0.508,
+            "anchor_pads": [
+              {
+                "board_xy_mm": [
+                  39.5,
+                  71.6
+                ],
+                "copper_mm": 1.45
+              },
+              {
+                "board_xy_mm": [
+                  50.5,
+                  71.6
+                ],
+                "copper_mm": 1.45
+              }
+            ]
+          }
+        }
+      }
+    },
+    "child_drills": {
+      "PTH": 564,
+      "NPTH": 9
+    },
+    "all_refs": 279,
+    "component_refs": 192,
+    "isolated_named_nets": 186,
+    "primitives": 2297,
+    "copper_and_rule_areas": 20
+  },
+  "mechanical": {
+    "size_mm": [
+      161.5,
+      80.0
+    ],
+    "j9_notch": {
+      "board_xyxy_mm": [
+        38.0,
+        73.75,
+        52.0,
+        80.0
+      ],
+      "panel_xyxy_mm": [
+        95.5,
+        73.75,
+        109.5,
+        80.0
+      ],
+      "width_mm": 14.0,
+      "depth_mm": 6.25,
+      "inside_radius_mm": 0.8,
+      "cut_area_mm2": 87.225303,
+      "wire_clearance_checked_mm": 6.0,
+      "front_xy_margin_mm": 0.347032,
+      "overhang_mm": 0.5,
+      "side_margins_mm": [
+        0.35,
+        0.35
+      ],
+      "cut_profile_delta_mm2": 4.9e-07,
+      "router_residual_mm2": 0.00067466,
+      "board_minus_panel_hausdorff_mm": 5.4e-07
+    },
+    "released": {
+      "palm board": 1,
+      "power board": 1
+    },
+    "access": {
+      "mounting_holes": {
+        "J1001": {
+          "panel_xy_mm": [
+            17.0,
+            14.5
+          ],
+          "board_xy_mm": [
+            2.0,
+            2.0
+          ],
+          "diameter_mm": 2.5,
+          "bore_wall_to_trimmed_edge_mm": 0.75
+        },
+        "J1002": {
+          "panel_xy_mm": [
+            51.5,
+            14.5
+          ],
+          "board_xy_mm": [
+            36.5,
+            2.0
+          ],
+          "diameter_mm": 2.5,
+          "bore_wall_to_trimmed_edge_mm": 0.75
+        },
+        "J1004": {
+          "panel_xy_mm": [
+            17.0,
+            65.5
+          ],
+          "board_xy_mm": [
+            2.0,
+            53.0
+          ],
+          "diameter_mm": 2.5,
+          "bore_wall_to_trimmed_edge_mm": 0.75
+        },
+        "J2001": {
+          "panel_xy_mm": [
+            60.8,
+            18.3
+          ],
+          "board_xy_mm": [
+            3.3,
+            18.3
+          ],
+          "diameter_mm": 2.5,
+          "bore_wall_to_trimmed_edge_mm": 2.05
+        },
+        "J2002": {
+          "panel_xy_mm": [
+            150.2,
+            14.85
+          ],
+          "board_xy_mm": [
+            92.7,
+            14.85
+          ],
+          "diameter_mm": 2.5,
+          "bore_wall_to_trimmed_edge_mm": 2.05
+        },
+        "J2003": {
+          "panel_xy_mm": [
+            150.65,
+            77.25
+          ],
+          "board_xy_mm": [
+            93.15,
+            77.25
+          ],
+          "diameter_mm": 2.5,
+          "bore_wall_to_trimmed_edge_mm": 1.5
+        },
+        "J2004": {
+          "panel_xy_mm": [
+            60.8,
+            76.7
+          ],
+          "board_xy_mm": [
+            3.3,
+            76.7
+          ],
+          "diameter_mm": 2.5,
+          "bore_wall_to_trimmed_edge_mm": 2.05
+        }
+      },
+      "ports": {
+        "CN1001": {
+          "edge": "left",
+          "connector_inset_mm": -6.5525,
+          "assumed_lead_width_mm": 15.5,
+          "corridor_xyxy_mm": [
+            -30.0,
+            31.750000000000007,
+            8.4475,
+            48.25000000000001
+          ],
+          "adjacent_step_gap_mm": 7.21532,
+          "nearest_step": "SPI-P1001",
+          "approach_to_screw_head_mm": 17.00377,
+          "nearest_screw": "J1004",
+          "body_to_screw_head_mm": 15.5,
+          "body_near": "J1001"
+        },
+        "SPI-P1001": {
+          "edge": "left",
+          "connector_inset_mm": 0.51564,
+          "assumed_lead_width_mm": 6.6,
+          "corridor_xyxy_mm": [
+            -30.0,
+            23.200050000000005,
+            15.51564,
+            30.800050000000006
+          ],
+          "adjacent_step_gap_mm": 0.26702,
+          "nearest_step": "R1015",
+          "approach_to_screw_head_mm": 6.57577,
+          "nearest_screw": "J1001",
+          "body_to_screw_head_mm": 6.95,
+          "body_near": "J1001"
+        },
+        "USPI-P1001": {
+          "edge": "left",
+          "connector_inset_mm": 0.43064,
+          "assumed_lead_width_mm": 3.55,
+          "corridor_xyxy_mm": [
+            -30.0,
+            50.72500000000001,
+            15.43064,
+            55.275000000000006
+          ],
+          "adjacent_step_gap_mm": 2.975,
+          "nearest_step": "CN1001",
+          "approach_to_screw_head_mm": 8.09473,
+          "nearest_screw": "J1004",
+          "body_to_screw_head_mm": 7.745,
+          "body_near": "J1004"
+        },
+        "SPI-P1002": {
+          "edge": "right",
+          "connector_inset_mm": 0.78436,
+          "assumed_lead_width_mm": 6.6,
+          "corridor_xyxy_mm": [
+            52.71564,
+            54.42295,
+            98.5,
+            62.022949999999994
+          ],
+          "adjacent_step_gap_mm": 0.775,
+          "nearest_step": "USPI-P1002",
+          "approach_to_screw_head_mm": 33.63449,
+          "nearest_screw": "J1004",
+          "body_to_screw_head_mm": 31.40147,
+          "body_near": "J1004"
+        },
+        "USPI-P1002": {
+          "edge": "right",
+          "connector_inset_mm": 1.55936,
+          "assumed_lead_width_mm": 3.55,
+          "corridor_xyxy_mm": [
+            51.94064,
+            62.19299999999999,
+            98.5,
+            66.743
+          ],
+          "adjacent_step_gap_mm": 0.67,
+          "nearest_step": "SPI-P1002",
+          "approach_to_screw_head_mm": 32.69064,
+          "nearest_screw": "J1004",
+          "body_to_screw_head_mm": 28.96064,
+          "body_near": "J1004"
+        },
+        "SPI-P1003": {
+          "edge": "right",
+          "connector_inset_mm": 0.78436,
+          "assumed_lead_width_mm": 6.6,
+          "corridor_xyxy_mm": [
+            52.71564,
+            41.94295,
+            98.5,
+            49.54295
+          ],
+          "adjacent_step_gap_mm": 0.775,
+          "nearest_step": "USPI-P1003",
+          "approach_to_screw_head_mm": 25.21986,
+          "nearest_screw": "J1002",
+          "body_to_screw_head_mm": 25.6929,
+          "body_near": "J1002"
+        },
+        "USPI-P1003": {
+          "edge": "right",
+          "connector_inset_mm": 1.55936,
+          "assumed_lead_width_mm": 3.55,
+          "corridor_xyxy_mm": [
+            51.94064,
+            49.713,
+            98.5,
+            54.263
+          ],
+          "adjacent_step_gap_mm": 0.6599,
+          "nearest_step": "SPI-P1002",
+          "approach_to_screw_head_mm": 32.96576,
+          "nearest_screw": "J1002",
+          "body_to_screw_head_mm": 30.84468,
+          "body_near": "J1004"
+        },
+        "SPI-P1004": {
+          "edge": "right",
+          "connector_inset_mm": 0.78436,
+          "assumed_lead_width_mm": 6.6,
+          "corridor_xyxy_mm": [
+            52.71564,
+            29.462950000000003,
+            98.5,
+            37.06295
+          ],
+          "adjacent_step_gap_mm": 0.775,
+          "nearest_step": "USPI-P1004",
+          "approach_to_screw_head_mm": 12.76225,
+          "nearest_screw": "J1002",
+          "body_to_screw_head_mm": 13.2129,
+          "body_near": "J1002"
+        },
+        "USPI-P1004": {
+          "edge": "right",
+          "connector_inset_mm": 1.55936,
+          "assumed_lead_width_mm": 3.55,
+          "corridor_xyxy_mm": [
+            51.94064,
+            37.233000000000004,
+            98.5,
+            41.783
+          ],
+          "adjacent_step_gap_mm": 0.6599,
+          "nearest_step": "SPI-P1003",
+          "approach_to_screw_head_mm": 20.48727,
+          "nearest_screw": "J1002",
+          "body_to_screw_head_mm": 20.253,
+          "body_near": "J1002"
+        },
+        "SPI-P1005": {
+          "edge": "right",
+          "connector_inset_mm": 0.78436,
+          "assumed_lead_width_mm": 6.6,
+          "corridor_xyxy_mm": [
+            52.71564,
+            16.98295,
+            98.5,
+            24.58295
+          ],
+          "adjacent_step_gap_mm": 0.775,
+          "nearest_step": "USPI-P1005",
+          "approach_to_screw_head_mm": 0.51457,
+          "nearest_screw": "J1002",
+          "body_to_screw_head_mm": 0.7329,
+          "body_near": "J1002"
+        },
+        "USPI-P1005": {
+          "edge": "right",
+          "connector_inset_mm": 1.55936,
+          "assumed_lead_width_mm": 3.55,
+          "corridor_xyxy_mm": [
+            51.94064,
+            24.753,
+            98.5,
+            29.302999999999997
+          ],
+          "adjacent_step_gap_mm": 0.6599,
+          "nearest_step": "SPI-P1004",
+          "approach_to_screw_head_mm": 8.01246,
+          "nearest_screw": "J1002",
+          "body_to_screw_head_mm": 7.773,
+          "body_near": "J1002"
+        },
+        "U2001": {
+          "edge": "top",
+          "connector_inset_mm": -0.5,
+          "assumed_lead_width_mm": 15.5,
+          "corridor_xyxy_mm": [
+            64.15,
+            -45.0,
+            80.65,
+            -0.5
+          ],
+          "adjacent_step_gap_mm": 3.75832,
+          "nearest_step": "C2013",
+          "approach_to_screw_head_mm": 16.84614,
+          "nearest_screw": "J2001",
+          "body_to_screw_head_mm": 1.66312,
+          "body_near": "J2001"
+        },
+        "U2003": {
+          "edge": "top",
+          "connector_inset_mm": -0.485,
+          "assumed_lead_width_mm": 12.0,
+          "corridor_xyxy_mm": [
+            112.25000000000001,
+            -45.0,
+            125.25000000000001,
+            -0.485
+          ],
+          "adjacent_step_gap_mm": 3.265,
+          "nearest_step": "R2114",
+          "approach_to_screw_head_mm": 27.03591,
+          "nearest_screw": "J2002",
+          "body_to_screw_head_mm": 25.7357,
+          "body_near": "J2002"
+        },
+        "J2010": {
+          "edge": "top",
+          "connector_inset_mm": -0.5,
+          "assumed_lead_width_mm": 15.5,
+          "corridor_xyxy_mm": [
+            131.025,
+            -45.0,
+            147.525,
+            -0.5
+          ],
+          "adjacent_step_gap_mm": 6.7168,
+          "nearest_step": "R2115",
+          "approach_to_screw_head_mm": 13.33134,
+          "nearest_screw": "J2002",
+          "body_to_screw_head_mm": 1.99653,
+          "body_near": "J2002"
+        },
+        "J2009": {
+          "edge": "bottom",
+          "connector_inset_mm": -0.5,
+          "assumed_lead_width_mm": 13.3,
+          "corridor_xyxy_mm": [
+            95.35,
+            80.5,
+            109.65,
+            125.0
+          ],
+          "adjacent_step_gap_mm": 6.9906,
+          "nearest_step": "J2008",
+          "approach_to_screw_head_mm": 32.50834,
+          "nearest_screw": "J2004",
+          "body_to_screw_head_mm": 32.8,
+          "body_near": "J2004"
+        },
+        "J2008": {
+          "edge": "bottom",
+          "connector_inset_mm": 0.895,
+          "assumed_lead_width_mm": 10.0,
+          "corridor_xyxy_mm": [
+            116.0,
+            79.105,
+            127.0,
+            125.0
+          ],
+          "adjacent_step_gap_mm": 6.85,
+          "nearest_step": "J2009",
+          "approach_to_screw_head_mm": 21.47264,
+          "nearest_screw": "J2003",
+          "body_to_screw_head_mm": 21.9,
+          "body_near": "J2003"
+        },
+        "CN2010": {
+          "edge": "vertical",
+          "step_body_to_nearest_mm": 0.54994,
+          "nearest_step": "C2007"
+        },
+        "CN2011": {
+          "edge": "vertical",
+          "step_body_to_nearest_mm": 0.69249,
+          "nearest_step": "C2006"
+        },
+        "CN2003": {
+          "edge": "vertical",
+          "step_body_to_nearest_mm": 0.7628,
+          "nearest_step": "CN2007"
+        },
+        "CN2001": {
+          "edge": "vertical",
+          "step_body_to_nearest_mm": 0.7378,
+          "nearest_step": "CN2017"
+        },
+        "CN2022": {
+          "edge": "vertical",
+          "step_body_to_nearest_mm": 0.7666,
+          "nearest_step": "CN2015"
+        },
+        "CN2020": {
+          "edge": "vertical",
+          "step_body_to_nearest_mm": 0.7666,
+          "nearest_step": "CN2011"
+        },
+        "CN2009": {
+          "edge": "vertical",
+          "step_body_to_nearest_mm": 0.7678,
+          "nearest_step": "CN2013"
+        },
+        "CN2019": {
+          "edge": "vertical",
+          "step_body_to_nearest_mm": 0.75677,
+          "nearest_step": "C2007"
+        },
+        "CN2015": {
+          "edge": "vertical",
+          "step_body_to_nearest_mm": 0.65677,
+          "nearest_step": "C2008"
+        },
+        "CN2005": {
+          "edge": "vertical",
+          "step_body_to_nearest_mm": 0.7378,
+          "nearest_step": "CN2007"
+        },
+        "CN2013": {
+          "edge": "vertical",
+          "step_body_to_nearest_mm": 0.70751,
+          "nearest_step": "C2009"
+        },
+        "CN2012": {
+          "edge": "vertical",
+          "step_body_to_nearest_mm": 0.7628,
+          "nearest_step": "CN2018"
+        },
+        "CN2007": {
+          "edge": "vertical",
+          "step_body_to_nearest_mm": 0.7378,
+          "nearest_step": "CN2005"
+        },
+        "CN2021": {
+          "edge": "vertical",
+          "step_body_to_nearest_mm": 0.7666,
+          "nearest_step": "CN2006"
+        },
+        "CN2002": {
+          "edge": "vertical",
+          "step_body_to_nearest_mm": 0.54994,
+          "nearest_step": "C2005"
+        },
+        "CN2006": {
+          "edge": "vertical",
+          "step_body_to_nearest_mm": 0.64994,
+          "nearest_step": "C2008"
+        },
+        "CN2018": {
+          "edge": "vertical",
+          "step_body_to_nearest_mm": 0.60788,
+          "nearest_step": "C2005"
+        },
+        "CN2017": {
+          "edge": "vertical",
+          "step_body_to_nearest_mm": 0.59249,
+          "nearest_step": "C2002"
+        }
+      },
+      "head_diameter_mm": 4.5,
+      "lead_allowance_per_side_mm": 0.5,
+      "reach_mm": 45.0,
+      "basis": "After separation, flush trim and connector fitting. Straight XY approach vs installed models; cable/fastener allowances require physical verification. External modules and case not included."
+    },
+    "area_cm2": 129.2,
+    "usage": 0.751569,
+    "router_diameter_mm": 1.6,
+    "slot_min_mm": 2.0,
+    "arc_count": 56,
+    "bridges": 13,
+    "hole_rows": 16,
+    "npth_perforations": 80,
+    "perforation_to_router_wall_mm": 0.2427,
+    "tooling_wall_mm": 2.0,
+    "perforation_to_trim_mm": 0.07,
+    "perforation_to_perforation_mm": 0.4,
+    "hole_pitch_mm": 0.9,
+    "nominal_after_flush_trim": [
+      {
+        "profile_deviation_mm": 1e-05,
+        "area_delta_mm2": 0.000427
+      },
+      {
+        "profile_deviation_mm": 1e-05,
+        "area_delta_mm2": 0.000549
+      }
+    ],
+    "nominal_after_break_before_trimming": [
+      {
+        "profile_deviation_mm": 0.31999,
+        "area_delta_mm2": 11.437556
+      },
+      {
+        "profile_deviation_mm": 0.31999,
+        "area_delta_mm2": 14.70543
+      }
+    ],
+    "swept_after_flush_trim": [
+      {
+        "profile_deviation_mm": 1e-05,
+        "area_delta_mm2": 0.000427
+      },
+      {
+        "profile_deviation_mm": 0.000535,
+        "area_delta_mm2": 0.001224
+      }
+    ],
+    "router_residual_mm2": 0.024114,
+    "edge_envelopes": {
+      "C2145": {
+        "bbox_xyxyzz_mm": [
+          117.2,
+          70.92,
+          118.8,
+          71.72,
+          1.595,
+          2.395
+        ],
+        "nonlocal_fr4_gap_mm": 34.7,
+        "rail_gap_mm": 36.7
+      },
+      "R2106": {
+        "bbox_xyxyzz_mm": [
+          142.2938,
+          40.48,
+          143.8938,
+          41.27999,
+          1.595,
+          2.045
+        ],
+        "nonlocal_fr4_gap_mm": 11.18023,
+        "rail_gap_mm": 11.6062
+      },
+      "C2017": {
+        "bbox_xyxyzz_mm": [
+          94.0,
+          57.67,
+          100.1,
+          62.97,
+          1.595,
+          7.995
+        ],
+        "nonlocal_fr4_gap_mm": 36.59753,
+        "rail_gap_mm": 55.4
+      },
+      "C2109": {
+        "bbox_xyxyzz_mm": [
+          119.68,
+          22.2662,
+          121.68,
+          23.5162,
+          1.595,
+          2.845
+        ],
+        "nonlocal_fr4_gap_mm": 32.01014,
+        "rail_gap_mm": 33.82
+      },
+      "C2133": {
+        "bbox_xyxyzz_mm": [
+          114.1,
+          48.025,
+          114.9,
+          49.625,
+          1.595,
+          2.395
+        ],
+        "nonlocal_fr4_gap_mm": 38.6,
+        "rail_gap_mm": 40.6
+      },
+      "CN1001": {
+        "bbox_xyxyzz_mm": [
+          8.4475,
+          32.25,
+          20.9775,
+          47.75,
+          -0.305,
+          6.795
+        ],
+        "nonlocal_fr4_gap_mm": 2.4475,
+        "rail_gap_mm": 2.4475
+      },
+      "R2007": {
+        "bbox_xyxyzz_mm": [
+          85.53,
+          16.95,
+          87.13,
+          17.75,
+          1.595,
+          2.045
+        ],
+        "nonlocal_fr4_gap_mm": 29.08167,
+        "rail_gap_mm": 68.37
+      },
+      "C2106": {
+        "bbox_xyxyzz_mm": [
+          142.2938,
+          38.82899,
+          143.8938,
+          39.62899,
+          1.595,
+          2.395
+        ],
+        "nonlocal_fr4_gap_mm": 11.23638,
+        "rail_gap_mm": 11.6062
+      },
+      "C2111": {
+        "bbox_xyxyzz_mm": [
+          112.648,
+          25.42625,
+          113.448,
+          27.02625,
+          1.595,
+          2.395
+        ],
+        "nonlocal_fr4_gap_mm": 40.052,
+        "rail_gap_mm": 42.052
+      },
+      "C2136": {
+        "bbox_xyxyzz_mm": [
+          118.45,
+          60.85,
+          120.05,
+          61.65,
+          1.595,
+          2.395
+        ],
+        "nonlocal_fr4_gap_mm": 33.87514,
+        "rail_gap_mm": 35.45
+      },
+      "USPI-P1003": {
+        "bbox_xyxyzz_mm": [
+          48.21064,
+          49.483,
+          51.94064,
+          54.493,
+          1.595,
+          2.615
+        ],
+        "nonlocal_fr4_gap_mm": 1.55936,
+        "rail_gap_mm": 42.21064
+      },
+      "USPI-P1002": {
+        "bbox_xyxyzz_mm": [
+          48.21064,
+          61.963,
+          51.94064,
+          66.973,
+          1.595,
+          2.615
+        ],
+        "nonlocal_fr4_gap_mm": 2.527,
+        "rail_gap_mm": 42.21064
+      },
+      "C2108": {
+        "bbox_xyxyzz_mm": [
+          103.548,
+          23.63625,
+          104.348,
+          25.23625,
+          1.595,
+          2.395
+        ],
+        "nonlocal_fr4_gap_mm": 46.08177,
+        "rail_gap_mm": 51.152
+      },
+      "R1016": {
+        "bbox_xyxyzz_mm": [
+          15.75564,
+          20.783,
+          17.35564,
+          21.583,
+          1.595,
+          2.045
+        ],
+        "nonlocal_fr4_gap_mm": 9.75564,
+        "rail_gap_mm": 9.75564
+      },
+      "C2120": {
+        "bbox_xyxyzz_mm": [
+          142.0502,
+          47.287,
+          143.6502,
+          48.087,
+          1.595,
+          2.395
+        ],
+        "nonlocal_fr4_gap_mm": 9.8498,
+        "rail_gap_mm": 11.8498
+      },
+      "R2152": {
+        "bbox_xyxyzz_mm": [
+          121.7,
+          66.15,
+          123.3,
+          66.95,
+          1.595,
+          2.045
+        ],
+        "nonlocal_fr4_gap_mm": 30.20004,
+        "rail_gap_mm": 32.2
+      },
+      "C2016": {
+        "bbox_xyxyzz_mm": [
+          102.5,
+          53.74,
+          112.5,
+          63.74,
+          -0.905,
+          18.595
+        ],
+        "nonlocal_fr4_gap_mm": 41.00668,
+        "rail_gap_mm": 43.0
+      },
+      "C2118": {
+        "bbox_xyxyzz_mm": [
+          115.84,
+          26.51121,
+          116.64,
+          28.1112,
+          1.595,
+          2.395
+        ],
+        "nonlocal_fr4_gap_mm": 36.86,
+        "rail_gap_mm": 38.86
+      },
+      "Q2104": {
+        "bbox_xyxyzz_mm": [
+          133.122,
+          32.07698,
+          136.022,
+          34.58261,
+          1.6458,
+          2.696
+        ],
+        "nonlocal_fr4_gap_mm": 17.478,
+        "rail_gap_mm": 19.478
+      },
+      "C2005": {
+        "bbox_xyxyzz_mm": [
+          75.25,
+          58.9,
+          76.85,
+          59.7,
+          1.595,
+          2.395
+        ],
+        "nonlocal_fr4_gap_mm": 18.1734,
+        "rail_gap_mm": 69.25
+      },
+      "R1015": {
+        "bbox_xyxyzz_mm": [
+          15.75564,
+          22.283,
+          17.35564,
+          23.083,
+          1.595,
+          2.045
+        ],
+        "nonlocal_fr4_gap_mm": 9.75564,
+        "rail_gap_mm": 9.75564
+      },
+      "C2014": {
+        "bbox_xyxyzz_mm": [
+          94.0,
+          49.45,
+          100.1,
+          54.75,
+          1.595,
+          7.995
+        ],
+        "nonlocal_fr4_gap_mm": 36.5,
+        "rail_gap_mm": 55.4
+      },
+      "R2110": {
+        "bbox_xyxyzz_mm": [
+          137.8488,
+          38.702,
+          139.4488,
+          39.502,
+          1.595,
+          2.045
+        ],
+        "nonlocal_fr4_gap_mm": 15.16407,
+        "rail_gap_mm": 16.0512
+      },
+      "C2004": {
+        "bbox_xyxyzz_mm": [
+          102.5,
+          42.55,
+          112.5,
+          52.55,
+          -0.905,
+          18.595
+        ],
+        "nonlocal_fr4_gap_mm": 41.0,
+        "rail_gap_mm": 43.0
+      },
+      "C2009": {
+        "bbox_xyxyzz_mm": [
+          64.75,
+          34.9,
+          66.35,
+          35.7,
+          1.595,
+          2.395
+        ],
+        "nonlocal_fr4_gap_mm": 7.49483,
+        "rail_gap_mm": 58.75
+      },
+      "R1009": {
+        "bbox_xyxyzz_mm": [
+          26.04564,
+          23.863,
+          27.24564,
+          25.863,
+          1.595,
+          2.045
+        ],
+        "nonlocal_fr4_gap_mm": 11.363,
+        "rail_gap_mm": 20.04564
+      },
+      "U2041": {
+        "bbox_xyxyzz_mm": [
+          121.77,
+          53.4,
+          126.77,
+          59.8,
+          1.595,
+          2.695
+        ],
+        "nonlocal_fr4_gap_mm": 26.73299,
+        "rail_gap_mm": 28.73
+      },
+      "CN2018": {
+        "bbox_xyxyzz_mm": [
+          70.09,
+          48.45006,
+          74.991,
+          58.35006,
+          -1.905,
+          7.495
+        ],
+        "nonlocal_fr4_gap_mm": 12.59,
+        "rail_gap_mm": 64.09
+      },
+      "C2104": {
+        "bbox_xyxyzz_mm": [
+          101.433,
+          23.24625,
+          102.683,
+          25.24625,
+          1.595,
+          2.845
+        ],
+        "nonlocal_fr4_gap_mm": 43.96799,
+        "rail_gap_mm": 52.817
+      },
+      "R2120": {
+        "bbox_xyxyzz_mm": [
+          114.13,
+          26.5212,
+          114.93,
+          28.12121,
+          1.595,
+          2.045
+        ],
+        "nonlocal_fr4_gap_mm": 38.57,
+        "rail_gap_mm": 40.57
+      },
+      "C2001": {
+        "bbox_xyxyzz_mm": [
+          83.63,
+          18.05,
+          84.43,
+          19.65,
+          1.595,
+          2.395
+        ],
+        "nonlocal_fr4_gap_mm": 27.14405,
+        "rail_gap_mm": 71.07
+      },
+      "U2030": {
+        "bbox_xyxyzz_mm": [
+          116.15,
+          39.5,
+          119.15,
+          42.5,
+          1.595,
+          2.346
+        ],
+        "nonlocal_fr4_gap_mm": 34.64351,
+        "rail_gap_mm": 36.35
+      },
+      "C2127": {
+        "bbox_xyxyzz_mm": [
+          92.64,
+          21.25,
+          95.84,
+          23.75,
+          1.595,
+          4.095
+        ],
+        "nonlocal_fr4_gap_mm": 35.28997,
+        "rail_gap_mm": 59.66
+      },
+      "D1002": {
+        "bbox_xyxyzz_mm": [
+          20.46564,
+          48.503,
+          26.36564,
+          56.503,
+          1.595,
+          3.905
+        ],
+        "nonlocal_fr4_gap_mm": 11.01528,
+        "rail_gap_mm": 14.46564
+      },
+      "D2003": {
+        "bbox_xyxyzz_mm": [
+          89.15,
+          9.91,
+          97.15,
+          15.81,
+          1.595,
+          3.905
+        ],
+        "nonlocal_fr4_gap_mm": 31.65796,
+        "rail_gap_mm": 58.35
+      },
+      "R2108": {
+        "bbox_xyxyzz_mm": [
+          133.9118,
+          45.179,
+          135.5118,
+          45.97899,
+          1.595,
+          2.045
+        ],
+        "nonlocal_fr4_gap_mm": 18.01715,
+        "rail_gap_mm": 19.9882
+      },
+      "R2114": {
+        "bbox_xyxyzz_mm": [
+          112.31,
+          2.78,
+          113.11,
+          4.38,
+          1.595,
+          2.045
+        ],
+        "nonlocal_fr4_gap_mm": 40.47489,
+        "rail_gap_mm": 42.39
+      },
+      "CN2012": {
+        "bbox_xyxyzz_mm": [
+          64.4262,
+          48.45006,
+          69.3272,
+          58.35006,
+          -1.905,
+          7.495
+        ],
+        "nonlocal_fr4_gap_mm": 6.9262,
+        "rail_gap_mm": 58.4262
+      },
+      "R2109": {
+        "bbox_xyxyzz_mm": [
+          137.6765,
+          55.7318,
+          139.2765,
+          56.5318,
+          1.595,
+          2.045
+        ],
+        "nonlocal_fr4_gap_mm": 14.48346,
+        "rail_gap_mm": 16.2235
+      },
+      "C2105": {
+        "bbox_xyxyzz_mm": [
+          141.7405,
+          55.73179,
+          143.3405,
+          56.5318,
+          1.595,
+          2.395
+        ],
+        "nonlocal_fr4_gap_mm": 10.52037,
+        "rail_gap_mm": 12.1595
+      },
+      "R2126": {
+        "bbox_xyxyzz_mm": [
+          133.645,
+          36.3588,
+          135.245,
+          37.15879,
+          1.595,
+          2.045
+        ],
+        "nonlocal_fr4_gap_mm": 18.56143,
+        "rail_gap_mm": 20.255
+      },
+      "R2129": {
+        "bbox_xyxyzz_mm": [
+          113.78,
+          30.65,
+          115.38,
+          31.45,
+          1.595,
+          2.045
+        ],
+        "nonlocal_fr4_gap_mm": 38.12,
+        "rail_gap_mm": 40.12
+      },
+      "R2121": {
+        "bbox_xyxyzz_mm": [
+          117.5,
+          24.8912,
+          118.3,
+          26.49121,
+          1.595,
+          2.045
+        ],
+        "nonlocal_fr4_gap_mm": 35.20368,
+        "rail_gap_mm": 37.2
+      },
+      "C2115": {
+        "bbox_xyxyzz_mm": [
+          142.3516,
+          29.982,
+          143.9516,
+          30.782,
+          1.595,
+          2.395
+        ],
+        "nonlocal_fr4_gap_mm": 9.5484,
+        "rail_gap_mm": 11.5484
+      },
+      "D2002": {
+        "bbox_xyxyzz_mm": [
+          117.565,
+          8.24,
+          119.935,
+          11.14,
+          1.095,
+          2.046
+        ],
+        "nonlocal_fr4_gap_mm": 33.565,
+        "rail_gap_mm": 35.565
+      },
+      "C1021": {
+        "bbox_xyxyzz_mm": [
+          26.13564,
+          58.633,
+          26.93564,
+          60.233,
+          1.595,
+          2.395
+        ],
+        "nonlocal_fr4_gap_mm": 7.26728,
+        "rail_gap_mm": 20.13564
+      },
+      "R1001": {
+        "bbox_xyxyzz_mm": [
+          36.62564,
+          42.933,
+          38.62564,
+          44.133,
+          1.595,
+          2.045
+        ],
+        "nonlocal_fr4_gap_mm": 14.87436,
+        "rail_gap_mm": 30.62564
+      },
+      "U2003": {
+        "bbox_xyxyzz_mm": [
+          114.28,
+          -0.485,
+          123.22,
+          7.415,
+          0.745,
+          4.846
+        ],
+        "nonlocal_fr4_gap_mm": 30.28,
+        "rail_gap_mm": 32.28
+      },
+      "R1019": {
+        "bbox_xyxyzz_mm": [
+          39.53564,
+          40.183,
+          41.53564,
+          41.383,
+          1.595,
+          2.045
+        ],
+        "nonlocal_fr4_gap_mm": 11.96436,
+        "rail_gap_mm": 33.53564
+      },
+      "R2006": {
+        "bbox_xyxyzz_mm": [
+          82.43,
+          11.25,
+          83.23,
+          12.85,
+          1.595,
+          2.045
+        ],
+        "nonlocal_fr4_gap_mm": 25.01414,
+        "rail_gap_mm": 72.27
+      },
+      "U2031": {
+        "bbox_xyxyzz_mm": [
+          116.15,
+          48.1,
+          119.15,
+          51.1,
+          1.595,
+          2.346
+        ],
+        "nonlocal_fr4_gap_mm": 34.35,
+        "rail_gap_mm": 36.35
+      },
+      "R2115": {
+        "bbox_xyxyzz_mm": [
+          124.48,
+          2.98,
+          125.28,
+          4.58,
+          1.595,
+          2.045
+        ],
+        "nonlocal_fr4_gap_mm": 28.32357,
+        "rail_gap_mm": 30.22
+      },
+      "C1030": {
+        "bbox_xyxyzz_mm": [
+          38.86564,
+          49.403,
+          39.16564,
+          50.003,
+          1.595,
+          1.895
+        ],
+        "nonlocal_fr4_gap_mm": 14.33436,
+        "rail_gap_mm": 32.86564
+      },
+      "R1003": {
+        "bbox_xyxyzz_mm": [
+          32.06564,
+          20.283,
+          33.66564,
+          23.483,
+          1.595,
+          2.145
+        ],
+        "nonlocal_fr4_gap_mm": 7.78328,
+        "rail_gap_mm": 26.06564
+      },
+      "C2135": {
+        "bbox_xyxyzz_mm": [
+          114.1,
+          56.625,
+          114.9,
+          58.225,
+          1.595,
+          2.395
+        ],
+        "nonlocal_fr4_gap_mm": 38.76984,
+        "rail_gap_mm": 40.6
+      },
+      "U2002": {
+        "bbox_xyxyzz_mm": [
+          82.57,
+          13.45,
+          85.49,
+          16.25,
+          1.595,
+          2.795
+        ],
+        "nonlocal_fr4_gap_mm": 25.42769,
+        "rail_gap_mm": 70.01
+      },
+      "C2011": {
+        "bbox_xyxyzz_mm": [
+          78.42,
+          19.64,
+          80.02,
+          20.44,
+          1.595,
+          2.395
+        ],
+        "nonlocal_fr4_gap_mm": 21.92442,
+        "rail_gap_mm": 72.42
+      },
+      "R2119": {
+        "bbox_xyxyzz_mm": [
+          142.408,
+          36.3588,
+          144.008,
+          37.15879,
+          1.595,
+          2.045
+        ],
+        "nonlocal_fr4_gap_mm": 10.06874,
+        "rail_gap_mm": 11.492
+      },
+      "R2104": {
+        "bbox_xyxyzz_mm": [
+          142.1668,
+          45.179,
+          143.7668,
+          45.97899,
+          1.595,
+          2.045
+        ],
+        "nonlocal_fr4_gap_mm": 9.78661,
+        "rail_gap_mm": 11.7332
+      },
+      "C2132": {
+        "bbox_xyxyzz_mm": [
+          118.45,
+          43.65,
+          120.05,
+          44.45,
+          1.595,
+          2.395
+        ],
+        "nonlocal_fr4_gap_mm": 33.54706,
+        "rail_gap_mm": 35.45
+      },
+      "CN2010": {
+        "bbox_xyxyzz_mm": [
+          58.7574,
+          48.45006,
+          63.6584,
+          58.35006,
+          -1.905,
+          7.495
+        ],
+        "nonlocal_fr4_gap_mm": 1.2574,
+        "rail_gap_mm": 52.7574
+      },
+      "CN2006": {
+        "bbox_xyxyzz_mm": [
+          81.4574,
+          48.45006,
+          86.3584,
+          58.35006,
+          -1.905,
+          7.495
+        ],
+        "nonlocal_fr4_gap_mm": 23.9574,
+        "rail_gap_mm": 69.1416
+      },
+      "U2007": {
+        "bbox_xyxyzz_mm": [
+          119.2,
+          24.7812,
+          122.1,
+          27.5812,
+          1.595,
+          3.145
+        ],
+        "nonlocal_fr4_gap_mm": 31.4,
+        "rail_gap_mm": 33.4
+      },
+      "C2015": {
+        "bbox_xyxyzz_mm": [
+          92.96,
+          2.65,
+          99.06,
+          7.95,
+          1.595,
+          7.995
+        ],
+        "nonlocal_fr4_gap_mm": 35.46,
+        "rail_gap_mm": 56.44
+      },
+      "C2119": {
+        "bbox_xyxyzz_mm": [
+          108.44,
+          16.48,
+          109.24,
+          18.08,
+          1.595,
+          2.395
+        ],
+        "nonlocal_fr4_gap_mm": 44.3966,
+        "rail_gap_mm": 46.26
+      },
+      "R2116": {
+        "bbox_xyxyzz_mm": [
+          137.738,
+          53.70999,
+          139.338,
+          54.51,
+          1.595,
+          2.045
+        ],
+        "nonlocal_fr4_gap_mm": 14.17979,
+        "rail_gap_mm": 16.162
+      },
+      "U2032": {
+        "bbox_xyxyzz_mm": [
+          116.15,
+          56.7,
+          119.15,
+          59.7,
+          1.595,
+          2.346
+        ],
+        "nonlocal_fr4_gap_mm": 34.5487,
+        "rail_gap_mm": 36.35
+      },
+      "CN2005": {
+        "bbox_xyxyzz_mm": [
+          75.7288,
+          60.45677,
+          80.6298,
+          70.35677,
+          -1.905,
+          7.495
+        ],
+        "nonlocal_fr4_gap_mm": 18.23203,
+        "rail_gap_mm": 69.7288
+      },
+      "C1014": {
+        "bbox_xyxyzz_mm": [
+          18.36564,
+          21.093,
+          19.16564,
+          22.693,
+          1.595,
+          2.395
+        ],
+        "nonlocal_fr4_gap_mm": 10.593,
+        "rail_gap_mm": 12.36564
+      },
+      "U2010": {
+        "bbox_xyxyzz_mm": [
+          141.856,
+          50.51999,
+          143.856,
+          52.62,
+          1.595,
+          2.695
+        ],
+        "nonlocal_fr4_gap_mm": 9.644,
+        "rail_gap_mm": 11.644
+      },
+      "U2040": {
+        "bbox_xyxyzz_mm": [
+          121.77,
+          40.4,
+          126.77,
+          46.8,
+          1.595,
+          2.695
+        ],
+        "nonlocal_fr4_gap_mm": 26.73075,
+        "rail_gap_mm": 28.73
+      },
+      "C2134": {
+        "bbox_xyxyzz_mm": [
+          118.45,
+          52.25,
+          120.05,
+          53.05,
+          1.595,
+          2.395
+        ],
+        "nonlocal_fr4_gap_mm": 33.45,
+        "rail_gap_mm": 35.45
+      },
+      "R1008": {
+        "bbox_xyxyzz_mm": [
+          16.21314,
+          18.843,
+          18.21314,
+          20.043,
+          1.595,
+          2.045
+        ],
+        "nonlocal_fr4_gap_mm": 8.343,
+        "rail_gap_mm": 10.21314
+      },
+      "R2153": {
+        "bbox_xyxyzz_mm": [
+          121.7,
+          68.2,
+          123.3,
+          69.0,
+          1.595,
+          2.045
+        ],
+        "nonlocal_fr4_gap_mm": 30.2,
+        "rail_gap_mm": 32.2
+      },
+      "R2105": {
+        "bbox_xyxyzz_mm": [
+          141.7405,
+          57.3828,
+          143.3405,
+          58.18279,
+          1.595,
+          2.045
+        ],
+        "nonlocal_fr4_gap_mm": 11.06455,
+        "rail_gap_mm": 12.1595
+      },
+      "U2004": {
+        "bbox_xyxyzz_mm": [
+          141.4841,
+          59.14579,
+          143.4841,
+          61.2458,
+          1.595,
+          2.695
+        ],
+        "nonlocal_fr4_gap_mm": 11.55115,
+        "rail_gap_mm": 12.0159
+      },
+      "SPI-OP1002": {
+        "bbox_xyxyzz_mm": [
+          31.245,
+          57.73,
+          41.145,
+          63.73,
+          1.595,
+          3.345
+        ],
+        "nonlocal_fr4_gap_mm": 3.77,
+        "rail_gap_mm": 25.245
+      },
+      "U1004": {
+        "bbox_xyxyzz_mm": [
+          19.66564,
+          15.73002,
+          24.56564,
+          21.83598,
+          1.49558,
+          3.196
+        ],
+        "nonlocal_fr4_gap_mm": 3.53418,
+        "rail_gap_mm": 13.66564
+      },
+      "U2101": {
+        "bbox_xyxyzz_mm": [
+          137.5081,
+          59.09889,
+          139.5081,
+          61.1989,
+          1.595,
+          2.695
+        ],
+        "nonlocal_fr4_gap_mm": 15.14682,
+        "rail_gap_mm": 15.9919
+      },
+      "U1002": {
+        "bbox_xyxyzz_mm": [
+          42.9135,
+          26.2976,
+          45.3135,
+          64.8076,
+          -1.605,
+          10.095
+        ],
+        "nonlocal_fr4_gap_mm": 2.6924,
+        "rail_gap_mm": 36.9135
+      },
+      "C1002": {
+        "bbox_xyxyzz_mm": [
+          33.59564,
+          16.26,
+          34.39564,
+          17.86,
+          1.595,
+          2.395
+        ],
+        "nonlocal_fr4_gap_mm": 4.08456,
+        "rail_gap_mm": 27.59564
+      },
+      "R1030": {
+        "bbox_xyxyzz_mm": [
+          42.46564,
+          23.708,
+          43.26564,
+          25.308,
+          1.595,
+          2.045
+        ],
+        "nonlocal_fr4_gap_mm": 10.37328,
+        "rail_gap_mm": 36.46564
+      },
+      "CN2011": {
+        "bbox_xyxyzz_mm": [
+          81.4574,
+          36.40751,
+          86.3584,
+          46.30751,
+          -1.905,
+          7.495
+        ],
+        "nonlocal_fr4_gap_mm": 23.9574,
+        "rail_gap_mm": 69.1416
+      },
+      "C1031": {
+        "bbox_xyxyzz_mm": [
+          35.63564,
+          49.993,
+          36.23564,
+          50.293,
+          1.595,
+          1.895
+        ],
+        "nonlocal_fr4_gap_mm": 17.26436,
+        "rail_gap_mm": 29.63564
+      },
+      "C2125": {
+        "bbox_xyxyzz_mm": [
+          121.57,
+          9.75,
+          122.37,
+          11.35,
+          1.595,
+          2.395
+        ],
+        "nonlocal_fr4_gap_mm": 31.13,
+        "rail_gap_mm": 33.13
+      },
+      "U1028": {
+        "bbox_xyxyzz_mm": [
+          26.11564,
+          14.54833,
+          32.11564,
+          19.44833,
+          1.595,
+          3.295
+        ],
+        "nonlocal_fr4_gap_mm": 2.04833,
+        "rail_gap_mm": 20.11564
+      },
+      "R1018": {
+        "bbox_xyxyzz_mm": [
+          31.30564,
+          49.133,
+          31.60564,
+          49.733,
+          1.595,
+          1.825
+        ],
+        "nonlocal_fr4_gap_mm": 17.767,
+        "rail_gap_mm": 25.30564
+      },
+      "R2107": {
+        "bbox_xyxyzz_mm": [
+          133.4855,
+          62.2088,
+          135.0855,
+          63.0088,
+          1.595,
+          2.045
+        ],
+        "nonlocal_fr4_gap_mm": 18.84207,
+        "rail_gap_mm": 20.4145
+      },
+      "C2010": {
+        "bbox_xyxyzz_mm": [
+          83.25,
+          34.9,
+          84.85,
+          35.7,
+          1.595,
+          2.395
+        ],
+        "nonlocal_fr4_gap_mm": 25.82,
+        "rail_gap_mm": 70.65
+      },
+      "C2019": {
+        "bbox_xyxyzz_mm": [
+          69.55,
+          29.35,
+          75.65,
+          34.65,
+          1.595,
+          7.995
+        ],
+        "nonlocal_fr4_gap_mm": 12.05,
+        "rail_gap_mm": 63.55
+      },
+      "R2122": {
+        "bbox_xyxyzz_mm": [
+          114.87,
+          9.63,
+          115.67,
+          11.23,
+          1.595,
+          2.045
+        ],
+        "nonlocal_fr4_gap_mm": 37.83,
+        "rail_gap_mm": 39.83
+      },
+      "R2124": {
+        "bbox_xyxyzz_mm": [
+          142.408,
+          31.5328,
+          144.008,
+          32.33279,
+          1.595,
+          2.045
+        ],
+        "nonlocal_fr4_gap_mm": 9.492,
+        "rail_gap_mm": 11.492
+      },
+      "U2011": {
+        "bbox_xyxyzz_mm": [
+          142.2786,
+          33.269,
+          144.2786,
+          35.36899,
+          1.595,
+          2.695
+        ],
+        "nonlocal_fr4_gap_mm": 9.22532,
+        "rail_gap_mm": 11.2214
+      },
+      "R2103": {
+        "bbox_xyxyzz_mm": [
+          137.8488,
+          45.179,
+          139.4488,
+          45.97899,
+          1.595,
+          2.045
+        ],
+        "nonlocal_fr4_gap_mm": 14.08825,
+        "rail_gap_mm": 16.0512
+      },
+      "C1010": {
+        "bbox_xyxyzz_mm": [
+          20.36564,
+          13.228,
+          22.36564,
+          14.478,
+          1.595,
+          2.845
+        ],
+        "nonlocal_fr4_gap_mm": 2.728,
+        "rail_gap_mm": 14.36564
+      },
+      "R2102": {
+        "bbox_xyxyzz_mm": [
+          141.7405,
+          62.2088,
+          143.3405,
+          63.0088,
+          1.595,
+          2.045
+        ],
+        "nonlocal_fr4_gap_mm": 10.91536,
+        "rail_gap_mm": 12.1595
+      },
+      "C2121": {
+        "bbox_xyxyzz_mm": [
+          138.1606,
+          31.6598,
+          139.7606,
+          32.45979,
+          1.595,
+          2.395
+        ],
+        "nonlocal_fr4_gap_mm": 13.7394,
+        "rail_gap_mm": 15.7394
+      },
+      "R2123": {
+        "bbox_xyxyzz_mm": [
+          142.0502,
+          48.8618,
+          143.6502,
+          49.66179,
+          1.595,
+          2.045
+        ],
+        "nonlocal_fr4_gap_mm": 9.8498,
+        "rail_gap_mm": 11.8498
+      },
+      "C1019": {
+        "bbox_xyxyzz_mm": [
+          22.94564,
+          32.413,
+          26.14564,
+          34.913,
+          1.595,
+          4.095
+        ],
+        "nonlocal_fr4_gap_mm": 16.94564,
+        "rail_gap_mm": 16.94564
+      },
+      "C2003": {
+        "bbox_xyxyzz_mm": [
+          102.5,
+          31.36,
+          112.5,
+          41.36,
+          -0.905,
+          18.595
+        ],
+        "nonlocal_fr4_gap_mm": 41.0,
+        "rail_gap_mm": 43.0
+      },
+      "C2006": {
+        "bbox_xyxyzz_mm": [
+          84.5,
+          47.0,
+          86.1,
+          47.8,
+          1.595,
+          2.395
+        ],
+        "nonlocal_fr4_gap_mm": 27.02665,
+        "rail_gap_mm": 69.4
+      },
+      "R1002": {
+        "bbox_xyxyzz_mm": [
+          33.96564,
+          50.023,
+          34.56564,
+          50.323,
+          1.595,
+          1.825
+        ],
+        "nonlocal_fr4_gap_mm": 17.20412,
+        "rail_gap_mm": 27.96564
+      },
+      "CN2017": {
+        "bbox_xyxyzz_mm": [
+          70.09,
+          36.40751,
+          74.991,
+          46.30751,
+          -1.905,
+          7.495
+        ],
+        "nonlocal_fr4_gap_mm": 12.59,
+        "rail_gap_mm": 64.09
+      },
+      "U2042": {
+        "bbox_xyxyzz_mm": [
+          116.7,
+          66.75,
+          119.7,
+          69.25,
+          1.595,
+          2.795
+        ],
+        "nonlocal_fr4_gap_mm": 33.8,
+        "rail_gap_mm": 35.8
+      },
+      "R2125": {
+        "bbox_xyxyzz_mm": [
+          133.547,
+          53.71,
+          135.147,
+          54.51,
+          1.595,
+          2.045
+        ],
+        "nonlocal_fr4_gap_mm": 18.36673,
+        "rail_gap_mm": 20.353
+      },
+      "SPI-P1005": {
+        "bbox_xyxyzz_mm": [
+          50.41564,
+          17.4829,
+          52.71564,
+          24.083,
+          1.595,
+          3.045
+        ],
+        "nonlocal_fr4_gap_mm": 3.02061,
+        "rail_gap_mm": 44.41564
+      },
+      "R2111": {
+        "bbox_xyxyzz_mm": [
+          102.23,
+          26.38,
+          104.23,
+          27.58,
+          1.595,
+          2.045
+        ],
+        "nonlocal_fr4_gap_mm": 44.73,
+        "rail_gap_mm": 51.27
+      },
+      "C2013": {
+        "bbox_xyxyzz_mm": [
+          82.7,
+          2.65,
+          88.8,
+          7.95,
+          1.595,
+          7.995
+        ],
+        "nonlocal_fr4_gap_mm": 25.2,
+        "rail_gap_mm": 66.7
+      },
+      "Q2101": {
+        "bbox_xyxyzz_mm": [
+          132.9625,
+          57.67298,
+          135.8625,
+          60.17861,
+          1.6458,
+          2.696
+        ],
+        "nonlocal_fr4_gap_mm": 18.24604,
+        "rail_gap_mm": 19.6375
+      },
+      "C2131": {
+        "bbox_xyxyzz_mm": [
+          114.1,
+          39.425,
+          114.9,
+          41.025,
+          1.595,
+          2.395
+        ],
+        "nonlocal_fr4_gap_mm": 39.05971,
+        "rail_gap_mm": 40.6
+      },
+      "R1031": {
+        "bbox_xyxyzz_mm": [
+          40.84064,
+          50.458,
+          41.64064,
+          52.058,
+          1.595,
+          2.045
+        ],
+        "nonlocal_fr4_gap_mm": 11.85936,
+        "rail_gap_mm": 34.84064
+      },
+      "R2112": {
+        "bbox_xyxyzz_mm": [
+          103.24,
+          28.78,
+          104.44,
+          30.78,
+          1.595,
+          2.045
+        ],
+        "nonlocal_fr4_gap_mm": 45.74,
+        "rail_gap_mm": 51.06
+      },
+      "SPI-OP1001": {
+        "bbox_xyxyzz_mm": [
+          31.625,
+          26.3,
+          41.525,
+          32.3,
+          1.595,
+          3.345
+        ],
+        "nonlocal_fr4_gap_mm": 11.975,
+        "rail_gap_mm": 25.625
+      },
+      "Q2102": {
+        "bbox_xyxyzz_mm": [
+          133.2618,
+          40.64318,
+          136.1618,
+          43.14881,
+          1.6458,
+          2.696
+        ],
+        "nonlocal_fr4_gap_mm": 17.76077,
+        "rail_gap_mm": 19.3382
+      },
+      "U2012": {
+        "bbox_xyxyzz_mm": [
+          123.86,
+          8.1,
+          129.86,
+          13.0,
+          1.595,
+          3.295
+        ],
+        "nonlocal_fr4_gap_mm": 23.64,
+        "rail_gap_mm": 25.64
+      },
+      "C2110": {
+        "bbox_xyxyzz_mm": [
+          105.178,
+          21.36125,
+          105.978,
+          22.96125,
+          1.595,
+          2.395
+        ],
+        "nonlocal_fr4_gap_mm": 47.69331,
+        "rail_gap_mm": 49.522
+      },
+      "R2117": {
+        "bbox_xyxyzz_mm": [
+          142.183,
+          53.71,
+          143.783,
+          54.51,
+          1.595,
+          2.045
+        ],
+        "nonlocal_fr4_gap_mm": 9.7429,
+        "rail_gap_mm": 11.717
+      },
+      "C2007": {
+        "bbox_xyxyzz_mm": [
+          61.0,
+          58.9,
+          62.6,
+          59.7,
+          1.595,
+          2.395
+        ],
+        "nonlocal_fr4_gap_mm": 5.24023,
+        "rail_gap_mm": 55.0
+      },
+      "J2010": {
+        "bbox_xyxyzz_mm": [
+          131.525,
+          -0.5,
+          147.025,
+          12.03,
+          -0.305,
+          6.795
+        ],
+        "nonlocal_fr4_gap_mm": 6.475,
+        "rail_gap_mm": 8.475
+      },
+      "SPI-P1001": {
+        "bbox_xyxyzz_mm": [
+          15.51564,
+          23.7,
+          17.81564,
+          30.3001,
+          1.595,
+          3.045
+        ],
+        "nonlocal_fr4_gap_mm": 9.51564,
+        "rail_gap_mm": 9.51564
+      },
+      "J2009": {
+        "bbox_xyxyzz_mm": [
+          95.85,
+          65.6,
+          109.15,
+          80.5,
+          -0.405,
+          6.595
+        ],
+        "nonlocal_fr4_gap_mm": 38.35,
+        "rail_gap_mm": 46.35
+      },
+      "C1012": {
+        "bbox_xyxyzz_mm": [
+          23.81564,
+          13.303,
+          25.41564,
+          14.103,
+          1.595,
+          2.395
+        ],
+        "nonlocal_fr4_gap_mm": 0.99312,
+        "rail_gap_mm": 17.81564
+      },
+      "U1030": {
+        "bbox_xyxyzz_mm": [
+          32.66283,
+          34.383,
+          39.06845,
+          39.383,
+          1.5758,
+          2.626
+        ],
+        "nonlocal_fr4_gap_mm": 14.43155,
+        "rail_gap_mm": 26.66283
+      },
+      "C2012": {
+        "bbox_xyxyzz_mm": [
+          94.0,
+          37.45,
+          100.1,
+          42.75,
+          1.595,
+          7.995
+        ],
+        "nonlocal_fr4_gap_mm": 36.5,
+        "rail_gap_mm": 55.4
+      },
+      "C1011": {
+        "bbox_xyxyzz_mm": [
+          26.79064,
+          20.533,
+          28.04064,
+          22.533,
+          1.595,
+          2.845
+        ],
+        "nonlocal_fr4_gap_mm": 8.033,
+        "rail_gap_mm": 20.79064
+      },
+      "C2117": {
+        "bbox_xyxyzz_mm": [
+          105.16,
+          16.23,
+          107.66,
+          19.43,
+          1.595,
+          4.095
+        ],
+        "nonlocal_fr4_gap_mm": 45.95366,
+        "rail_gap_mm": 47.84
+      },
+      "CN2002": {
+        "bbox_xyxyzz_mm": [
+          75.7288,
+          48.45006,
+          80.6298,
+          58.35006,
+          -1.905,
+          7.495
+        ],
+        "nonlocal_fr4_gap_mm": 18.2288,
+        "rail_gap_mm": 69.7288
+      },
+      "C2112": {
+        "bbox_xyxyzz_mm": [
+          119.97,
+          28.74621,
+          121.97,
+          29.99621,
+          1.595,
+          2.845
+        ],
+        "nonlocal_fr4_gap_mm": 31.53,
+        "rail_gap_mm": 33.53
+      },
+      "C2114": {
+        "bbox_xyxyzz_mm": [
+          137.8084,
+          48.81099,
+          139.4084,
+          49.611,
+          1.595,
+          2.395
+        ],
+        "nonlocal_fr4_gap_mm": 14.0916,
+        "rail_gap_mm": 16.0916
+      },
+      "R2127": {
+        "bbox_xyxyzz_mm": [
+          137.8084,
+          47.2108,
+          139.4084,
+          48.0108,
+          1.595,
+          2.045
+        ],
+        "nonlocal_fr4_gap_mm": 14.0916,
+        "rail_gap_mm": 16.0916
+      },
+      "C2018": {
+        "bbox_xyxyzz_mm": [
+          103.22,
+          2.65,
+          109.32,
+          7.95,
+          1.595,
+          7.995
+        ],
+        "nonlocal_fr4_gap_mm": 44.18,
+        "rail_gap_mm": 46.18
+      },
+      "CN2013": {
+        "bbox_xyxyzz_mm": [
+          64.4262,
+          36.40751,
+          69.3272,
+          46.30751,
+          -1.905,
+          7.495
+        ],
+        "nonlocal_fr4_gap_mm": 6.9262,
+        "rail_gap_mm": 58.4262
+      },
+      "CN2001": {
+        "bbox_xyxyzz_mm": [
+          75.7288,
+          36.40751,
+          80.6298,
+          46.30751,
+          -1.905,
+          7.495
+        ],
+        "nonlocal_fr4_gap_mm": 18.2288,
+        "rail_gap_mm": 69.7288
+      },
+      "R2113": {
+        "bbox_xyxyzz_mm": [
+          105.95,
+          28.965,
+          107.55,
+          29.765,
+          1.595,
+          2.045
+        ],
+        "nonlocal_fr4_gap_mm": 45.95,
+        "rail_gap_mm": 47.95
+      },
+      "Q2103": {
+        "bbox_xyxyzz_mm": [
+          132.77,
+          49.04718,
+          135.67,
+          51.55281,
+          1.6458,
+          2.696
+        ],
+        "nonlocal_fr4_gap_mm": 17.83,
+        "rail_gap_mm": 19.83
+      },
+      "USPI-P1005": {
+        "bbox_xyxyzz_mm": [
+          48.21064,
+          24.523,
+          51.94064,
+          29.533,
+          1.595,
+          2.615
+        ],
+        "nonlocal_fr4_gap_mm": 1.55936,
+        "rail_gap_mm": 42.21064
+      },
+      "H2001": {
+        "bbox_xyxyzz_mm": [
+          146.13,
+          21.08,
+          148.64,
+          71.88,
+          -1.005,
+          10.195
+        ],
+        "nonlocal_fr4_gap_mm": 4.86,
+        "rail_gap_mm": 6.86
+      },
+      "U1001": {
+        "bbox_xyxyzz_mm": [
+          27.6735,
+          26.2976,
+          30.0735,
+          64.8076,
+          -1.605,
+          10.095
+        ],
+        "nonlocal_fr4_gap_mm": 2.6924,
+        "rail_gap_mm": 21.6735
+      },
+      "L2001": {
+        "bbox_xyxyzz_mm": [
+          123.13,
+          25.42121,
+          127.23,
+          30.04121,
+          1.595,
+          3.595
+        ],
+        "nonlocal_fr4_gap_mm": 26.27,
+        "rail_gap_mm": 28.27
+      },
+      "CN2009": {
+        "bbox_xyxyzz_mm": [
+          58.7574,
+          36.40751,
+          63.6584,
+          46.30751,
+          -1.905,
+          7.495
+        ],
+        "nonlocal_fr4_gap_mm": 1.2574,
+        "rail_gap_mm": 52.7574
+      },
+      "C2144": {
+        "bbox_xyxyzz_mm": [
+          121.97,
+          51.08,
+          123.57,
+          51.88,
+          1.595,
+          2.395
+        ],
+        "nonlocal_fr4_gap_mm": 29.93,
+        "rail_gap_mm": 31.93
+      },
+      "C2107": {
+        "bbox_xyxyzz_mm": [
+          97.69,
+          22.555,
+          99.69,
+          23.805,
+          1.595,
+          2.845
+        ],
+        "nonlocal_fr4_gap_mm": 40.3168,
+        "rail_gap_mm": 55.81
+      },
+      "U2102": {
+        "bbox_xyxyzz_mm": [
+          137.7758,
+          42.116,
+          139.7758,
+          44.21599,
+          1.595,
+          2.695
+        ],
+        "nonlocal_fr4_gap_mm": 14.00373,
+        "rail_gap_mm": 15.7242
+      },
+      "CN2022": {
+        "bbox_xyxyzz_mm": [
+          87.125,
+          60.45677,
+          92.026,
+          70.35677,
+          -1.905,
+          7.495
+        ],
+        "nonlocal_fr4_gap_mm": 29.62699,
+        "rail_gap_mm": 63.474
+      },
+      "U2006": {
+        "bbox_xyxyzz_mm": [
+          105.51702,
+          23.515,
+          111.62298,
+          28.415,
+          1.49558,
+          3.196
+        ],
+        "nonlocal_fr4_gap_mm": 41.87702,
+        "rail_gap_mm": 43.87702
+      },
+      "U2001": {
+        "bbox_xyxyzz_mm": [
+          64.65,
+          -0.5,
+          80.15,
+          17.6,
+          -1.405,
+          9.6951
+        ],
+        "nonlocal_fr4_gap_mm": 7.15,
+        "rail_gap_mm": 58.65
+      },
+      "SPI-P1004": {
+        "bbox_xyxyzz_mm": [
+          50.41564,
+          29.9629,
+          52.71564,
+          36.563,
+          1.595,
+          3.045
+        ],
+        "nonlocal_fr4_gap_mm": 0.78436,
+        "rail_gap_mm": 44.41564
+      },
+      "SPI-P1002": {
+        "bbox_xyxyzz_mm": [
+          50.41564,
+          54.9229,
+          52.71564,
+          61.523,
+          1.595,
+          3.045
+        ],
+        "nonlocal_fr4_gap_mm": 0.78436,
+        "rail_gap_mm": 44.41564
+      },
+      "C2124": {
+        "bbox_xyxyzz_mm": [
+          92.67,
+          17.9,
+          95.87,
+          20.4,
+          1.595,
+          4.095
+        ],
+        "nonlocal_fr4_gap_mm": 35.78392,
+        "rail_gap_mm": 59.63
+      },
+      "R2136": {
+        "bbox_xyxyzz_mm": [
+          132.94,
+          13.9,
+          136.14,
+          15.5,
+          1.595,
+          2.145
+        ],
+        "nonlocal_fr4_gap_mm": 17.38331,
+        "rail_gap_mm": 19.36
+      },
+      "C2143": {
+        "bbox_xyxyzz_mm": [
+          124.97,
+          48.32,
+          126.57,
+          49.12,
+          1.595,
+          2.395
+        ],
+        "nonlocal_fr4_gap_mm": 26.93,
+        "rail_gap_mm": 28.93
+      },
+      "C1013": {
+        "bbox_xyxyzz_mm": [
+          25.12564,
+          20.483,
+          25.92564,
+          22.083,
+          1.595,
+          2.395
+        ],
+        "nonlocal_fr4_gap_mm": 7.98335,
+        "rail_gap_mm": 19.12564
+      },
+      "D2001": {
+        "bbox_xyxyzz_mm": [
+          67.1,
+          20.95,
+          75.1,
+          26.85,
+          1.595,
+          3.905
+        ],
+        "nonlocal_fr4_gap_mm": 9.60117,
+        "rail_gap_mm": 61.1
+      },
+      "C2113": {
+        "bbox_xyxyzz_mm": [
+          111.77,
+          8.63,
+          113.37,
+          11.83,
+          1.595,
+          3.195
+        ],
+        "nonlocal_fr4_gap_mm": 40.13,
+        "rail_gap_mm": 42.13
+      },
+      "C1020": {
+        "bbox_xyxyzz_mm": [
+          22.94564,
+          35.873,
+          26.14564,
+          38.373,
+          1.595,
+          4.095
+        ],
+        "nonlocal_fr4_gap_mm": 16.94564,
+        "rail_gap_mm": 16.94564
+      },
+      "H2002": {
+        "bbox_xyxyzz_mm": [
+          128.35,
+          21.08,
+          130.86,
+          71.88,
+          -1.005,
+          10.195
+        ],
+        "nonlocal_fr4_gap_mm": 22.64,
+        "rail_gap_mm": 24.64
+      },
+      "J2008": {
+        "bbox_xyxyzz_mm": [
+          116.5,
+          74.155,
+          126.5,
+          79.105,
+          1.595,
+          4.555
+        ],
+        "nonlocal_fr4_gap_mm": 27.02469,
+        "rail_gap_mm": 29.0
+      },
+      "U1031": {
+        "bbox_xyxyzz_mm": [
+          32.66283,
+          51.383,
+          39.06845,
+          56.383,
+          1.5758,
+          2.626
+        ],
+        "nonlocal_fr4_gap_mm": 11.117,
+        "rail_gap_mm": 26.66283
+      },
+      "L1002": {
+        "bbox_xyxyzz_mm": [
+          18.84564,
+          23.648,
+          25.44564,
+          30.958,
+          1.595,
+          3.995
+        ],
+        "nonlocal_fr4_gap_mm": 11.16177,
+        "rail_gap_mm": 12.84564
+      },
+      "U2009": {
+        "bbox_xyxyzz_mm": [
+          137.9606,
+          33.269,
+          139.9606,
+          35.36899,
+          1.595,
+          2.695
+        ],
+        "nonlocal_fr4_gap_mm": 13.54207,
+        "rail_gap_mm": 15.5394
+      },
+      "C2103": {
+        "bbox_xyxyzz_mm": [
+          137.8488,
+          40.35299,
+          139.4488,
+          41.15299,
+          1.595,
+          2.395
+        ],
+        "nonlocal_fr4_gap_mm": 15.21919,
+        "rail_gap_mm": 16.0512
+      },
+      "CN2015": {
+        "bbox_xyxyzz_mm": [
+          81.4574,
+          60.45677,
+          86.3584,
+          70.35677,
+          -1.905,
+          7.495
+        ],
+        "nonlocal_fr4_gap_mm": 23.95986,
+        "rail_gap_mm": 69.1416
+      },
+      "R1012": {
+        "bbox_xyxyzz_mm": [
+          16.55564,
+          17.313,
+          18.15564,
+          18.113,
+          1.595,
+          2.045
+        ],
+        "nonlocal_fr4_gap_mm": 6.813,
+        "rail_gap_mm": 10.55564
+      },
+      "R2101": {
+        "bbox_xyxyzz_mm": [
+          137.6765,
+          62.20879,
+          139.2765,
+          63.00879,
+          1.595,
+          2.045
+        ],
+        "nonlocal_fr4_gap_mm": 14.77287,
+        "rail_gap_mm": 16.2235
+      },
+      "CN2020": {
+        "bbox_xyxyzz_mm": [
+          87.125,
+          36.40751,
+          92.026,
+          46.30751,
+          -1.905,
+          7.495
+        ],
+        "nonlocal_fr4_gap_mm": 29.625,
+        "rail_gap_mm": 63.474
+      },
+      "USPI-P1001": {
+        "bbox_xyxyzz_mm": [
+          15.43064,
+          50.495,
+          19.16064,
+          55.505,
+          1.595,
+          2.615
+        ],
+        "nonlocal_fr4_gap_mm": 9.43064,
+        "rail_gap_mm": 9.43064
+      },
+      "CN2007": {
+        "bbox_xyxyzz_mm": [
+          70.09,
+          60.45677,
+          74.991,
+          70.35677,
+          -1.905,
+          7.495
+        ],
+        "nonlocal_fr4_gap_mm": 12.59468,
+        "rail_gap_mm": 64.09
+      },
+      "U2005": {
+        "bbox_xyxyzz_mm": [
+          142.1024,
+          42.0272,
+          144.1024,
+          44.1272,
+          1.595,
+          2.695
+        ],
+        "nonlocal_fr4_gap_mm": 9.8269,
+        "rail_gap_mm": 11.3976
+      },
+      "C2116": {
+        "bbox_xyxyzz_mm": [
+          101.96,
+          16.14,
+          104.46,
+          19.34,
+          1.595,
+          4.095
+        ],
+        "nonlocal_fr4_gap_mm": 44.99839,
+        "rail_gap_mm": 51.04
+      },
+      "CN2021": {
+        "bbox_xyxyzz_mm": [
+          87.125,
+          48.45006,
+          92.026,
+          58.35006,
+          -1.905,
+          7.495
+        ],
+        "nonlocal_fr4_gap_mm": 29.625,
+        "rail_gap_mm": 63.474
+      },
+      "CN2003": {
+        "bbox_xyxyzz_mm": [
+          64.4262,
+          60.45677,
+          69.3272,
+          70.35677,
+          -1.905,
+          7.495
+        ],
+        "nonlocal_fr4_gap_mm": 6.9347,
+        "rail_gap_mm": 58.4262
+      },
+      "CN2019": {
+        "bbox_xyxyzz_mm": [
+          58.7574,
+          60.45677,
+          63.6584,
+          70.35677,
+          -1.905,
+          7.495
+        ],
+        "nonlocal_fr4_gap_mm": 1.3034,
+        "rail_gap_mm": 52.7574
+      },
+      "C2008": {
+        "bbox_xyxyzz_mm": [
+          84.5,
+          59.0,
+          86.1,
+          59.8,
+          1.595,
+          2.395
+        ],
+        "nonlocal_fr4_gap_mm": 27.29469,
+        "rail_gap_mm": 69.4
+      },
+      "C2002": {
+        "bbox_xyxyzz_mm": [
+          69.75,
+          46.9,
+          71.35,
+          47.7,
+          1.595,
+          2.395
+        ],
+        "nonlocal_fr4_gap_mm": 12.31879,
+        "rail_gap_mm": 63.75
+      },
+      "C2020": {
+        "bbox_xyxyzz_mm": [
+          81.76,
+          19.3,
+          82.56,
+          20.9,
+          1.595,
+          2.395
+        ],
+        "nonlocal_fr4_gap_mm": 25.01515,
+        "rail_gap_mm": 72.94
+      },
+      "Q2001": {
+        "bbox_xyxyzz_mm": [
+          81.225,
+          24.825,
+          86.375,
+          30.975,
+          1.595,
+          2.595
+        ],
+        "nonlocal_fr4_gap_mm": 23.725,
+        "rail_gap_mm": 69.125
+      },
+      "L2002": {
+        "bbox_xyxyzz_mm": [
+          110.56,
+          15.535,
+          117.16,
+          22.845,
+          1.595,
+          3.995
+        ],
+        "nonlocal_fr4_gap_mm": 36.42831,
+        "rail_gap_mm": 38.34
+      },
+      "C2123": {
+        "bbox_xyxyzz_mm": [
+          97.42,
+          18.84,
+          100.62,
+          21.34,
+          1.595,
+          4.095
+        ],
+        "nonlocal_fr4_gap_mm": 40.31925,
+        "rail_gap_mm": 54.88
+      },
+      "R2118": {
+        "bbox_xyxyzz_mm": [
+          137.963,
+          36.3588,
+          139.563,
+          37.15879,
+          1.595,
+          2.045
+        ],
+        "nonlocal_fr4_gap_mm": 14.33602,
+        "rail_gap_mm": 15.937
+      },
+      "C2102": {
+        "bbox_xyxyzz_mm": [
+          137.6765,
+          57.3828,
+          139.2765,
+          58.18279,
+          1.595,
+          2.395
+        ],
+        "nonlocal_fr4_gap_mm": 14.88344,
+        "rail_gap_mm": 16.2235
+      },
+      "R2128": {
+        "bbox_xyxyzz_mm": [
+          138.1606,
+          30.00879,
+          139.7606,
+          30.80879,
+          1.595,
+          2.045
+        ],
+        "nonlocal_fr4_gap_mm": 13.7394,
+        "rail_gap_mm": 15.7394
+      },
+      "SPI-P1003": {
+        "bbox_xyxyzz_mm": [
+          50.41564,
+          42.4429,
+          52.71564,
+          49.043,
+          1.595,
+          3.045
+        ],
+        "nonlocal_fr4_gap_mm": 0.78436,
+        "rail_gap_mm": 44.41564
+      },
+      "U2008": {
+        "bbox_xyxyzz_mm": [
+          137.6085,
+          50.4932,
+          139.6085,
+          52.5932,
+          1.595,
+          2.695
+        ],
+        "nonlocal_fr4_gap_mm": 13.8915,
+        "rail_gap_mm": 15.8915
+      },
+      "R2130": {
+        "bbox_xyxyzz_mm": [
+          110.53,
+          29.95,
+          112.13,
+          30.75,
+          1.595,
+          2.045
+        ],
+        "nonlocal_fr4_gap_mm": 41.37,
+        "rail_gap_mm": 43.37
+      },
+      "USPI-P1004": {
+        "bbox_xyxyzz_mm": [
+          48.21064,
+          37.003,
+          51.94064,
+          42.013,
+          1.595,
+          2.615
+        ],
+        "nonlocal_fr4_gap_mm": 1.55936,
+        "rail_gap_mm": 42.21064
+      }
+    },
+    "instruction": "Break off waste, then flush-trim the 0.32 mm nominal tab remnants; no V-score."
+  },
+  "drc": {
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-20T01:04:33",
+    "ignored_checks": [],
+    "included_severities": [
+      "error",
+      "warning",
+      "exclusion"
+    ],
+    "kicad_version": "10.0.8",
+    "schematic_parity": [],
+    "source": "palm_power.kicad_pcb",
+    "unconnected_items": [],
+    "violations": []
+  }
+}

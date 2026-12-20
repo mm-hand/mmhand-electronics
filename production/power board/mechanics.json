@@ -1,0 +1,420 @@
+{
+  "board_sha256": "7b16f34e895ad5df35652e8b412a6d91ec83ea00f71b734e0753e566556a723e",
+  "board_size_mm": [
+    96,
+    80
+  ],
+  "STEP_sha256": "cd147e72462945b552e4d383a3792f77135870189045e712c04b0da4bea15b71",
+  "KiCad": "10.0.8",
+  "carrier_fitted": 141,
+  "assembly_solids": 1433,
+  "top_assembly": [
+    0.0,
+    -0.5,
+    -1.905,
+    96.0,
+    80.5,
+    18.795
+  ],
+  "base_z": 1.595,
+  "under_pico_fitted": 40,
+  "header_pin_stack_top": 12.7,
+  "max_socket_pin_error": 0.0,
+  "max_pico_hole_offset": 0.0,
+  "lift_gap": [
+    2.5,
+    0,
+    "H1"
+  ],
+  "header_lift": null,
+  "clearance": {
+    "components": {
+      "distance": 0.549943,
+      "left": "C5",
+      "right": "CN2",
+      "interference_mm3": []
+    },
+    "Pico_to_underneath": {
+      "distance": 7.350001,
+      "left": 628,
+      "right": "U101",
+      "interference_mm3": []
+    },
+    "Pico_to_sockets": {
+      "distance": 1.902681,
+      "left": 628,
+      "right": "H2",
+      "interference_mm3": []
+    },
+    "Pico_to_fitted": {
+      "distance": 7.350001,
+      "left": 628,
+      "right": "U101",
+      "interference_mm3": []
+    },
+    "headers_to_other": {
+      "distance": 2.198799,
+      "left": 24,
+      "right": "L1",
+      "interference_mm3": []
+    },
+    "bulk_pair": {
+      "distance": 1.19,
+      "left": "C3",
+      "right": "C4",
+      "interference_mm3": []
+    },
+    "bulk_to_neighbour": {
+      "distance": 1.367146,
+      "left": "C3",
+      "right": "R112",
+      "interference_mm3": []
+    },
+    "max_bulk_pair": {
+      "distance": 0.69,
+      "left": "C3",
+      "right": "C4",
+      "interference_mm3": []
+    },
+    "max_bulk_to_neighbour": {
+      "distance": 1.113961,
+      "left": "C3",
+      "right": "R112",
+      "interference_mm3": []
+    }
+  },
+  "buttons": {
+    "BOOT": {
+      "centre": [
+        84.51509,
+        60.94992
+      ],
+      "key": "KEY1_ASM",
+      "top": 14.75,
+      "access": {
+        "distance": 0.639835,
+        "left": "probe",
+        "right": "Pico-298",
+        "interference_mm3": []
+      }
+    },
+    "RESET": {
+      "centre": [
+        77.46492,
+        60.95007
+      ],
+      "key": "KEY2_ASM",
+      "top": 14.75,
+      "access": {
+        "distance": 0.651284,
+        "left": "probe",
+        "right": "Pico-298",
+        "interference_mm3": []
+      }
+    }
+  },
+  "fasteners": {
+    "J1": {
+      "centre": [
+        3.3,
+        18.3
+      ],
+      "drill": 2.5,
+      "head": {
+        "distance": 2.934931,
+        "left": "probe",
+        "right": "U1",
+        "interference_mm3": []
+      },
+      "driver": {
+        "distance": 2.934931,
+        "left": "probe",
+        "right": "U1",
+        "interference_mm3": []
+      },
+      "edge": 1.05,
+      "Pico_driver": {
+        "distance": 64.943461,
+        "left": "probe",
+        "right": 0,
+        "interference_mm3": []
+      }
+    },
+    "J2": {
+      "centre": [
+        92.7,
+        14.85
+      ],
+      "drill": 2.5,
+      "head": {
+        "distance": 4.172344,
+        "left": "probe",
+        "right": "H1",
+        "interference_mm3": []
+      },
+      "driver": {
+        "distance": 1.289168,
+        "left": "probe",
+        "right": "Pico-0",
+        "interference_mm3": []
+      },
+      "edge": 1.05,
+      "Pico_driver": {
+        "distance": 1.289168,
+        "left": "probe",
+        "right": 0,
+        "interference_mm3": []
+      }
+    },
+    "J3": {
+      "centre": [
+        93.15,
+        77.25
+      ],
+      "drill": 2.5,
+      "head": {
+        "distance": 3.483847,
+        "left": "probe",
+        "right": "H1",
+        "interference_mm3": []
+      },
+      "driver": {
+        "distance": 0.839302,
+        "left": "probe",
+        "right": "Pico-0",
+        "interference_mm3": []
+      },
+      "edge": 0.5,
+      "Pico_driver": {
+        "distance": 0.839302,
+        "left": "probe",
+        "right": 0,
+        "interference_mm3": []
+      }
+    },
+    "J4": {
+      "centre": [
+        3.3,
+        76.7
+      ],
+      "drill": 2.5,
+      "head": {
+        "distance": 4.093226,
+        "left": "probe",
+        "right": "CN19",
+        "interference_mm3": []
+      },
+      "driver": {
+        "distance": 4.093226,
+        "left": "probe",
+        "right": "CN19",
+        "interference_mm3": []
+      },
+      "edge": 1.05,
+      "Pico_driver": {
+        "distance": 64.999124,
+        "left": "probe",
+        "right": 0,
+        "interference_mm3": []
+      }
+    }
+  },
+  "plug_access": {
+    "U1": {
+      "model_edge_inset": -0.5,
+      "width": 15.5,
+      "xy_bounds": [
+        6.65,
+        -30,
+        23.15,
+        -0.5
+      ],
+      "to_neighbour": {
+        "distance": 3.75832,
+        "right": "C13"
+      },
+      "axis_to_head_edge_gap": 16.84614,
+      "nearest_head": "J1"
+    },
+    "U3": {
+      "model_edge_inset": -0.485,
+      "width": 12,
+      "xy_bounds": [
+        54.75,
+        -30,
+        67.75,
+        -0.485
+      ],
+      "to_neighbour": {
+        "distance": 3.265,
+        "right": "R114"
+      },
+      "axis_to_head_edge_gap": 27.03591,
+      "nearest_head": "J2"
+    },
+    "J10": {
+      "model_edge_inset": -0.5,
+      "width": 15.5,
+      "xy_bounds": [
+        73.525,
+        -30,
+        90.025,
+        -0.5
+      ],
+      "to_neighbour": {
+        "distance": 6.7168,
+        "right": "R115"
+      },
+      "axis_to_head_edge_gap": 13.33134,
+      "nearest_head": "J2"
+    },
+    "J9": {
+      "model_edge_inset": -0.5,
+      "width": 10.5,
+      "xy_bounds": [
+        39.25,
+        74.5,
+        50.75,
+        110
+      ],
+      "to_neighbour": {
+        "distance": 6.28351,
+        "right": "CN22"
+      },
+      "axis_to_head_edge_gap": 33.7,
+      "nearest_head": "J4"
+    },
+    "J8": {
+      "model_edge_inset": 0.895,
+      "width": 10,
+      "xy_bounds": [
+        58.5,
+        79.105,
+        69.5,
+        110
+      ],
+      "to_neighbour": {
+        "distance": 4.08839,
+        "right": "Pico-0"
+      },
+      "axis_to_head_edge_gap": 21.47264,
+      "nearest_head": "J3"
+    },
+    "Pico_USB": {
+      "model_edge_inset": 3.47749,
+      "width": 16,
+      "xy_bounds": [
+        72.50001,
+        76.52251,
+        89.50001,
+        110
+      ],
+      "to_neighbour": {
+        "distance": 4.642515,
+        "left": "probe",
+        "right": "Male-0",
+        "interference_mm3": [],
+        "board_to_plug_z": 9.825
+      },
+      "axis_to_head_edge_gap": 1.39999,
+      "nearest_head": "J3"
+    }
+  },
+  "min_cable_xy": [
+    3.00001,
+    "J8",
+    "Pico_USB"
+  ],
+  "ports_and_notch": {
+    "slot_width": 14,
+    "depth": 6.25,
+    "corner_radius": 0.8,
+    "plug_width_max": 10.5,
+    "plug_height_max": 5.9,
+    "stop_y": 74.5,
+    "outer_to_edge": 0.5,
+    "plug_below_surface": 0.45,
+    "radial_side_gap": 1.75,
+    "plug_board_clearance": 0.75,
+    "plug_board_clearance_with_reserve": 0.45,
+    "mounting_pad_to_slot_mm": [
+      1.45,
+      1.45
+    ],
+    "J8_mounting_pad_edge": 0.595,
+    "C16_max_to_J9": 1.998006,
+    "usb_shell_centres": [
+      [
+        56.93,
+        6.29
+      ],
+      [
+        65.57,
+        6.29
+      ],
+      [
+        56.93,
+        2.115
+      ],
+      [
+        65.57,
+        2.115
+      ]
+    ],
+    "usb_slot_centre_error": {
+      "1": 0.005,
+      "2": 0.005,
+      "3": 0.007071,
+      "4": 0.007071
+    },
+    "port_intersections_to_substrate_mm3": {
+      "U3": 0.0,
+      "U1": 0.04263451,
+      "J9": 0.0,
+      "J10": 0.0,
+      "J8": 0.0
+    },
+    "XT60_guide_slots": [
+      0.85,
+      1.95
+    ],
+    "XT60_power_hole": 2.95,
+    "XT60_fork_contacts": [
+      [
+        7.95,
+        10.50104,
+        -0.0,
+        8.45,
+        10.65,
+        1.196867
+      ],
+      [
+        7.95,
+        8.65,
+        -0.0,
+        8.45,
+        8.79896,
+        1.196867
+      ],
+      [
+        21.35,
+        8.65,
+        -0.0,
+        21.85,
+        8.79896,
+        1.196867
+      ],
+      [
+        21.35,
+        10.50104,
+        -0.0,
+        21.85,
+        10.65,
+        1.196867
+      ]
+    ],
+    "XT60_manual_fit_required": true,
+    "plug_source": "https://www.china-amass.com/biao/649.html",
+    "plug_drawing": "https://www.china-amass.com/public/upload/20260911/AD7818F4-73EB-47f5-AFE3-C21FFFEAA085.png"
+  }
+}

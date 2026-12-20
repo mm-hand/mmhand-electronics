@@ -1,0 +1,400 @@
+{
+  "revision": "R2",
+  "pcb_sha256": "7b16f34e895ad5df35652e8b412a6d91ec83ea00f71b734e0753e566556a723e",
+  "plugin": "Bouni JLCPCB Tools 2026.04.03",
+  "kicad": "10.0.8",
+  "checks": {
+    "violations": 0,
+    "unconnected_items": 0,
+    "ignored_checks": 0,
+    "drc_exclusions": 0,
+    "schematic_parity": 0,
+    "erc": 0,
+    "erc_ignored": 0,
+    "erc_exclusions": 0
+  },
+  "cam": {
+    "independent": {
+      "CuTop": {
+        "cli": "power_board-F_Cu.gbr",
+        "exact_primitives": true,
+        "exact_except_dates": true,
+        "cli_only_verified_npth_flashes": 0
+      },
+      "CuIn1": {
+        "cli": "power_board-In1_Cu.gbr",
+        "exact_primitives": true,
+        "exact_except_dates": true,
+        "cli_only_verified_npth_flashes": 0
+      },
+      "CuIn2": {
+        "cli": "power_board-In2_Cu.gbr",
+        "exact_primitives": true,
+        "exact_except_dates": true,
+        "cli_only_verified_npth_flashes": 0
+      },
+      "CuBottom": {
+        "cli": "power_board-B_Cu.gbr",
+        "exact_primitives": true,
+        "exact_except_dates": true,
+        "cli_only_verified_npth_flashes": 0
+      },
+      "MaskTop": {
+        "cli": "power_board-F_Mask.gbr",
+        "exact_primitives": false,
+        "exact_except_dates": false,
+        "cli_only_verified_npth_flashes": 6
+      },
+      "MaskBottom": {
+        "cli": "power_board-B_Mask.gbr",
+        "exact_primitives": true,
+        "exact_except_dates": true,
+        "cli_only_verified_npth_flashes": 0
+      },
+      "PasteTop": {
+        "cli": "power_board-F_Paste.gbr",
+        "exact_primitives": true,
+        "exact_except_dates": true,
+        "cli_only_verified_npth_flashes": 0
+      },
+      "PasteBottom": {
+        "cli": "power_board-B_Paste.gbr",
+        "exact_primitives": true,
+        "exact_except_dates": true,
+        "cli_only_verified_npth_flashes": 0
+      },
+      "SilkTop": {
+        "cli": "power_board-F_Silkscreen.gbr",
+        "exact_primitives": true,
+        "exact_except_dates": true,
+        "cli_only_verified_npth_flashes": 0
+      },
+      "SilkBottom": {
+        "cli": "power_board-B_Silkscreen.gbr",
+        "exact_primitives": true,
+        "exact_except_dates": true,
+        "cli_only_verified_npth_flashes": 0
+      },
+      "EdgeCuts": {
+        "cli": "power_board-Edge_Cuts.gbr",
+        "exact_primitives": true,
+        "exact_except_dates": true,
+        "cli_only_verified_npth_flashes": 0,
+        "j9": {
+          "feature": "J9 open notch",
+          "width_mm": 14,
+          "depth_mm": 6.25,
+          "radii_mm": [
+            0.8,
+            0.8
+          ],
+          "power_board_top_left_mm": [
+            38,
+            73.75,
+            52,
+            80
+          ],
+          "power_board_centers_mm": [
+            [
+              38.8,
+              74.55
+            ],
+            [
+              51.2,
+              74.55
+            ]
+          ],
+          "gerber_offset_mm": [
+            0.0,
+            0.0
+          ],
+          "gerber_segments_xy_center_mode": [
+            [
+              [
+                38.0,
+                0.0
+              ],
+              [
+                38.0,
+                5.45
+              ],
+              null,
+              1
+            ],
+            [
+              [
+                38.0,
+                5.45
+              ],
+              [
+                38.8,
+                6.25
+              ],
+              [
+                38.8,
+                5.45
+              ],
+              2
+            ],
+            [
+              [
+                38.8,
+                6.25
+              ],
+              [
+                51.2,
+                6.25
+              ],
+              null,
+              1
+            ],
+            [
+              [
+                51.2,
+                6.25
+              ],
+              [
+                52.0,
+                5.45
+              ],
+              [
+                51.2,
+                5.45
+              ],
+              2
+            ],
+            [
+              [
+                52.0,
+                5.45
+              ],
+              [
+                52.0,
+                0.0
+              ],
+              null,
+              1
+            ]
+          ],
+          "unbridged": true,
+          "endpoint_degrees": 2,
+          "coordinate_tolerance_mm": 1e-05
+        }
+      },
+      "PTH": {
+        "cli": "power_board-PTH.drl",
+        "exact_except_dates": true,
+        "slots": 6
+      },
+      "NPTH": {
+        "cli": "power_board-NPTH.drl",
+        "exact_except_dates": true,
+        "slots": 0
+      }
+    },
+    "drill": {
+      "PTH": 368,
+      "NPTH": 6
+    },
+    "members": [
+      "power_board-CuBottom.gbr",
+      "power_board-CuIn1.gbr",
+      "power_board-CuIn2.gbr",
+      "power_board-CuTop.gbr",
+      "power_board-EdgeCuts.gbr",
+      "power_board-MaskBottom.gbr",
+      "power_board-MaskTop.gbr",
+      "power_board-NPTH-drl_map.pdf",
+      "power_board-NPTH.drl",
+      "power_board-PTH-drl_map.pdf",
+      "power_board-PTH.drl",
+      "power_board-PasteBottom.gbr",
+      "power_board-PasteTop.gbr",
+      "power_board-SilkBottom.gbr",
+      "power_board-SilkTop.gbr"
+    ],
+    "crc": true,
+    "copper_layers": 4,
+    "baseline_match": null
+  },
+  "assembly": {
+    "counts": {
+      "smt": 115,
+      "manual": 26
+    },
+    "codes": {
+      "C1": "C1591",
+      "C10": "C1591",
+      "C102": "C1591",
+      "C103": "C1591",
+      "C104": "C440198",
+      "C105": "C1591",
+      "C106": "C1591",
+      "C107": "C440198",
+      "C108": "C1591",
+      "C109": "C1779",
+      "C11": "C1591",
+      "C110": "C1591",
+      "C111": "C21122",
+      "C112": "C440198",
+      "C113": "C1872",
+      "C114": "C1591",
+      "C115": "C1591",
+      "C116": "C90142",
+      "C117": "C90142",
+      "C118": "C318672",
+      "C119": "C1591",
+      "C12": "C20044610",
+      "C120": "C1591",
+      "C121": "C1591",
+      "C123": "C778721",
+      "C124": "C778721",
+      "C125": "C1591",
+      "C127": "C778721",
+      "C13": "C20044610",
+      "C131": "C1591",
+      "C132": "C15849",
+      "C133": "C1591",
+      "C134": "C15849",
+      "C135": "C1591",
+      "C136": "C15849",
+      "C14": "C20044610",
+      "C15": "C20044610",
+      "C17": "C20044610",
+      "C18": "C20044610",
+      "C19": "C20044610",
+      "C2": "C1591",
+      "C20": "C1591",
+      "C5": "C1591",
+      "C6": "C1591",
+      "C7": "C1591",
+      "C8": "C1591",
+      "C9": "C1591",
+      "D1": "C2996487",
+      "D2": "C2827688",
+      "D3": "C2996487",
+      "J8": "C160407",
+      "L1": "C36409",
+      "L2": "C18734458",
+      "Q1": "C348543",
+      "Q101": "C545533",
+      "Q102": "C545533",
+      "Q103": "C545533",
+      "Q104": "C545533",
+      "R101": "C98220",
+      "R102": "C98220",
+      "R103": "C98220",
+      "R104": "C98220",
+      "R105": "C98220",
+      "R106": "C98220",
+      "R107": "C98220",
+      "R108": "C98220",
+      "R109": "C4184",
+      "R110": "C4184",
+      "R111": "C137586",
+      "R112": "C17695",
+      "R113": "C25811",
+      "R114": "C23186",
+      "R115": "C23186",
+      "R116": "C98220",
+      "R117": "C98220",
+      "R118": "C98220",
+      "R119": "C98220",
+      "R120": "C25818",
+      "R121": "C25803",
+      "R122": "C22935",
+      "R123": "C98220",
+      "R124": "C98220",
+      "R125": "C98220",
+      "R126": "C98220",
+      "R127": "C4184",
+      "R128": "C4184",
+      "R129": "C137700",
+      "R130": "C183219",
+      "R136": "C17909",
+      "R6": "C25803",
+      "R7": "C22859",
+      "U10": "C7833",
+      "U101": "C88039",
+      "U102": "C88039",
+      "U11": "C7833",
+      "U12": "C12084",
+      "U2": "C2941042",
+      "U3": "C165948",
+      "U30": "C2649810",
+      "U31": "C2649810",
+      "U32": "C2649810",
+      "U4": "C7833",
+      "U5": "C7833",
+      "U6": "C509398",
+      "U7": "C163219",
+      "U8": "C88039",
+      "U9": "C88039",
+      "C16": "C49232905",
+      "C3": "C49232905",
+      "C4": "C49232905",
+      "CN1": "C293315",
+      "CN10": "C293315",
+      "CN11": "C293315",
+      "CN12": "C293315",
+      "CN13": "C293315",
+      "CN15": "C293315",
+      "CN17": "C293315",
+      "CN18": "C293315",
+      "CN19": "C293315",
+      "CN2": "C293315",
+      "CN20": "C293315",
+      "CN21": "C293315",
+      "CN22": "C293315",
+      "CN3": "C293315",
+      "CN5": "C293315",
+      "CN6": "C293315",
+      "CN7": "C293315",
+      "CN9": "C293315",
+      "H1": "C2905423",
+      "H2": "C2905423",
+      "J10": "C19268030",
+      "J9": "C2913282",
+      "U1": "C98732",
+      "R152": "C98220",
+      "R153": "C98220",
+      "C143": "C1591",
+      "C144": "C1591",
+      "C145": "C1591",
+      "U40": "C397142",
+      "U41": "C397142",
+      "U42": "C2864432"
+    },
+    "corrections": 9,
+    "post_depanel": [
+      "J10",
+      "J9",
+      "U1"
+    ],
+    "max_xy_error_mm": 1.4210854715202004e-14,
+    "max_angle_error_deg": 0,
+    "excluded": [
+      "J1",
+      "J2",
+      "J3",
+      "J4"
+    ]
+  },
+  "step": {
+    "matched": 141,
+    "bytes": 19234382,
+    "missing": [],
+    "issues": []
+  },
+  "outputs": {
+    "production/power board/BOM-power_board-full.csv": "e33f1c94d7b94578e1a1d540c3cf6148c42902f52d538fb232a85d287897052a",
+    "production/power board/BOM-power_board.csv": "e1cacd3783dd7aa55614e26a5046b5994c45dbb4766a8918526d834d01217071",
+    "production/power board/CPL-power_board.csv": "d781fb15217feb5a1f06e0a88e9541bedb76bbfa5862e04686411b82ad471c5c",
+    "production/power board/GERBER-power_board.zip": "c041dacb0b46d97a388d10a0e93af3b7de042da2a725c17b3045ed5ddd51c9c3",
+    "production/power board/manual_assembly.csv": "0e33ef7fb2a181e090ee7c24aa15779a1452179b1c8eba10551da608d062fd02",
+    "production/power board/netlist.ipc": "a54e0e293b2a972a16352356af72a7116d281f6548c96df315b54e6fb2599a36",
+    "3d/power board/power_board.step": "5cb7995611085961b8f87bc2e9cffc3a5f62f7b6125b7503758a429565b736fa"
+  },
+  "status": "PASS",
+  "hash_scope": "PCB SHA256 uses repository model paths; other V10 copy differs only in relative 3D model paths."
+}

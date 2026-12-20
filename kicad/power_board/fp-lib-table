@@ -14,4 +14,11 @@
     (options "")
     (descr "Locally adapted connector silkscreen")
   )
+  (lib
+    (name "Library")
+    (type "KiCad")
+    (uri "${KIPRJMOD}/Library.pretty")
+    (options "")
+    (descr "")
+  )
 )

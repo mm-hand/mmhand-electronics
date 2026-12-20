@@ -2629,8 +2629,7 @@
       (effects
         (font
           (size 1.27 1.27)
-        )
-        hide
+        ) hide
       )
     )
     (property "Datasheet" "https://www.lcsc.com/datasheet/C7543698.pdf"
@@ -2638,8 +2637,7 @@
       (effects
         (font
           (size 1.27 1.27)
-        )
-        hide
+        ) hide
       )
     )
     (property "Manufacturer" "HUASHUO(华朔)"
@@ -2647,8 +2645,7 @@
       (effects
         (font
           (size 1.27 1.27)
-        )
-        hide
+        ) hide
       )
     )
     (property "MPN" "HSBA6076"
@@ -2656,8 +2653,7 @@
       (effects
         (font
           (size 1.27 1.27)
-        )
-        hide
+        ) hide
       )
     )
     (property "LCSC Part" "C7543698"
@@ -2665,8 +2661,7 @@
       (effects
         (font
           (size 1.27 1.27)
-        )
-        hide
+        ) hide
       )
     )
     (property "ki_keywords" "MOSFETs"
@@ -2674,8 +2669,7 @@
       (effects
         (font
           (size 1.27 1.27)
-        )
-        hide
+        ) hide
       )
     )
     (symbol "HSBA6076_15_15_15_15_0_1"
@@ -3082,8 +3076,7 @@
       (effects
         (font
           (size 1.27 1.27)
-        )
-        hide
+        ) hide
       )
     )
     (property "Datasheet" "https://lcsc.com/product-detail/PMIC-Supervisors_TI_TPS2490DGSR_TPS2490DGSR_C139631.html"
@@ -3091,8 +3084,7 @@
       (effects
         (font
           (size 1.27 1.27)
-        )
-        hide
+        ) hide
       )
     )
     (property "Manufacturer" "TI(德州仪器)"
@@ -3100,8 +3092,7 @@
       (effects
         (font
           (size 1.27 1.27)
-        )
-        hide
+        ) hide
       )
     )
     (property "MPN" "TPS2490DGSR"
@@ -3109,8 +3100,7 @@
       (effects
         (font
           (size 1.27 1.27)
-        )
-        hide
+        ) hide
       )
     )
     (property "LCSC Part" "C139631"
@@ -3118,8 +3108,7 @@
       (effects
         (font
           (size 1.27 1.27)
-        )
-        hide
+        ) hide
       )
     )
     (property "ki_keywords" "Monitors & Reset Circuits"
@@ -3127,8 +3116,7 @@
       (effects
         (font
           (size 1.27 1.27)
-        )
-        hide
+        ) hide
       )
     )
     (symbol "TPS2490DGSR_17_17_17_17_0_1"
@@ -3360,8 +3348,7 @@
       (effects
         (font
           (size 1.27 1.27)
-        )
-        hide
+        ) hide
       )
     )
     (property "Datasheet" "https://lcsc.com/product-detail/MOSFET_HY4008W_C111008.html"
@@ -3369,8 +3356,7 @@
       (effects
         (font
           (size 1.27 1.27)
-        )
-        hide
+        ) hide
       )
     )
     (property "Manufacturer" "HUAYI(华羿微)"
@@ -3378,8 +3364,7 @@
       (effects
         (font
           (size 1.27 1.27)
-        )
-        hide
+        ) hide
       )
     )
     (property "MPN" "HY4008W"
@@ -3387,8 +3372,7 @@
       (effects
         (font
           (size 1.27 1.27)
-        )
-        hide
+        ) hide
       )
     )
     (property "LCSC Part" "C111008"
@@ -3396,8 +3380,7 @@
       (effects
         (font
           (size 1.27 1.27)
-        )
-        hide
+        ) hide
       )
     )
     (property "ki_keywords" "MOSFETs"
@@ -3405,8 +3388,7 @@
       (effects
         (font
           (size 1.27 1.27)
-        )
-        hide
+        ) hide
       )
     )
     (symbol "HY4008W_18_18_18_18_0_1"
@@ -4324,8 +4306,7 @@
       (effects
         (font
           (size 1.27 1.27)
-        )
-        hide
+        ) hide
       )
     )
     (property "Datasheet" "https://www.lcsc.com/datasheet/C286228.pdf"
@@ -4333,8 +4314,7 @@
       (effects
         (font
           (size 1.27 1.27)
-        )
-        hide
+        ) hide
       )
     )
     (property "Manufacturer" "XSD(鑫顺达)"
@@ -4342,8 +4322,7 @@
       (effects
         (font
           (size 1.27 1.27)
-        )
-        hide
+        ) hide
       )
     )
     (property "MPN" "XSD309-067"
@@ -4351,8 +4330,7 @@
       (effects
         (font
           (size 1.27 1.27)
-        )
-        hide
+        ) hide
       )
     )
     (property "LCSC Part" "C286228"
@@ -4360,8 +4338,7 @@
       (effects
         (font
           (size 1.27 1.27)
-        )
-        hide
+        ) hide
       )
     )
     (property "ki_keywords" "Heat Sinks"
@@ -4369,8 +4346,7 @@
       (effects
         (font
           (size 1.27 1.27)
-        )
-        hide
+        ) hide
       )
     )
     (symbol "XSD309_067_24_0_1"
@@ -5695,7 +5671,8 @@
       )
       (pin passive line
         (at 2.54 -5.08 90)
-        (length 2.54) (hide yes)
+        (length 2.54)
+        (hide yes)
         (name "S"
           (effects
             (font
@@ -5713,7 +5690,8 @@
       )
       (pin passive line
         (at 2.54 -5.08 90)
-        (length 2.54) (hide yes)
+        (length 2.54)
+        (hide yes)
         (name "S"
           (effects
             (font
@@ -5854,6 +5832,934 @@
           (effects
             (font
               (size 1.27 1.27)
+            )
+          )
+        )
+      )
+    )
+    (embedded_fonts no)
+  )
+  (symbol "SN74CB3Q3257PWR"
+    (pin_names
+      (offset 1.016)
+    )
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (duplicate_pin_numbers_are_jumpers no)
+    (property "Reference" "U"
+      (at 0 24.13 0)
+      (effects
+        (font
+          (size 1.21 1.21)
+        )
+      )
+    )
+    (property "Value" "SN74CB3Q3257PWR"
+      (at 0 21.59 0)
+      (effects
+        (font
+          (size 1.08 1.08)
+        )
+      )
+    )
+    (property "Footprint" "Package_SO:TSSOP-16_4.4x5mm_P0.65mm"
+      (at 0 0 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.21 1.21)
+        )
+      )
+    )
+    (property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74cb3q3257.pdf"
+      (at 0 0 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.21 1.21)
+        )
+      )
+    )
+    (property "Description" "4-channel bidirectional 2:1 FET bus switch, active-low OE, PW-16"
+      (at 0 0 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.21 1.21)
+        )
+      )
+    )
+    (property "Manufacturer" "Texas Instruments"
+      (at 0 0 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.21 1.21)
+        )
+      )
+    )
+    (property "MPN" "SN74CB3Q3257PWR"
+      (at 0 0 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.21 1.21)
+        )
+      )
+    )
+    (property "LCSC" "C397142"
+      (at 0 0 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.21 1.21)
+        )
+      )
+    )
+    (property "JLCPCB Part" "C397142"
+      (at 0 0 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.21 1.21)
+        )
+      )
+    )
+    (property "LCSC Part #" "C397142"
+      (at 0 0 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.21 1.21)
+        )
+      )
+    )
+    (property "LCSC Part" "C397142"
+      (at 0 0 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.21 1.21)
+        )
+      )
+    )
+    (symbol "SN74CB3Q3257PWR_0_1"
+      (rectangle
+        (start -10.16 19.05)
+        (end 10.16 -19.05)
+        (stroke
+          (width 0.254)
+          (type default)
+        )
+        (fill
+          (type background)
+        )
+      )
+    )
+    (symbol "SN74CB3Q3257PWR_1_1"
+      (circle
+        (center -3.175 7.62)
+        (radius 0.32)
+        (stroke
+          (width 0.17)
+          (type default)
+        )
+        (fill
+          (type none)
+        )
+      )
+      (polyline
+        (pts
+          (xy -3.495 7.62)
+          (xy -5.55 7.62)
+        )
+        (stroke
+          (width 0.17)
+          (type default)
+        )
+        (fill
+          (type none)
+        )
+      )
+      (circle
+        (center 2.54 8.89)
+        (radius 0.32)
+        (stroke
+          (width 0.17)
+          (type default)
+        )
+        (fill
+          (type none)
+        )
+      )
+      (polyline
+        (pts
+          (xy 2.86 8.89)
+          (xy 4.9 8.89)
+        )
+        (stroke
+          (width 0.17)
+          (type default)
+        )
+        (fill
+          (type none)
+        )
+      )
+      (circle
+        (center 2.54 6.35)
+        (radius 0.32)
+        (stroke
+          (width 0.17)
+          (type default)
+        )
+        (fill
+          (type none)
+        )
+      )
+      (polyline
+        (pts
+          (xy 2.86 6.35)
+          (xy 4.9 6.35)
+        )
+        (stroke
+          (width 0.17)
+          (type default)
+        )
+        (fill
+          (type none)
+        )
+      )
+      (polyline
+        (pts
+          (xy -2.855 7.62)
+          (xy 2.225 8.82)
+        )
+        (stroke
+          (width 0.18)
+          (type default)
+        )
+        (fill
+          (type none)
+        )
+      )
+      (circle
+        (center -3.175 1.27)
+        (radius 0.32)
+        (stroke
+          (width 0.17)
+          (type default)
+        )
+        (fill
+          (type none)
+        )
+      )
+      (polyline
+        (pts
+          (xy -3.495 1.27)
+          (xy -5.55 1.27)
+        )
+        (stroke
+          (width 0.17)
+          (type default)
+        )
+        (fill
+          (type none)
+        )
+      )
+      (circle
+        (center 2.54 2.54)
+        (radius 0.32)
+        (stroke
+          (width 0.17)
+          (type default)
+        )
+        (fill
+          (type none)
+        )
+      )
+      (polyline
+        (pts
+          (xy 2.86 2.54)
+          (xy 4.9 2.54)
+        )
+        (stroke
+          (width 0.17)
+          (type default)
+        )
+        (fill
+          (type none)
+        )
+      )
+      (circle
+        (center 2.54 0.0)
+        (radius 0.32)
+        (stroke
+          (width 0.17)
+          (type default)
+        )
+        (fill
+          (type none)
+        )
+      )
+      (polyline
+        (pts
+          (xy 2.86 0.0)
+          (xy 4.9 0.0)
+        )
+        (stroke
+          (width 0.17)
+          (type default)
+        )
+        (fill
+          (type none)
+        )
+      )
+      (polyline
+        (pts
+          (xy -2.855 1.27)
+          (xy 2.225 2.47)
+        )
+        (stroke
+          (width 0.18)
+          (type default)
+        )
+        (fill
+          (type none)
+        )
+      )
+      (circle
+        (center -3.175 -5.08)
+        (radius 0.32)
+        (stroke
+          (width 0.17)
+          (type default)
+        )
+        (fill
+          (type none)
+        )
+      )
+      (polyline
+        (pts
+          (xy -3.495 -5.08)
+          (xy -5.55 -5.08)
+        )
+        (stroke
+          (width 0.17)
+          (type default)
+        )
+        (fill
+          (type none)
+        )
+      )
+      (circle
+        (center 2.54 -3.81)
+        (radius 0.32)
+        (stroke
+          (width 0.17)
+          (type default)
+        )
+        (fill
+          (type none)
+        )
+      )
+      (polyline
+        (pts
+          (xy 2.86 -3.81)
+          (xy 4.9 -3.81)
+        )
+        (stroke
+          (width 0.17)
+          (type default)
+        )
+        (fill
+          (type none)
+        )
+      )
+      (circle
+        (center 2.54 -6.35)
+        (radius 0.32)
+        (stroke
+          (width 0.17)
+          (type default)
+        )
+        (fill
+          (type none)
+        )
+      )
+      (polyline
+        (pts
+          (xy 2.86 -6.35)
+          (xy 4.9 -6.35)
+        )
+        (stroke
+          (width 0.17)
+          (type default)
+        )
+        (fill
+          (type none)
+        )
+      )
+      (polyline
+        (pts
+          (xy -2.855 -5.08)
+          (xy 2.225 -3.88)
+        )
+        (stroke
+          (width 0.18)
+          (type default)
+        )
+        (fill
+          (type none)
+        )
+      )
+      (circle
+        (center -3.175 -11.43)
+        (radius 0.32)
+        (stroke
+          (width 0.17)
+          (type default)
+        )
+        (fill
+          (type none)
+        )
+      )
+      (polyline
+        (pts
+          (xy -3.495 -11.43)
+          (xy -5.55 -11.43)
+        )
+        (stroke
+          (width 0.17)
+          (type default)
+        )
+        (fill
+          (type none)
+        )
+      )
+      (circle
+        (center 2.54 -10.16)
+        (radius 0.32)
+        (stroke
+          (width 0.17)
+          (type default)
+        )
+        (fill
+          (type none)
+        )
+      )
+      (polyline
+        (pts
+          (xy 2.86 -10.16)
+          (xy 4.9 -10.16)
+        )
+        (stroke
+          (width 0.17)
+          (type default)
+        )
+        (fill
+          (type none)
+        )
+      )
+      (circle
+        (center 2.54 -12.7)
+        (radius 0.32)
+        (stroke
+          (width 0.17)
+          (type default)
+        )
+        (fill
+          (type none)
+        )
+      )
+      (polyline
+        (pts
+          (xy 2.86 -12.7)
+          (xy 4.9 -12.7)
+        )
+        (stroke
+          (width 0.17)
+          (type default)
+        )
+        (fill
+          (type none)
+        )
+      )
+      (polyline
+        (pts
+          (xy -2.855 -11.43)
+          (xy 2.225 -10.23)
+        )
+        (stroke
+          (width 0.18)
+          (type default)
+        )
+        (fill
+          (type none)
+        )
+      )
+      (pin input line
+        (at -12.7 16.51 0)
+        (length 2.54)
+        (name "S"
+          (effects
+            (font
+              (size 1.08 1.08)
+            )
+          )
+        )
+        (number "1"
+          (effects
+            (font
+              (size 1.02 1.02)
+            )
+          )
+        )
+      )
+      (pin passive line
+        (at 12.7 8.89 180)
+        (length 2.54)
+        (name "1B1"
+          (effects
+            (font
+              (size 1.08 1.08)
+            )
+          )
+        )
+        (number "2"
+          (effects
+            (font
+              (size 1.02 1.02)
+            )
+          )
+        )
+      )
+      (pin passive line
+        (at 12.7 6.35 180)
+        (length 2.54)
+        (name "1B2"
+          (effects
+            (font
+              (size 1.08 1.08)
+            )
+          )
+        )
+        (number "3"
+          (effects
+            (font
+              (size 1.02 1.02)
+            )
+          )
+        )
+      )
+      (pin passive line
+        (at -12.7 7.62 0)
+        (length 2.54)
+        (name "1A"
+          (effects
+            (font
+              (size 1.08 1.08)
+            )
+          )
+        )
+        (number "4"
+          (effects
+            (font
+              (size 1.02 1.02)
+            )
+          )
+        )
+      )
+      (pin passive line
+        (at 12.7 2.54 180)
+        (length 2.54)
+        (name "2B1"
+          (effects
+            (font
+              (size 1.08 1.08)
+            )
+          )
+        )
+        (number "5"
+          (effects
+            (font
+              (size 1.02 1.02)
+            )
+          )
+        )
+      )
+      (pin passive line
+        (at 12.7 0.0 180)
+        (length 2.54)
+        (name "2B2"
+          (effects
+            (font
+              (size 1.08 1.08)
+            )
+          )
+        )
+        (number "6"
+          (effects
+            (font
+              (size 1.02 1.02)
+            )
+          )
+        )
+      )
+      (pin passive line
+        (at -12.7 1.27 0)
+        (length 2.54)
+        (name "2A"
+          (effects
+            (font
+              (size 1.08 1.08)
+            )
+          )
+        )
+        (number "7"
+          (effects
+            (font
+              (size 1.02 1.02)
+            )
+          )
+        )
+      )
+      (pin power_in line
+        (at -12.7 -16.51 0)
+        (length 2.54)
+        (name "GND"
+          (effects
+            (font
+              (size 1.08 1.08)
+            )
+          )
+        )
+        (number "8"
+          (effects
+            (font
+              (size 1.02 1.02)
+            )
+          )
+        )
+      )
+      (pin passive line
+        (at -12.7 -5.08 0)
+        (length 2.54)
+        (name "3A"
+          (effects
+            (font
+              (size 1.08 1.08)
+            )
+          )
+        )
+        (number "9"
+          (effects
+            (font
+              (size 1.02 1.02)
+            )
+          )
+        )
+      )
+      (pin passive line
+        (at 12.7 -6.35 180)
+        (length 2.54)
+        (name "3B2"
+          (effects
+            (font
+              (size 1.08 1.08)
+            )
+          )
+        )
+        (number "10"
+          (effects
+            (font
+              (size 1.02 1.02)
+            )
+          )
+        )
+      )
+      (pin passive line
+        (at 12.7 -3.81 180)
+        (length 2.54)
+        (name "3B1"
+          (effects
+            (font
+              (size 1.08 1.08)
+            )
+          )
+        )
+        (number "11"
+          (effects
+            (font
+              (size 1.02 1.02)
+            )
+          )
+        )
+      )
+      (pin passive line
+        (at -12.7 -11.43 0)
+        (length 2.54)
+        (name "4A"
+          (effects
+            (font
+              (size 1.08 1.08)
+            )
+          )
+        )
+        (number "12"
+          (effects
+            (font
+              (size 1.02 1.02)
+            )
+          )
+        )
+      )
+      (pin passive line
+        (at 12.7 -12.7 180)
+        (length 2.54)
+        (name "4B2"
+          (effects
+            (font
+              (size 1.08 1.08)
+            )
+          )
+        )
+        (number "13"
+          (effects
+            (font
+              (size 1.02 1.02)
+            )
+          )
+        )
+      )
+      (pin passive line
+        (at 12.7 -10.16 180)
+        (length 2.54)
+        (name "4B1"
+          (effects
+            (font
+              (size 1.08 1.08)
+            )
+          )
+        )
+        (number "14"
+          (effects
+            (font
+              (size 1.02 1.02)
+            )
+          )
+        )
+      )
+      (pin input line
+        (at -12.7 12.7 0)
+        (length 2.54)
+        (name "~{OE}"
+          (effects
+            (font
+              (size 1.08 1.08)
+            )
+          )
+        )
+        (number "15"
+          (effects
+            (font
+              (size 1.02 1.02)
+            )
+          )
+        )
+      )
+      (pin power_in line
+        (at 12.7 16.51 180)
+        (length 2.54)
+        (name "VCC"
+          (effects
+            (font
+              (size 1.08 1.08)
+            )
+          )
+        )
+        (number "16"
+          (effects
+            (font
+              (size 1.02 1.02)
+            )
+          )
+        )
+      )
+    )
+    (embedded_fonts no)
+  )
+  (symbol "TLV810EA29DBZR"
+    (pin_names
+      (offset 1.016)
+    )
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (duplicate_pin_numbers_are_jumpers no)
+    (property "Reference" "U"
+      (at 0 11.43 0)
+      (effects
+        (font
+          (size 1.21 1.21)
+        )
+      )
+    )
+    (property "Value" "TLV810EA29DBZR"
+      (at 0 8.89 0)
+      (effects
+        (font
+          (size 1.08 1.08)
+        )
+      )
+    )
+    (property "Footprint" "Package_TO_SOT_SMD:SOT-23-3"
+      (at 0 0 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.21 1.21)
+        )
+      )
+    )
+    (property "Datasheet" "https://www.ti.com/lit/ds/symlink/tlv810e.pdf"
+      (at 0 0 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.21 1.21)
+        )
+      )
+    )
+    (property "Description" "2.93 V, 200 ms nominal supervisor, active-high push-pull RESET, standard DBZ-3"
+      (at 0 0 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.21 1.21)
+        )
+      )
+    )
+    (property "Manufacturer" "Texas Instruments"
+      (at 0 0 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.21 1.21)
+        )
+      )
+    )
+    (property "MPN" "TLV810EA29DBZR"
+      (at 0 0 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.21 1.21)
+        )
+      )
+    )
+    (property "LCSC" "C2864432"
+      (at 0 0 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.21 1.21)
+        )
+      )
+    )
+    (property "JLCPCB Part" "C2864432"
+      (at 0 0 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.21 1.21)
+        )
+      )
+    )
+    (property "LCSC Part #" "C2864432"
+      (at 0 0 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.21 1.21)
+        )
+      )
+    )
+    (property "LCSC Part" "C2864432"
+      (at 0 0 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.21 1.21)
+        )
+      )
+    )
+    (symbol "TLV810EA29DBZR_0_1"
+      (rectangle
+        (start -10.16 6.35)
+        (end 10.16 -6.35)
+        (stroke
+          (width 0.254)
+          (type default)
+        )
+        (fill
+          (type background)
+        )
+      )
+    )
+    (symbol "TLV810EA29DBZR_1_1"
+      (pin power_in line
+        (at -12.7 -3.81 0)
+        (length 2.54)
+        (name "GND"
+          (effects
+            (font
+              (size 1.08 1.08)
+            )
+          )
+        )
+        (number "1"
+          (effects
+            (font
+              (size 1.02 1.02)
+            )
+          )
+        )
+      )
+      (pin output line
+        (at 12.7 0.0 180)
+        (length 2.54)
+        (name "RESET"
+          (effects
+            (font
+              (size 1.08 1.08)
+            )
+          )
+        )
+        (number "2"
+          (effects
+            (font
+              (size 1.02 1.02)
+            )
+          )
+        )
+      )
+      (pin power_in line
+        (at -12.7 3.81 0)
+        (length 2.54)
+        (name "VDD"
+          (effects
+            (font
+              (size 1.08 1.08)
+            )
+          )
+        )
+        (number "3"
+          (effects
+            (font
+              (size 1.02 1.02)
             )
           )
         )

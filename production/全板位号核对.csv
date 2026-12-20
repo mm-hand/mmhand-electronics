@@ -181,315 +181,285 @@ encoder1_2_3,U1304,bottom,rear,AS5047P-ATSM,C962063,AS5047P-ATSM
 encoder1_2_3,U1404,bottom,rear,AS5047P-ATSM,C962063,AS5047P-ATSM
 encoder1_2_3,U1504,bottom,rear,AS5047P-ATSM,C962063,AS5047P-ATSM
 encoder1_2_3,U1604,bottom,rear,AS5047P-ATSM,C962063,AS5047P-ATSM
-palm_motor_power,C1002,top,smt,100nF,C1591,CL10B104KB8NNNC
-palm_motor_power,C1010,top,smt,10uF,C440198,GRM21BR61H106KE43L
-palm_motor_power,C1011,top,smt,10uF,C440198,GRM21BR61H106KE43L
-palm_motor_power,C1012,top,smt,0.1uF,C1591,CL10B104KB8NNNC
-palm_motor_power,C1013,top,smt,0.1uF,C1591,CL10B104KB8NNNC
-palm_motor_power,C1014,top,smt,22nF,C21122,CL10B223KB8NNNC
-palm_motor_power,C1019,top,smt,47uF,C90142,TMK325ABJ476MM-P
-palm_motor_power,C1020,top,smt,47uF,C90142,TMK325ABJ476MM-P
-palm_motor_power,C1021,top,smt,0.1uF,C1591,CL10B104KB8NNNC
-palm_motor_power,C1030,top,smt,100nF,C2833634,TCC0201X5R104K6R3ZT
-palm_motor_power,C1031,top,smt,100nF,C2833634,TCC0201X5R104K6R3ZT
-palm_motor_power,C2002,top,smt,104,C1591,CL10B104KB8NNNC
-palm_motor_power,C2003,top,smt,104,C1591,CL10B104KB8NNNC
-palm_motor_power,C2004,top,smt,10uF,C440198,GRM21BR61H106KE43L
-palm_motor_power,C2005,top,smt,104,C1591,CL10B104KB8NNNC
-palm_motor_power,C2006,top,smt,104,C1591,CL10B104KB8NNNC
-palm_motor_power,C2007,top,smt,10uF,C440198,GRM21BR61H106KE43L
-palm_motor_power,C2008,top,smt,0.1uF,C1591,CL10B104KB8NNNC
-palm_motor_power,C2009,top,smt,4.7uF,C1779,CL21A475KAQNNNE
-palm_motor_power,C2010,top,smt,0.1uF,C1591,CL10B104KB8NNNC
-palm_motor_power,C2011,top,smt,22nF,C21122,CL10B223KB8NNNC
-palm_motor_power,C2012,top,smt,10uF,C440198,GRM21BR61H106KE43L
-palm_motor_power,C2013,top,smt,4.7uf,C1872,CL31B475KAHNNNE
-palm_motor_power,C2014,top,smt,104,C1591,CL10B104KB8NNNC
-palm_motor_power,C2015,top,smt,104,C1591,CL10B104KB8NNNC
-palm_motor_power,C2016,top,smt,47uF,C90142,TMK325ABJ476MM-P
-palm_motor_power,C2017,top,smt,47uF,C90142,TMK325ABJ476MM-P
-palm_motor_power,C2018,top,smt,6.8pF,C318672,CL10C6R8CB8NNNC
-palm_motor_power,C2019,top,smt,0.1uF,C1591,CL10B104KB8NNNC
-palm_motor_power,C2020,top,smt,104,C1591,CL10B104KB8NNNC
-palm_motor_power,C2021,top,smt,104,C1591,CL10B104KB8NNNC
-palm_motor_power,C2022,top,smt,100nF,C1591,CL10B104KB8NNNC
-palm_motor_power,C2023,top,smt,22uF/35V,C778721,GMK325BJ226MM-P
-palm_motor_power,C2024,top,smt,22uF/35V,C778721,GMK325BJ226MM-P
-palm_motor_power,C2025,top,smt,100nF,C1591,CL10B104KB8NNNC
-palm_motor_power,C2026,top,smt,100nF,C1591,CL10B104KB8NNNC
-palm_motor_power,C2027,top,smt,22uF/35V,C778721,GMK325BJ226MM-P
-palm_motor_power,C2031,top,smt,100nF,C1591,CL10B104KB8NNNC
-palm_motor_power,C2032,top,smt,1uF,C15849,CL10A105KB8NNNC
-palm_motor_power,C2033,top,smt,100nF,C1591,CL10B104KB8NNNC
-palm_motor_power,C2034,top,smt,1uF,C15849,CL10A105KB8NNNC
-palm_motor_power,C2035,top,smt,100nF,C1591,CL10B104KB8NNNC
-palm_motor_power,C2036,top,smt,1uF,C15849,CL10A105KB8NNNC
-palm_motor_power,C3001,top,smt,0.1uF,C1591,CL10B104KB8NNNC
-palm_motor_power,C3002,top,smt,0.1uF,C1591,CL10B104KB8NNNC
-palm_motor_power,C3003,top,tht,1500uF/35V,C49232905,PA35V1500M10X17
-palm_motor_power,C3004,top,tht,1500uF/35V,C49232905,PA35V1500M10X17
-palm_motor_power,C3005,top,smt,0.1uF,C1591,CL10B104KB8NNNC
-palm_motor_power,C3006,top,smt,0.1uF,C1591,CL10B104KB8NNNC
-palm_motor_power,C3007,top,smt,0.1uF,C1591,CL10B104KB8NNNC
-palm_motor_power,C3008,top,smt,0.1uF,C1591,CL10B104KB8NNNC
-palm_motor_power,C3009,top,smt,0.1uF,C1591,CL10B104KB8NNNC
-palm_motor_power,C3010,top,smt,0.1uF,C1591,CL10B104KB8NNNC
-palm_motor_power,C3011,top,smt,0.1uF,C1591,CL10B104KB8NNNC
-palm_motor_power,C3012,top,smt,47uF/50V,C20044610,KRM55WR71H476MH13L
-palm_motor_power,C3013,top,smt,47uF/50V,C20044610,KRM55WR71H476MH13L
-palm_motor_power,C3014,top,smt,47uF/50V,C20044610,KRM55WR71H476MH13L
-palm_motor_power,C3015,top,smt,47uF/50V,C20044610,KRM55WR71H476MH13L
-palm_motor_power,C3016,top,tht,1500uF/35V,C49232905,PA35V1500M10X17
-palm_motor_power,C3017,top,smt,47uF/50V,C20044610,KRM55WR71H476MH13L
-palm_motor_power,C3018,top,smt,47uF/50V,C20044610,KRM55WR71H476MH13L
-palm_motor_power,C3019,top,smt,47uF/50V,C20044610,KRM55WR71H476MH13L
-palm_motor_power,CN1001,top,tht,XT30PW(2+2)-M.G.B,C19268030,XT30PW(2+2)-M.G.B
-palm_motor_power,CN3001,top,tht,22035035,C293315,22035035
-palm_motor_power,CN3002,top,tht,22035035,C293315,22035035
-palm_motor_power,CN3003,top,tht,22035035,C293315,22035035
-palm_motor_power,CN3005,top,tht,22035035,C293315,22035035
-palm_motor_power,CN3006,top,tht,22035035,C293315,22035035
-palm_motor_power,CN3007,top,tht,22035035,C293315,22035035
-palm_motor_power,CN3009,top,tht,22035035,C293315,22035035
-palm_motor_power,CN3010,top,tht,22035035,C293315,22035035
-palm_motor_power,CN3011,top,tht,22035035,C293315,22035035
-palm_motor_power,CN3012,top,tht,22035035,C293315,22035035
-palm_motor_power,CN3013,top,tht,22035035,C293315,22035035
-palm_motor_power,CN3015,top,tht,22035035,C293315,22035035
-palm_motor_power,CN3017,top,tht,22035035,C293315,22035035
-palm_motor_power,CN3018,top,tht,22035035,C293315,22035035
-palm_motor_power,CN3019,top,tht,22035035,C293315,22035035
-palm_motor_power,CN3020,top,tht,22035035,C293315,22035035
-palm_motor_power,CN3021,top,tht,22035035,C293315,22035035
-palm_motor_power,CN3022,top,tht,22035035,C293315,22035035
-palm_motor_power,D1002,top,smt,SMCJ18A,C42394423,SMCJ18A
-palm_motor_power,D2001,top,smt,SMCJ18A,C2996487,SMCJ18A
-palm_motor_power,D2002,top,smt,PRTR5V0U2X,C2827688,PRTR5V0U2X
-palm_motor_power,D3001,top,smt,SMCJ18A,C2996487,SMCJ18A
-palm_motor_power,FID1,top,tool,Fiducial_1mm_Mask2mm,,
-palm_motor_power,FID2,top,tool,Fiducial_1mm_Mask2mm,,
-palm_motor_power,FID3,top,tool,Fiducial_1mm_Mask2mm,,
-palm_motor_power,H2001,top,tht,KH-2.54FH-1X20P-H8.5,C2905423,KH-2.54FH-1X20P-H8.5
-palm_motor_power,H2002,top,tht,KH-2.54FH-1X20P-H8.5,C2905423,KH-2.54FH-1X20P-H8.5
-palm_motor_power,J1001,top,mechanical,M2 mounting clearance 2.5mm,,
-palm_motor_power,J1002,top,mechanical,M2 mounting clearance 2.5mm,,
-palm_motor_power,J1004,top,mechanical,M2 mounting clearance 2.5mm,,
-palm_motor_power,J2002,top,mechanical,Mounting hole 2.5mm,,
-palm_motor_power,J2003,top,mechanical,Mounting hole 2.5mm,,
-palm_motor_power,J2004,top,mechanical,Mounting hole 2.5mm,,
-palm_motor_power,J2005,top,mechanical,Mounting hole 2.5mm,,
-palm_motor_power,J2010,top,tht,XT30PW(2+2)-M.G.B,C19268030,XT30PW(2+2)-M.G.B
-palm_motor_power,J2011,top,tht,XT30PW-M,C431092,XT30PW-M
-palm_motor_power,J2012,top,smt,SM08B-SRSS-TB(LF)(SN),C160407,SM08B-SRSS-TB(LF)(SN)
-palm_motor_power,J3001,top,mechanical,Mounting hole 2.5mm,,
-palm_motor_power,J3002,top,mechanical,Mounting hole 2.5mm,,
-palm_motor_power,J3003,top,mechanical,Mounting hole 2.5mm,,
-palm_motor_power,J3004,top,mechanical,Mounting hole 2.5mm,,
-palm_motor_power,J3007,top,tht,XT30PW-F,C2913282,XT30PW-F
-palm_motor_power,J3008,top,smt,SM08B-SRSS-TB(LF)(SN),C160407,SM08B-SRSS-TB(LF)(SN)
-palm_motor_power,J3009,top,tht,XT30PW-F,C2913282,XT30PW-F
-palm_motor_power,L1002,top,smt,6.8uH,C53462989,SRG0630-6R8-M
-palm_motor_power,L2001,top,smt,2.2uH,C36409,SWPA4030S2R2MT
-palm_motor_power,L2002,top,smt,6.8uH,C18734458,HMS0630-6R8M
-palm_motor_power,MB1,top,tool,NPTH_D050,,
-palm_motor_power,MB2,top,tool,NPTH_D050,,
-palm_motor_power,MB3,top,tool,NPTH_D050,,
-palm_motor_power,MB4,top,tool,NPTH_D050,,
-palm_motor_power,MB5,top,tool,NPTH_D050,,
-palm_motor_power,MB6,top,tool,NPTH_D050,,
-palm_motor_power,MB7,top,tool,NPTH_D050,,
-palm_motor_power,MB8,top,tool,NPTH_D050,,
-palm_motor_power,MB9,top,tool,NPTH_D050,,
-palm_motor_power,MB10,top,tool,NPTH_D050,,
-palm_motor_power,MB11,top,tool,NPTH_D050,,
-palm_motor_power,MB12,top,tool,NPTH_D050,,
-palm_motor_power,MB13,top,tool,NPTH_D050,,
-palm_motor_power,MB14,top,tool,NPTH_D050,,
-palm_motor_power,MB15,top,tool,NPTH_D050,,
-palm_motor_power,MB16,top,tool,NPTH_D050,,
-palm_motor_power,MB17,top,tool,NPTH_D050,,
-palm_motor_power,MB18,top,tool,NPTH_D050,,
-palm_motor_power,MB19,top,tool,NPTH_D050,,
-palm_motor_power,MB20,top,tool,NPTH_D050,,
-palm_motor_power,MB21,top,tool,NPTH_D050,,
-palm_motor_power,MB22,top,tool,NPTH_D050,,
-palm_motor_power,MB23,top,tool,NPTH_D050,,
-palm_motor_power,MB24,top,tool,NPTH_D050,,
-palm_motor_power,MB25,top,tool,NPTH_D050,,
-palm_motor_power,MB26,top,tool,NPTH_D050,,
-palm_motor_power,MB27,top,tool,NPTH_D050,,
-palm_motor_power,MB28,top,tool,NPTH_D050,,
-palm_motor_power,MB29,top,tool,NPTH_D050,,
-palm_motor_power,MB30,top,tool,NPTH_D050,,
-palm_motor_power,MB31,top,tool,NPTH_D050,,
-palm_motor_power,MB32,top,tool,NPTH_D050,,
-palm_motor_power,MB33,top,tool,NPTH_D050,,
-palm_motor_power,MB34,top,tool,NPTH_D050,,
-palm_motor_power,MB35,top,tool,NPTH_D050,,
-palm_motor_power,MB36,top,tool,NPTH_D050,,
-palm_motor_power,MB37,top,tool,NPTH_D050,,
-palm_motor_power,MB38,top,tool,NPTH_D050,,
-palm_motor_power,MB39,top,tool,NPTH_D050,,
-palm_motor_power,MB40,top,tool,NPTH_D050,,
-palm_motor_power,MB41,top,tool,NPTH_D050,,
-palm_motor_power,MB42,top,tool,NPTH_D050,,
-palm_motor_power,MB43,top,tool,NPTH_D050,,
-palm_motor_power,MB44,top,tool,NPTH_D050,,
-palm_motor_power,MB45,top,tool,NPTH_D050,,
-palm_motor_power,MB46,top,tool,NPTH_D050,,
-palm_motor_power,MB47,top,tool,NPTH_D050,,
-palm_motor_power,MB48,top,tool,NPTH_D050,,
-palm_motor_power,MB49,top,tool,NPTH_D050,,
-palm_motor_power,MB50,top,tool,NPTH_D050,,
-palm_motor_power,MB51,top,tool,NPTH_D050,,
-palm_motor_power,MB52,top,tool,NPTH_D050,,
-palm_motor_power,MB53,top,tool,NPTH_D050,,
-palm_motor_power,MB54,top,tool,NPTH_D050,,
-palm_motor_power,MB55,top,tool,NPTH_D050,,
-palm_motor_power,MB56,top,tool,NPTH_D050,,
-palm_motor_power,MB57,top,tool,NPTH_D050,,
-palm_motor_power,MB58,top,tool,NPTH_D050,,
-palm_motor_power,MB59,top,tool,NPTH_D050,,
-palm_motor_power,MB60,top,tool,NPTH_D050,,
-palm_motor_power,MB61,top,tool,NPTH_D050,,
-palm_motor_power,MB62,top,tool,NPTH_D050,,
-palm_motor_power,MB63,top,tool,NPTH_D050,,
-palm_motor_power,MB64,top,tool,NPTH_D050,,
-palm_motor_power,MB65,top,tool,NPTH_D050,,
-palm_motor_power,MB66,top,tool,NPTH_D050,,
-palm_motor_power,MB67,top,tool,NPTH_D050,,
-palm_motor_power,MB68,top,tool,NPTH_D050,,
-palm_motor_power,MB69,top,tool,NPTH_D050,,
-palm_motor_power,MB70,top,tool,NPTH_D050,,
-palm_motor_power,MB71,top,tool,NPTH_D050,,
-palm_motor_power,MB72,top,tool,NPTH_D050,,
-palm_motor_power,MB73,top,tool,NPTH_D050,,
-palm_motor_power,MB74,top,tool,NPTH_D050,,
-palm_motor_power,MB75,top,tool,NPTH_D050,,
-palm_motor_power,MB76,top,tool,NPTH_D050,,
-palm_motor_power,MB77,top,tool,NPTH_D050,,
-palm_motor_power,MB78,top,tool,NPTH_D050,,
-palm_motor_power,MB79,top,tool,NPTH_D050,,
-palm_motor_power,MB80,top,tool,NPTH_D050,,
-palm_motor_power,MB81,top,tool,NPTH_D050,,
-palm_motor_power,MB82,top,tool,NPTH_D050,,
-palm_motor_power,MB83,top,tool,NPTH_D050,,
-palm_motor_power,MB84,top,tool,NPTH_D050,,
-palm_motor_power,MB85,top,tool,NPTH_D050,,
-palm_motor_power,MB86,top,tool,NPTH_D050,,
-palm_motor_power,MB87,top,tool,NPTH_D050,,
-palm_motor_power,MB88,top,tool,NPTH_D050,,
-palm_motor_power,MB89,top,tool,NPTH_D050,,
-palm_motor_power,MB90,top,tool,NPTH_D050,,
-palm_motor_power,MB91,top,tool,NPTH_D050,,
-palm_motor_power,MB92,top,tool,NPTH_D050,,
-palm_motor_power,MB93,top,tool,NPTH_D050,,
-palm_motor_power,MB94,top,tool,NPTH_D050,,
-palm_motor_power,MB95,top,tool,NPTH_D050,,
-palm_motor_power,MB96,top,tool,NPTH_D050,,
-palm_motor_power,MB97,top,tool,NPTH_D050,,
-palm_motor_power,MB98,top,tool,NPTH_D050,,
-palm_motor_power,MB99,top,tool,NPTH_D050,,
-palm_motor_power,MB100,top,tool,NPTH_D050,,
-palm_motor_power,MB101,top,tool,NPTH_D050,,
-palm_motor_power,MB102,top,tool,NPTH_D050,,
-palm_motor_power,MB103,top,tool,NPTH_D050,,
-palm_motor_power,MB104,top,tool,NPTH_D050,,
-palm_motor_power,MB105,top,tool,NPTH_D050,,
-palm_motor_power,MB106,top,tool,NPTH_D050,,
-palm_motor_power,MB107,top,tool,NPTH_D050,,
-palm_motor_power,MB108,top,tool,NPTH_D050,,
-palm_motor_power,MB109,top,tool,NPTH_D050,,
-palm_motor_power,MB110,top,tool,NPTH_D050,,
-palm_motor_power,Q2001,top,smt,UMWS8550,C545533,S8550
-palm_motor_power,Q2002,top,smt,UMWS8550,C545533,S8550
-palm_motor_power,Q2003,top,smt,UMWS8550,C545533,S8550
-palm_motor_power,Q2004,top,smt,UMWS8550,C545533,S8550
-palm_motor_power,Q3001,top,smt,NTMFS5C612NL,C348543,NTMFS5C612NLT1G
-palm_motor_power,R1001,top,smt,51,C114537,RC0805FR-0751RL
-palm_motor_power,R1002,top,smt,10K,C6066488,RC-01W1002FT
-palm_motor_power,R1003,top,smt,120Ω,C17909,1206W4F1200T5E
-palm_motor_power,R1008,top,smt,180K,C17501,0805W8F1803T5E
-palm_motor_power,R1009,top,smt,43K,C17695,0805W8F4302T5E
-palm_motor_power,R1012,top,smt,200k,C25811,0603WAF2003T5E
-palm_motor_power,R1015,top,smt,31.6k,C25967,0603WAF3162T5E
-palm_motor_power,R1016,top,smt,10.2k,C22772,0603WAF1022T5E
-palm_motor_power,R1018,top,smt,10K,C6066488,RC-01W1002FT
-palm_motor_power,R1019,top,smt,10K,C17414,0805W8F1002T5E
-palm_motor_power,R1030,top,smt,100k,C25803,0603WAF1003T5E
-palm_motor_power,R1031,top,smt,100k,C25803,0603WAF1003T5E
-palm_motor_power,R2001,top,smt,10K,C98220,RC0603FR-0710KL
-palm_motor_power,R2002,top,smt,10K,C98220,RC0603FR-0710KL
-palm_motor_power,R2003,top,smt,10K,C98220,RC0603FR-0710KL
-palm_motor_power,R2004,top,smt,10K,C98220,RC0603FR-0710KL
-palm_motor_power,R2005,top,smt,10K,C98220,RC0603FR-0710KL
-palm_motor_power,R2006,top,smt,10K,C98220,RC0603FR-0710KL
-palm_motor_power,R2007,top,smt,10K,C98220,RC0603FR-0710KL
-palm_motor_power,R2008,top,smt,10K,C98220,RC0603FR-0710KL
-palm_motor_power,R2009,top,smt,20K,C4184,0603WAF2002T5E
-palm_motor_power,R2010,top,smt,20K,C4184,0603WAF2002T5E
-palm_motor_power,R2011,top,smt,180K,C137586,RC0805FR-07180KL
-palm_motor_power,R2012,top,smt,43K,C17695,0805W8F4302T5E
-palm_motor_power,R2013,top,smt,200k,C25811,0603WAF2003T5E
-palm_motor_power,R2014,top,smt,5.1k,C23186,0603WAF5101T5E
-palm_motor_power,R2015,top,smt,5.1k,C23186,0603WAF5101T5E
-palm_motor_power,R2016,top,smt,10K,C98220,RC0603FR-0710KL
-palm_motor_power,R2017,top,smt,10K,C98220,RC0603FR-0710KL
-palm_motor_power,R2018,top,smt,10K,C98220,RC0603FR-0710KL
-palm_motor_power,R2019,top,smt,10K,C98220,RC0603FR-0710KL
-palm_motor_power,R2020,top,smt,453k,C25818,0603WAF4533T5E
-palm_motor_power,R2021,top,smt,100k,C25803,0603WAF1003T5E
-palm_motor_power,R2022,top,smt,1M,C22935,0603WAF1004T5E
-palm_motor_power,R2023,top,smt,10K,C98220,RC0603FR-0710KL
-palm_motor_power,R2024,top,smt,10K,C98220,RC0603FR-0710KL
-palm_motor_power,R2025,top,smt,10K,C98220,RC0603FR-0710KL
-palm_motor_power,R2026,top,smt,10K,C98220,RC0603FR-0710KL
-palm_motor_power,R2027,top,smt,20K,C4184,0603WAF2002T5E
-palm_motor_power,R2028,top,smt,20K,C4184,0603WAF2002T5E
-palm_motor_power,R2029,top,smt,53.6k,C137700,RC0603FR-0753K6L
-palm_motor_power,R2030,top,smt,10.2k,C183219,RC0603FR-0710K2L
-palm_motor_power,R2036,top,smt,120Ω,C17909,1206W4F1200T5E
-palm_motor_power,R3006,top,smt,100k,C25803,0603WAF1003T5E
-palm_motor_power,R3007,top,smt,10,C22859,0603WAF100JT5E
-palm_motor_power,SPI-OP1001,top,smt,74HC138,C6818,SN74HC138DR
-palm_motor_power,SPI-OP1002,top,smt,74HC138,C6818,SN74HC138DR
-palm_motor_power,SPI-P1001,top,smt,DF53-8S-0.6H,C36131486,DF53-8S-0.6H
-palm_motor_power,SPI-P1002,top,smt,DF53-8S-0.6H,C36131486,DF53-8S-0.6H
-palm_motor_power,SPI-P1003,top,smt,DF53-8S-0.6H,C36131486,DF53-8S-0.6H
-palm_motor_power,SPI-P1004,top,smt,DF53-8S-0.6H,C36131486,DF53-8S-0.6H
-palm_motor_power,SPI-P1005,top,smt,DF53-8S-0.6H,C36131486,DF53-8S-0.6H
-palm_motor_power,TOOL1,top,tool,NPTH_D200,,
-palm_motor_power,TOOL2,top,tool,NPTH_D200,,
-palm_motor_power,TOOL3,top,tool,NPTH_D200,,
-palm_motor_power,TOOL4,top,tool,NPTH_D200,,
-palm_motor_power,U1001,top,tht,BX-PM2.54-1-15PY,C18078136,BX-PM2.54-1-15PY
-palm_motor_power,U1002,top,tht,BX-PM2.54-1-15PY,C18078136,BX-PM2.54-1-15PY
-palm_motor_power,U1004,top,smt,SCT2432STER,C509398,SCT2432STER
-palm_motor_power,U1028,top,smt,SN65HVD230,C12084,SN65HVD230DR
-palm_motor_power,U1030,top,smt,TMUX1208PWR,C494728,TMUX1208PWR
-palm_motor_power,U1031,top,smt,TMUX1208PWR,C494728,TMUX1208PWR
-palm_motor_power,U2001,top,smt,SN74LVC1G126DCKR,C88039,SN74LVC1G126DCKR
-palm_motor_power,U2002,top,smt,SN74LVC1G126DCKR,C88039,SN74LVC1G126DCKR
-palm_motor_power,U2003,top,smt,TYPE-C-31-M-12,C165948,TYPE-C-31-M-12
-palm_motor_power,U2004,top,smt,SN74LVC1G125DCKR,C7833,SN74LVC1G125DCKR
-palm_motor_power,U2005,top,smt,SN74LVC1G125DCKR,C7833,SN74LVC1G125DCKR
-palm_motor_power,U2006,top,smt,SCT2432STER,C509398,SCT2432STER
-palm_motor_power,U2007,top,smt,TLV62568DBV,C163219,TLV62568DBVR
-palm_motor_power,U2008,top,smt,SN74LVC1G126DCKR,C88039,SN74LVC1G126DCKR
-palm_motor_power,U2009,top,smt,SN74LVC1G126DCKR,C88039,SN74LVC1G126DCKR
-palm_motor_power,U2010,top,smt,SN74LVC1G125DCKR,C7833,SN74LVC1G125DCKR
-palm_motor_power,U2011,top,smt,SN74LVC1G125DCKR,C7833,SN74LVC1G125DCKR
-palm_motor_power,U2012,top,smt,SN65HVD230,C12084,SN65HVD230DR
-palm_motor_power,U2030,top,smt,TPD6S300RUKR,C2649810,TPD6S300RUKR
-palm_motor_power,U2031,top,smt,TPD6S300RUKR,C2649810,TPD6S300RUKR
-palm_motor_power,U2032,top,smt,TPD6S300RUKR,C2649810,TPD6S300RUKR
-palm_motor_power,U3001,top,tht,XT60PW-M,C98732,XT60PW-M
-palm_motor_power,U3002,top,smt,LM74700QDBVRQ1,C2941042,LM74700QDBVRQ1
-palm_motor_power,USPI-P1001,top,smt,YXT-ZF70-06B-00(LC),C5361242,YXT-ZF70-06B-00(LC)
-palm_motor_power,USPI-P1002,top,smt,YXT-ZF70-06B-00(LC),C5361242,YXT-ZF70-06B-00(LC)
-palm_motor_power,USPI-P1003,top,smt,YXT-ZF70-06B-00(LC),C5361242,YXT-ZF70-06B-00(LC)
-palm_motor_power,USPI-P1004,top,smt,YXT-ZF70-06B-00(LC),C5361242,YXT-ZF70-06B-00(LC)
-palm_motor_power,USPI-P1005,top,smt,YXT-ZF70-06B-00(LC),C5361242,YXT-ZF70-06B-00(LC)
+palm_power,C1002,top,smt,100nF,C1591,CL10B104KB8NNNC
+palm_power,C1010,top,smt,10uF,C440198,GRM21BR61H106KE43L
+palm_power,C1011,top,smt,10uF,C440198,GRM21BR61H106KE43L
+palm_power,C1012,top,smt,0.1uF,C1591,CL10B104KB8NNNC
+palm_power,C1013,top,smt,0.1uF,C1591,CL10B104KB8NNNC
+palm_power,C1014,top,smt,22nF,C21122,CL10B223KB8NNNC
+palm_power,C1019,top,smt,47uF,C90142,TMK325ABJ476MM-P
+palm_power,C1020,top,smt,47uF,C90142,TMK325ABJ476MM-P
+palm_power,C1021,top,smt,0.1uF,C1591,CL10B104KB8NNNC
+palm_power,C1030,top,smt,100nF,C2833634,TCC0201X5R104K6R3ZT
+palm_power,C1031,top,smt,100nF,C2833634,TCC0201X5R104K6R3ZT
+palm_power,C2001,top,smt,0.1uF,C1591,CL10B104KB8NNNC
+palm_power,C2002,top,smt,0.1uF,C1591,CL10B104KB8NNNC
+palm_power,C2003,top,tht,1500uF/35V,C49232905,PA35V1500M10X17
+palm_power,C2004,top,tht,1500uF/35V,C49232905,PA35V1500M10X17
+palm_power,C2005,top,smt,0.1uF,C1591,CL10B104KB8NNNC
+palm_power,C2006,top,smt,0.1uF,C1591,CL10B104KB8NNNC
+palm_power,C2007,top,smt,0.1uF,C1591,CL10B104KB8NNNC
+palm_power,C2008,top,smt,0.1uF,C1591,CL10B104KB8NNNC
+palm_power,C2009,top,smt,0.1uF,C1591,CL10B104KB8NNNC
+palm_power,C2010,top,smt,0.1uF,C1591,CL10B104KB8NNNC
+palm_power,C2011,top,smt,0.1uF,C1591,CL10B104KB8NNNC
+palm_power,C2012,top,smt,47uF/50V,C20044610,KRM55WR71H476MH13L
+palm_power,C2013,top,smt,47uF/50V,C20044610,KRM55WR71H476MH13L
+palm_power,C2014,top,smt,47uF/50V,C20044610,KRM55WR71H476MH13L
+palm_power,C2015,top,smt,47uF/50V,C20044610,KRM55WR71H476MH13L
+palm_power,C2016,top,tht,1500uF/35V,C49232905,PA35V1500M10X17
+palm_power,C2017,top,smt,47uF/50V,C20044610,KRM55WR71H476MH13L
+palm_power,C2018,top,smt,47uF/50V,C20044610,KRM55WR71H476MH13L
+palm_power,C2019,top,smt,47uF/50V,C20044610,KRM55WR71H476MH13L
+palm_power,C2020,top,smt,0.1uF,C1591,CL10B104KB8NNNC
+palm_power,C2102,top,smt,104,C1591,CL10B104KB8NNNC
+palm_power,C2103,top,smt,104,C1591,CL10B104KB8NNNC
+palm_power,C2104,top,smt,10uF,C440198,GRM21BR61H106KE43L
+palm_power,C2105,top,smt,104,C1591,CL10B104KB8NNNC
+palm_power,C2106,top,smt,104,C1591,CL10B104KB8NNNC
+palm_power,C2107,top,smt,10uF,C440198,GRM21BR61H106KE43L
+palm_power,C2108,top,smt,0.1uF,C1591,CL10B104KB8NNNC
+palm_power,C2109,top,smt,4.7uF,C1779,CL21A475KAQNNNE
+palm_power,C2110,top,smt,0.1uF,C1591,CL10B104KB8NNNC
+palm_power,C2111,top,smt,22nF,C21122,CL10B223KB8NNNC
+palm_power,C2112,top,smt,10uF,C440198,GRM21BR61H106KE43L
+palm_power,C2113,top,smt,4.7uf,C1872,CL31B475KAHNNNE
+palm_power,C2114,top,smt,104,C1591,CL10B104KB8NNNC
+palm_power,C2115,top,smt,104,C1591,CL10B104KB8NNNC
+palm_power,C2116,top,smt,47uF,C90142,TMK325ABJ476MM-P
+palm_power,C2117,top,smt,47uF,C90142,TMK325ABJ476MM-P
+palm_power,C2118,top,smt,6.8pF,C318672,CL10C6R8CB8NNNC
+palm_power,C2119,top,smt,0.1uF,C1591,CL10B104KB8NNNC
+palm_power,C2120,top,smt,104,C1591,CL10B104KB8NNNC
+palm_power,C2121,top,smt,104,C1591,CL10B104KB8NNNC
+palm_power,C2123,top,smt,22uF/35V,C778721,GMK325BJ226MM-P
+palm_power,C2124,top,smt,22uF/35V,C778721,GMK325BJ226MM-P
+palm_power,C2125,top,smt,100nF,C1591,CL10B104KB8NNNC
+palm_power,C2127,top,smt,22uF/35V,C778721,GMK325BJ226MM-P
+palm_power,C2131,top,smt,100nF,C1591,CL10B104KB8NNNC
+palm_power,C2132,top,smt,1uF,C15849,CL10A105KB8NNNC
+palm_power,C2133,top,smt,100nF,C1591,CL10B104KB8NNNC
+palm_power,C2134,top,smt,1uF,C15849,CL10A105KB8NNNC
+palm_power,C2135,top,smt,100nF,C1591,CL10B104KB8NNNC
+palm_power,C2136,top,smt,1uF,C15849,CL10A105KB8NNNC
+palm_power,C2143,top,smt,100nF,C1591,CL10B104KB8NNNC
+palm_power,C2144,top,smt,100nF,C1591,CL10B104KB8NNNC
+palm_power,C2145,top,smt,100nF,C1591,CL10B104KB8NNNC
+palm_power,CN1001,top,tht,XT30PW(2+2)-M.G.B,C19268030,XT30PW(2+2)-M.G.B
+palm_power,CN2001,top,tht,22035035,C293315,22035035
+palm_power,CN2002,top,tht,22035035,C293315,22035035
+palm_power,CN2003,top,tht,22035035,C293315,22035035
+palm_power,CN2005,top,tht,22035035,C293315,22035035
+palm_power,CN2006,top,tht,22035035,C293315,22035035
+palm_power,CN2007,top,tht,22035035,C293315,22035035
+palm_power,CN2009,top,tht,22035035,C293315,22035035
+palm_power,CN2010,top,tht,22035035,C293315,22035035
+palm_power,CN2011,top,tht,22035035,C293315,22035035
+palm_power,CN2012,top,tht,22035035,C293315,22035035
+palm_power,CN2013,top,tht,22035035,C293315,22035035
+palm_power,CN2015,top,tht,22035035,C293315,22035035
+palm_power,CN2017,top,tht,22035035,C293315,22035035
+palm_power,CN2018,top,tht,22035035,C293315,22035035
+palm_power,CN2019,top,tht,22035035,C293315,22035035
+palm_power,CN2020,top,tht,22035035,C293315,22035035
+palm_power,CN2021,top,tht,22035035,C293315,22035035
+palm_power,CN2022,top,tht,22035035,C293315,22035035
+palm_power,D1002,top,smt,SMCJ18A,C42394423,SMCJ18A
+palm_power,D2001,top,smt,SMCJ18A,C2996487,SMCJ18A
+palm_power,D2002,top,smt,PRTR5V0U2X,C2827688,PRTR5V0U2X
+palm_power,D2003,top,smt,SMCJ18A,C2996487,SMCJ18A
+palm_power,FID1,top,tool,Fiducial_1mm_Mask2mm,,
+palm_power,FID2,top,tool,Fiducial_1mm_Mask2mm,,
+palm_power,FID3,top,tool,Fiducial_1mm_Mask2mm,,
+palm_power,H2001,top,tht,KH-2.54FH-1X20P-H8.5,C2905423,KH-2.54FH-1X20P-H8.5
+palm_power,H2002,top,tht,KH-2.54FH-1X20P-H8.5,C2905423,KH-2.54FH-1X20P-H8.5
+palm_power,J1001,top,mechanical,M2 mounting clearance 2.5mm,,
+palm_power,J1002,top,mechanical,M2 mounting clearance 2.5mm,,
+palm_power,J1004,top,mechanical,M2 mounting clearance 2.5mm,,
+palm_power,J2001,top,mechanical,Mounting hole 2.5mm,,
+palm_power,J2002,top,mechanical,Mounting hole 2.5mm,,
+palm_power,J2003,top,mechanical,Mounting hole 2.5mm,,
+palm_power,J2004,top,mechanical,Mounting hole 2.5mm,,
+palm_power,J2008,top,smt,SM08B-SRSS-TB(LF)(SN),C160407,SM08B-SRSS-TB(LF)(SN)
+palm_power,J2009,top,tht,XT30PW-F,C2913282,XT30PW-F
+palm_power,J2010,top,tht,XT30PW(2+2)-M.G.B,C19268030,XT30PW(2+2)-M.G.B
+palm_power,L1002,top,smt,6.8uH,C53462989,SRG0630-6R8-M
+palm_power,L2001,top,smt,2.2uH,C36409,SWPA4030S2R2MT
+palm_power,L2002,top,smt,6.8uH,C18734458,HMS0630-6R8M
+palm_power,MB1,top,tool,NPTH_D050,,
+palm_power,MB2,top,tool,NPTH_D050,,
+palm_power,MB3,top,tool,NPTH_D050,,
+palm_power,MB4,top,tool,NPTH_D050,,
+palm_power,MB5,top,tool,NPTH_D050,,
+palm_power,MB6,top,tool,NPTH_D050,,
+palm_power,MB7,top,tool,NPTH_D050,,
+palm_power,MB8,top,tool,NPTH_D050,,
+palm_power,MB9,top,tool,NPTH_D050,,
+palm_power,MB10,top,tool,NPTH_D050,,
+palm_power,MB11,top,tool,NPTH_D050,,
+palm_power,MB12,top,tool,NPTH_D050,,
+palm_power,MB13,top,tool,NPTH_D050,,
+palm_power,MB14,top,tool,NPTH_D050,,
+palm_power,MB15,top,tool,NPTH_D050,,
+palm_power,MB16,top,tool,NPTH_D050,,
+palm_power,MB17,top,tool,NPTH_D050,,
+palm_power,MB18,top,tool,NPTH_D050,,
+palm_power,MB19,top,tool,NPTH_D050,,
+palm_power,MB20,top,tool,NPTH_D050,,
+palm_power,MB21,top,tool,NPTH_D050,,
+palm_power,MB22,top,tool,NPTH_D050,,
+palm_power,MB23,top,tool,NPTH_D050,,
+palm_power,MB24,top,tool,NPTH_D050,,
+palm_power,MB25,top,tool,NPTH_D050,,
+palm_power,MB26,top,tool,NPTH_D050,,
+palm_power,MB27,top,tool,NPTH_D050,,
+palm_power,MB28,top,tool,NPTH_D050,,
+palm_power,MB29,top,tool,NPTH_D050,,
+palm_power,MB30,top,tool,NPTH_D050,,
+palm_power,MB31,top,tool,NPTH_D050,,
+palm_power,MB32,top,tool,NPTH_D050,,
+palm_power,MB33,top,tool,NPTH_D050,,
+palm_power,MB34,top,tool,NPTH_D050,,
+palm_power,MB35,top,tool,NPTH_D050,,
+palm_power,MB36,top,tool,NPTH_D050,,
+palm_power,MB37,top,tool,NPTH_D050,,
+palm_power,MB38,top,tool,NPTH_D050,,
+palm_power,MB39,top,tool,NPTH_D050,,
+palm_power,MB40,top,tool,NPTH_D050,,
+palm_power,MB41,top,tool,NPTH_D050,,
+palm_power,MB42,top,tool,NPTH_D050,,
+palm_power,MB43,top,tool,NPTH_D050,,
+palm_power,MB44,top,tool,NPTH_D050,,
+palm_power,MB45,top,tool,NPTH_D050,,
+palm_power,MB46,top,tool,NPTH_D050,,
+palm_power,MB47,top,tool,NPTH_D050,,
+palm_power,MB48,top,tool,NPTH_D050,,
+palm_power,MB49,top,tool,NPTH_D050,,
+palm_power,MB50,top,tool,NPTH_D050,,
+palm_power,MB51,top,tool,NPTH_D050,,
+palm_power,MB52,top,tool,NPTH_D050,,
+palm_power,MB53,top,tool,NPTH_D050,,
+palm_power,MB54,top,tool,NPTH_D050,,
+palm_power,MB55,top,tool,NPTH_D050,,
+palm_power,MB56,top,tool,NPTH_D050,,
+palm_power,MB57,top,tool,NPTH_D050,,
+palm_power,MB58,top,tool,NPTH_D050,,
+palm_power,MB59,top,tool,NPTH_D050,,
+palm_power,MB60,top,tool,NPTH_D050,,
+palm_power,MB61,top,tool,NPTH_D050,,
+palm_power,MB62,top,tool,NPTH_D050,,
+palm_power,MB63,top,tool,NPTH_D050,,
+palm_power,MB64,top,tool,NPTH_D050,,
+palm_power,MB65,top,tool,NPTH_D050,,
+palm_power,MB66,top,tool,NPTH_D050,,
+palm_power,MB67,top,tool,NPTH_D050,,
+palm_power,MB68,top,tool,NPTH_D050,,
+palm_power,MB69,top,tool,NPTH_D050,,
+palm_power,MB70,top,tool,NPTH_D050,,
+palm_power,MB71,top,tool,NPTH_D050,,
+palm_power,MB72,top,tool,NPTH_D050,,
+palm_power,MB73,top,tool,NPTH_D050,,
+palm_power,MB74,top,tool,NPTH_D050,,
+palm_power,MB75,top,tool,NPTH_D050,,
+palm_power,MB76,top,tool,NPTH_D050,,
+palm_power,MB77,top,tool,NPTH_D050,,
+palm_power,MB78,top,tool,NPTH_D050,,
+palm_power,MB79,top,tool,NPTH_D050,,
+palm_power,MB80,top,tool,NPTH_D050,,
+palm_power,Q2001,top,smt,NTMFS5C612NL,C348543,NTMFS5C612NLT1G
+palm_power,Q2101,top,smt,UMWS8550,C545533,S8550
+palm_power,Q2102,top,smt,UMWS8550,C545533,S8550
+palm_power,Q2103,top,smt,UMWS8550,C545533,S8550
+palm_power,Q2104,top,smt,UMWS8550,C545533,S8550
+palm_power,R1001,top,smt,51,C114537,RC0805FR-0751RL
+palm_power,R1002,top,smt,10K,C6066488,RC-01W1002FT
+palm_power,R1003,top,smt,120Ω,C17909,1206W4F1200T5E
+palm_power,R1008,top,smt,180K,C17501,0805W8F1803T5E
+palm_power,R1009,top,smt,43K,C17695,0805W8F4302T5E
+palm_power,R1012,top,smt,200k,C25811,0603WAF2003T5E
+palm_power,R1015,top,smt,31.6k,C25967,0603WAF3162T5E
+palm_power,R1016,top,smt,10.2k,C22772,0603WAF1022T5E
+palm_power,R1018,top,smt,10K,C6066488,RC-01W1002FT
+palm_power,R1019,top,smt,10K,C17414,0805W8F1002T5E
+palm_power,R1030,top,smt,100k,C25803,0603WAF1003T5E
+palm_power,R1031,top,smt,100k,C25803,0603WAF1003T5E
+palm_power,R2006,top,smt,100k,C25803,0603WAF1003T5E
+palm_power,R2007,top,smt,10,C22859,0603WAF100JT5E
+palm_power,R2101,top,smt,10K,C98220,RC0603FR-0710KL
+palm_power,R2102,top,smt,10K,C98220,RC0603FR-0710KL
+palm_power,R2103,top,smt,10K,C98220,RC0603FR-0710KL
+palm_power,R2104,top,smt,10K,C98220,RC0603FR-0710KL
+palm_power,R2105,top,smt,10K,C98220,RC0603FR-0710KL
+palm_power,R2106,top,smt,10K,C98220,RC0603FR-0710KL
+palm_power,R2107,top,smt,10K,C98220,RC0603FR-0710KL
+palm_power,R2108,top,smt,10K,C98220,RC0603FR-0710KL
+palm_power,R2109,top,smt,20K,C4184,0603WAF2002T5E
+palm_power,R2110,top,smt,20K,C4184,0603WAF2002T5E
+palm_power,R2111,top,smt,180K,C137586,RC0805FR-07180KL
+palm_power,R2112,top,smt,43K,C17695,0805W8F4302T5E
+palm_power,R2113,top,smt,200k,C25811,0603WAF2003T5E
+palm_power,R2114,top,smt,5.1k,C23186,0603WAF5101T5E
+palm_power,R2115,top,smt,5.1k,C23186,0603WAF5101T5E
+palm_power,R2116,top,smt,10K,C98220,RC0603FR-0710KL
+palm_power,R2117,top,smt,10K,C98220,RC0603FR-0710KL
+palm_power,R2118,top,smt,10K,C98220,RC0603FR-0710KL
+palm_power,R2119,top,smt,10K,C98220,RC0603FR-0710KL
+palm_power,R2120,top,smt,453k,C25818,0603WAF4533T5E
+palm_power,R2121,top,smt,100k,C25803,0603WAF1003T5E
+palm_power,R2122,top,smt,1M,C22935,0603WAF1004T5E
+palm_power,R2123,top,smt,10K,C98220,RC0603FR-0710KL
+palm_power,R2124,top,smt,10K,C98220,RC0603FR-0710KL
+palm_power,R2125,top,smt,10K,C98220,RC0603FR-0710KL
+palm_power,R2126,top,smt,10K,C98220,RC0603FR-0710KL
+palm_power,R2127,top,smt,20K,C4184,0603WAF2002T5E
+palm_power,R2128,top,smt,20K,C4184,0603WAF2002T5E
+palm_power,R2129,top,smt,53.6k,C137700,RC0603FR-0753K6L
+palm_power,R2130,top,smt,10.2k,C183219,RC0603FR-0710K2L
+palm_power,R2136,top,smt,120Ω,C17909,1206W4F1200T5E
+palm_power,R2152,top,smt,10K,C98220,RC0603FR-0710KL
+palm_power,R2153,top,smt,10K,C98220,RC0603FR-0710KL
+palm_power,SPI-OP1001,top,smt,74HC138,C6818,SN74HC138DR
+palm_power,SPI-OP1002,top,smt,74HC138,C6818,SN74HC138DR
+palm_power,SPI-P1001,top,smt,DF53-8S-0.6H,C36131486,DF53-8S-0.6H
+palm_power,SPI-P1002,top,smt,DF53-8S-0.6H,C36131486,DF53-8S-0.6H
+palm_power,SPI-P1003,top,smt,DF53-8S-0.6H,C36131486,DF53-8S-0.6H
+palm_power,SPI-P1004,top,smt,DF53-8S-0.6H,C36131486,DF53-8S-0.6H
+palm_power,SPI-P1005,top,smt,DF53-8S-0.6H,C36131486,DF53-8S-0.6H
+palm_power,TOOL1,top,tool,NPTH_D200,,
+palm_power,TOOL2,top,tool,NPTH_D200,,
+palm_power,TOOL3,top,tool,NPTH_D200,,
+palm_power,TOOL4,top,tool,NPTH_D200,,
+palm_power,U1001,top,tht,BX-PM2.54-1-15PY,C18078136,BX-PM2.54-1-15PY
+palm_power,U1002,top,tht,BX-PM2.54-1-15PY,C18078136,BX-PM2.54-1-15PY
+palm_power,U1004,top,smt,SCT2432STER,C509398,SCT2432STER
+palm_power,U1028,top,smt,SN65HVD230,C12084,SN65HVD230DR
+palm_power,U1030,top,smt,TMUX1208PWR,C494728,TMUX1208PWR
+palm_power,U1031,top,smt,TMUX1208PWR,C494728,TMUX1208PWR
+palm_power,U2001,top,tht,XT60PW-M,C98732,XT60PW-M
+palm_power,U2002,top,smt,LM74700QDBVRQ1,C2941042,LM74700QDBVRQ1
+palm_power,U2003,top,smt,TYPE-C-31-M-12,C165948,TYPE-C-31-M-12
+palm_power,U2004,top,smt,SN74LVC1G125DCKR,C7833,SN74LVC1G125DCKR
+palm_power,U2005,top,smt,SN74LVC1G125DCKR,C7833,SN74LVC1G125DCKR
+palm_power,U2006,top,smt,SCT2432STER,C509398,SCT2432STER
+palm_power,U2007,top,smt,TLV62568DBV,C163219,TLV62568DBVR
+palm_power,U2008,top,smt,SN74LVC1G126DCKR,C88039,SN74LVC1G126DCKR
+palm_power,U2009,top,smt,SN74LVC1G126DCKR,C88039,SN74LVC1G126DCKR
+palm_power,U2010,top,smt,SN74LVC1G125DCKR,C7833,SN74LVC1G125DCKR
+palm_power,U2011,top,smt,SN74LVC1G125DCKR,C7833,SN74LVC1G125DCKR
+palm_power,U2012,top,smt,SN65HVD230,C12084,SN65HVD230DR
+palm_power,U2030,top,smt,TPD6S300RUKR,C2649810,TPD6S300RUKR
+palm_power,U2031,top,smt,TPD6S300RUKR,C2649810,TPD6S300RUKR
+palm_power,U2032,top,smt,TPD6S300RUKR,C2649810,TPD6S300RUKR
+palm_power,U2040,top,smt,SN74CB3Q3257PWR,C397142,SN74CB3Q3257PWR
+palm_power,U2041,top,smt,SN74CB3Q3257PWR,C397142,SN74CB3Q3257PWR
+palm_power,U2042,top,smt,TLV810EA29DBZR,C2864432,TLV810EA29DBZR
+palm_power,U2101,top,smt,SN74LVC1G126DCKR,C88039,SN74LVC1G126DCKR
+palm_power,U2102,top,smt,SN74LVC1G126DCKR,C88039,SN74LVC1G126DCKR
+palm_power,USPI-P1001,top,smt,YXT-ZF70-06B-00(LC),C5361242,YXT-ZF70-06B-00(LC)
+palm_power,USPI-P1002,top,smt,YXT-ZF70-06B-00(LC),C5361242,YXT-ZF70-06B-00(LC)
+palm_power,USPI-P1003,top,smt,YXT-ZF70-06B-00(LC),C5361242,YXT-ZF70-06B-00(LC)
+palm_power,USPI-P1004,top,smt,YXT-ZF70-06B-00(LC),C5361242,YXT-ZF70-06B-00(LC)
+palm_power,USPI-P1005,top,smt,YXT-ZF70-06B-00(LC),C5361242,YXT-ZF70-06B-00(LC)
 encoder1,C2,top,smt,100nF,C2833634,TCC0201X5R104K6R3ZT
 encoder1,C4,top,smt,100nF,C2833634,TCC0201X5R104K6R3ZT
 encoder1,D1,top,smt,BLUE: 3V3 PRESENT,C434447,SZYY0402B
@@ -570,101 +540,6 @@ palm board,USPI-P2,top,smt,YXT-ZF70-06B-00(LC),C5361242,YXT-ZF70-06B-00(LC)
 palm board,USPI-P3,top,smt,YXT-ZF70-06B-00(LC),C5361242,YXT-ZF70-06B-00(LC)
 palm board,USPI-P4,top,smt,YXT-ZF70-06B-00(LC),C5361242,YXT-ZF70-06B-00(LC)
 palm board,USPI-P5,top,smt,YXT-ZF70-06B-00(LC),C5361242,YXT-ZF70-06B-00(LC)
-motor control board,C2,top,smt,104,C1591,CL10B104KB8NNNC
-motor control board,C3,top,smt,104,C1591,CL10B104KB8NNNC
-motor control board,C4,top,smt,10uF,C440198,GRM21BR61H106KE43L
-motor control board,C5,top,smt,104,C1591,CL10B104KB8NNNC
-motor control board,C6,top,smt,104,C1591,CL10B104KB8NNNC
-motor control board,C7,top,smt,10uF,C440198,GRM21BR61H106KE43L
-motor control board,C8,top,smt,0.1uF,C1591,CL10B104KB8NNNC
-motor control board,C9,top,smt,4.7uF,C1779,CL21A475KAQNNNE
-motor control board,C10,top,smt,0.1uF,C1591,CL10B104KB8NNNC
-motor control board,C11,top,smt,22nF,C21122,CL10B223KB8NNNC
-motor control board,C12,top,smt,10uF,C440198,GRM21BR61H106KE43L
-motor control board,C13,top,smt,4.7uf,C1872,CL31B475KAHNNNE
-motor control board,C14,top,smt,104,C1591,CL10B104KB8NNNC
-motor control board,C15,top,smt,104,C1591,CL10B104KB8NNNC
-motor control board,C16,top,smt,47uF,C90142,TMK325ABJ476MM-P
-motor control board,C17,top,smt,47uF,C90142,TMK325ABJ476MM-P
-motor control board,C18,top,smt,6.8pF,C318672,CL10C6R8CB8NNNC
-motor control board,C19,top,smt,0.1uF,C1591,CL10B104KB8NNNC
-motor control board,C20,top,smt,104,C1591,CL10B104KB8NNNC
-motor control board,C21,top,smt,104,C1591,CL10B104KB8NNNC
-motor control board,C22,top,smt,100nF,C1591,CL10B104KB8NNNC
-motor control board,C23,top,smt,22uF/35V,C778721,GMK325BJ226MM-P
-motor control board,C24,top,smt,22uF/35V,C778721,GMK325BJ226MM-P
-motor control board,C25,top,smt,100nF,C1591,CL10B104KB8NNNC
-motor control board,C26,top,smt,100nF,C1591,CL10B104KB8NNNC
-motor control board,C27,top,smt,22uF/35V,C778721,GMK325BJ226MM-P
-motor control board,C31,top,smt,100nF,C1591,CL10B104KB8NNNC
-motor control board,C32,top,smt,1uF,C15849,CL10A105KB8NNNC
-motor control board,C33,top,smt,100nF,C1591,CL10B104KB8NNNC
-motor control board,C34,top,smt,1uF,C15849,CL10A105KB8NNNC
-motor control board,C35,top,smt,100nF,C1591,CL10B104KB8NNNC
-motor control board,C36,top,smt,1uF,C15849,CL10A105KB8NNNC
-motor control board,D1,top,smt,SMCJ18A,C2996487,SMCJ18A
-motor control board,D2,top,smt,PRTR5V0U2X,C2827688,PRTR5V0U2X
-motor control board,H1,top,tht,KH-2.54FH-1X20P-H8.5,C2905423,KH-2.54FH-1X20P-H8.5
-motor control board,H2,top,tht,KH-2.54FH-1X20P-H8.5,C2905423,KH-2.54FH-1X20P-H8.5
-motor control board,J2,top,mechanical,Mounting hole 2.5mm,,
-motor control board,J3,top,mechanical,Mounting hole 2.5mm,,
-motor control board,J4,top,mechanical,Mounting hole 2.5mm,,
-motor control board,J5,top,mechanical,Mounting hole 2.5mm,,
-motor control board,J10,top,tht,XT30PW(2+2)-M.G.B,C19268030,XT30PW(2+2)-M.G.B
-motor control board,J11,top,tht,XT30PW-M,C431092,XT30PW-M
-motor control board,J12,top,smt,SM08B-SRSS-TB(LF)(SN),C160407,SM08B-SRSS-TB(LF)(SN)
-motor control board,L1,top,smt,2.2uH,C36409,SWPA4030S2R2MT
-motor control board,L2,top,smt,6.8uH,C18734458,HMS0630-6R8M
-motor control board,Q1,top,smt,UMWS8550,C545533,S8550
-motor control board,Q2,top,smt,UMWS8550,C545533,S8550
-motor control board,Q3,top,smt,UMWS8550,C545533,S8550
-motor control board,Q4,top,smt,UMWS8550,C545533,S8550
-motor control board,R1,top,smt,10K,C98220,RC0603FR-0710KL
-motor control board,R2,top,smt,10K,C98220,RC0603FR-0710KL
-motor control board,R3,top,smt,10K,C98220,RC0603FR-0710KL
-motor control board,R4,top,smt,10K,C98220,RC0603FR-0710KL
-motor control board,R5,top,smt,10K,C98220,RC0603FR-0710KL
-motor control board,R6,top,smt,10K,C98220,RC0603FR-0710KL
-motor control board,R7,top,smt,10K,C98220,RC0603FR-0710KL
-motor control board,R8,top,smt,10K,C98220,RC0603FR-0710KL
-motor control board,R9,top,smt,20K,C4184,0603WAF2002T5E
-motor control board,R10,top,smt,20K,C4184,0603WAF2002T5E
-motor control board,R11,top,smt,180K,C137586,RC0805FR-07180KL
-motor control board,R12,top,smt,43K,C17695,0805W8F4302T5E
-motor control board,R13,top,smt,200k,C25811,0603WAF2003T5E
-motor control board,R14,top,smt,5.1k,C23186,0603WAF5101T5E
-motor control board,R15,top,smt,5.1k,C23186,0603WAF5101T5E
-motor control board,R16,top,smt,10K,C98220,RC0603FR-0710KL
-motor control board,R17,top,smt,10K,C98220,RC0603FR-0710KL
-motor control board,R18,top,smt,10K,C98220,RC0603FR-0710KL
-motor control board,R19,top,smt,10K,C98220,RC0603FR-0710KL
-motor control board,R20,top,smt,453k,C25818,0603WAF4533T5E
-motor control board,R21,top,smt,100k,C25803,0603WAF1003T5E
-motor control board,R22,top,smt,1M,C22935,0603WAF1004T5E
-motor control board,R23,top,smt,10K,C98220,RC0603FR-0710KL
-motor control board,R24,top,smt,10K,C98220,RC0603FR-0710KL
-motor control board,R25,top,smt,10K,C98220,RC0603FR-0710KL
-motor control board,R26,top,smt,10K,C98220,RC0603FR-0710KL
-motor control board,R27,top,smt,20K,C4184,0603WAF2002T5E
-motor control board,R28,top,smt,20K,C4184,0603WAF2002T5E
-motor control board,R29,top,smt,53.6k,C137700,RC0603FR-0753K6L
-motor control board,R30,top,smt,10.2k,C183219,RC0603FR-0710K2L
-motor control board,R36,top,smt,120Ω,C17909,1206W4F1200T5E
-motor control board,U1,top,smt,SN74LVC1G126DCKR,C88039,SN74LVC1G126DCKR
-motor control board,U2,top,smt,SN74LVC1G126DCKR,C88039,SN74LVC1G126DCKR
-motor control board,U3,top,smt,TYPE-C-31-M-12,C165948,TYPE-C-31-M-12
-motor control board,U4,top,smt,SN74LVC1G125DCKR,C7833,SN74LVC1G125DCKR
-motor control board,U5,top,smt,SN74LVC1G125DCKR,C7833,SN74LVC1G125DCKR
-motor control board,U6,top,smt,SCT2432STER,C509398,SCT2432STER
-motor control board,U7,top,smt,TLV62568DBV,C163219,TLV62568DBVR
-motor control board,U8,top,smt,SN74LVC1G126DCKR,C88039,SN74LVC1G126DCKR
-motor control board,U9,top,smt,SN74LVC1G126DCKR,C88039,SN74LVC1G126DCKR
-motor control board,U10,top,smt,SN74LVC1G125DCKR,C7833,SN74LVC1G125DCKR
-motor control board,U11,top,smt,SN74LVC1G125DCKR,C7833,SN74LVC1G125DCKR
-motor control board,U12,top,smt,SN65HVD230,C12084,SN65HVD230DR
-motor control board,U30,top,smt,TPD6S300RUKR,C2649810,TPD6S300RUKR
-motor control board,U31,top,smt,TPD6S300RUKR,C2649810,TPD6S300RUKR
-motor control board,U32,top,smt,TPD6S300RUKR,C2649810,TPD6S300RUKR
 power board,C1,top,smt,0.1uF,C1591,CL10B104KB8NNNC
 power board,C2,top,smt,0.1uF,C1591,CL10B104KB8NNNC
 power board,C3,top,tht,1500uF/35V,C49232905,PA35V1500M10X17
@@ -684,6 +559,40 @@ power board,C16,top,tht,1500uF/35V,C49232905,PA35V1500M10X17
 power board,C17,top,smt,47uF/50V,C20044610,KRM55WR71H476MH13L
 power board,C18,top,smt,47uF/50V,C20044610,KRM55WR71H476MH13L
 power board,C19,top,smt,47uF/50V,C20044610,KRM55WR71H476MH13L
+power board,C20,top,smt,0.1uF,C1591,CL10B104KB8NNNC
+power board,C102,top,smt,104,C1591,CL10B104KB8NNNC
+power board,C103,top,smt,104,C1591,CL10B104KB8NNNC
+power board,C104,top,smt,10uF,C440198,GRM21BR61H106KE43L
+power board,C105,top,smt,104,C1591,CL10B104KB8NNNC
+power board,C106,top,smt,104,C1591,CL10B104KB8NNNC
+power board,C107,top,smt,10uF,C440198,GRM21BR61H106KE43L
+power board,C108,top,smt,0.1uF,C1591,CL10B104KB8NNNC
+power board,C109,top,smt,4.7uF,C1779,CL21A475KAQNNNE
+power board,C110,top,smt,0.1uF,C1591,CL10B104KB8NNNC
+power board,C111,top,smt,22nF,C21122,CL10B223KB8NNNC
+power board,C112,top,smt,10uF,C440198,GRM21BR61H106KE43L
+power board,C113,top,smt,4.7uf,C1872,CL31B475KAHNNNE
+power board,C114,top,smt,104,C1591,CL10B104KB8NNNC
+power board,C115,top,smt,104,C1591,CL10B104KB8NNNC
+power board,C116,top,smt,47uF,C90142,TMK325ABJ476MM-P
+power board,C117,top,smt,47uF,C90142,TMK325ABJ476MM-P
+power board,C118,top,smt,6.8pF,C318672,CL10C6R8CB8NNNC
+power board,C119,top,smt,0.1uF,C1591,CL10B104KB8NNNC
+power board,C120,top,smt,104,C1591,CL10B104KB8NNNC
+power board,C121,top,smt,104,C1591,CL10B104KB8NNNC
+power board,C123,top,smt,22uF/35V,C778721,GMK325BJ226MM-P
+power board,C124,top,smt,22uF/35V,C778721,GMK325BJ226MM-P
+power board,C125,top,smt,100nF,C1591,CL10B104KB8NNNC
+power board,C127,top,smt,22uF/35V,C778721,GMK325BJ226MM-P
+power board,C131,top,smt,100nF,C1591,CL10B104KB8NNNC
+power board,C132,top,smt,1uF,C15849,CL10A105KB8NNNC
+power board,C133,top,smt,100nF,C1591,CL10B104KB8NNNC
+power board,C134,top,smt,1uF,C15849,CL10A105KB8NNNC
+power board,C135,top,smt,100nF,C1591,CL10B104KB8NNNC
+power board,C136,top,smt,1uF,C15849,CL10A105KB8NNNC
+power board,C143,top,smt,100nF,C1591,CL10B104KB8NNNC
+power board,C144,top,smt,100nF,C1591,CL10B104KB8NNNC
+power board,C145,top,smt,100nF,C1591,CL10B104KB8NNNC
 power board,CN1,top,tht,22035035,C293315,22035035
 power board,CN2,top,tht,22035035,C293315,22035035
 power board,CN3,top,tht,22035035,C293315,22035035
@@ -703,18 +612,79 @@ power board,CN20,top,tht,22035035,C293315,22035035
 power board,CN21,top,tht,22035035,C293315,22035035
 power board,CN22,top,tht,22035035,C293315,22035035
 power board,D1,top,smt,SMCJ18A,C2996487,SMCJ18A
+power board,D2,top,smt,PRTR5V0U2X,C2827688,PRTR5V0U2X
+power board,D3,top,smt,SMCJ18A,C2996487,SMCJ18A
+power board,H1,top,tht,KH-2.54FH-1X20P-H8.5,C2905423,KH-2.54FH-1X20P-H8.5
+power board,H2,top,tht,KH-2.54FH-1X20P-H8.5,C2905423,KH-2.54FH-1X20P-H8.5
 power board,J1,top,mechanical,Mounting hole 2.5mm,,
 power board,J2,top,mechanical,Mounting hole 2.5mm,,
 power board,J3,top,mechanical,Mounting hole 2.5mm,,
 power board,J4,top,mechanical,Mounting hole 2.5mm,,
-power board,J7,top,tht,XT30PW-F,C2913282,XT30PW-F
 power board,J8,top,smt,SM08B-SRSS-TB(LF)(SN),C160407,SM08B-SRSS-TB(LF)(SN)
 power board,J9,top,tht,XT30PW-F,C2913282,XT30PW-F
+power board,J10,top,tht,XT30PW(2+2)-M.G.B,C19268030,XT30PW(2+2)-M.G.B
+power board,L1,top,smt,2.2uH,C36409,SWPA4030S2R2MT
+power board,L2,top,smt,6.8uH,C18734458,HMS0630-6R8M
 power board,Q1,top,smt,NTMFS5C612NL,C348543,NTMFS5C612NLT1G
+power board,Q101,top,smt,UMWS8550,C545533,S8550
+power board,Q102,top,smt,UMWS8550,C545533,S8550
+power board,Q103,top,smt,UMWS8550,C545533,S8550
+power board,Q104,top,smt,UMWS8550,C545533,S8550
 power board,R6,top,smt,100k,C25803,0603WAF1003T5E
 power board,R7,top,smt,10,C22859,0603WAF100JT5E
+power board,R101,top,smt,10K,C98220,RC0603FR-0710KL
+power board,R102,top,smt,10K,C98220,RC0603FR-0710KL
+power board,R103,top,smt,10K,C98220,RC0603FR-0710KL
+power board,R104,top,smt,10K,C98220,RC0603FR-0710KL
+power board,R105,top,smt,10K,C98220,RC0603FR-0710KL
+power board,R106,top,smt,10K,C98220,RC0603FR-0710KL
+power board,R107,top,smt,10K,C98220,RC0603FR-0710KL
+power board,R108,top,smt,10K,C98220,RC0603FR-0710KL
+power board,R109,top,smt,20K,C4184,0603WAF2002T5E
+power board,R110,top,smt,20K,C4184,0603WAF2002T5E
+power board,R111,top,smt,180K,C137586,RC0805FR-07180KL
+power board,R112,top,smt,43K,C17695,0805W8F4302T5E
+power board,R113,top,smt,200k,C25811,0603WAF2003T5E
+power board,R114,top,smt,5.1k,C23186,0603WAF5101T5E
+power board,R115,top,smt,5.1k,C23186,0603WAF5101T5E
+power board,R116,top,smt,10K,C98220,RC0603FR-0710KL
+power board,R117,top,smt,10K,C98220,RC0603FR-0710KL
+power board,R118,top,smt,10K,C98220,RC0603FR-0710KL
+power board,R119,top,smt,10K,C98220,RC0603FR-0710KL
+power board,R120,top,smt,453k,C25818,0603WAF4533T5E
+power board,R121,top,smt,100k,C25803,0603WAF1003T5E
+power board,R122,top,smt,1M,C22935,0603WAF1004T5E
+power board,R123,top,smt,10K,C98220,RC0603FR-0710KL
+power board,R124,top,smt,10K,C98220,RC0603FR-0710KL
+power board,R125,top,smt,10K,C98220,RC0603FR-0710KL
+power board,R126,top,smt,10K,C98220,RC0603FR-0710KL
+power board,R127,top,smt,20K,C4184,0603WAF2002T5E
+power board,R128,top,smt,20K,C4184,0603WAF2002T5E
+power board,R129,top,smt,53.6k,C137700,RC0603FR-0753K6L
+power board,R130,top,smt,10.2k,C183219,RC0603FR-0710K2L
+power board,R136,top,smt,120Ω,C17909,1206W4F1200T5E
+power board,R152,top,smt,10K,C98220,RC0603FR-0710KL
+power board,R153,top,smt,10K,C98220,RC0603FR-0710KL
 power board,U1,top,tht,XT60PW-M,C98732,XT60PW-M
 power board,U2,top,smt,LM74700QDBVRQ1,C2941042,LM74700QDBVRQ1
+power board,U3,top,smt,TYPE-C-31-M-12,C165948,TYPE-C-31-M-12
+power board,U4,top,smt,SN74LVC1G125DCKR,C7833,SN74LVC1G125DCKR
+power board,U5,top,smt,SN74LVC1G125DCKR,C7833,SN74LVC1G125DCKR
+power board,U6,top,smt,SCT2432STER,C509398,SCT2432STER
+power board,U7,top,smt,TLV62568DBV,C163219,TLV62568DBVR
+power board,U8,top,smt,SN74LVC1G126DCKR,C88039,SN74LVC1G126DCKR
+power board,U9,top,smt,SN74LVC1G126DCKR,C88039,SN74LVC1G126DCKR
+power board,U10,top,smt,SN74LVC1G125DCKR,C7833,SN74LVC1G125DCKR
+power board,U11,top,smt,SN74LVC1G125DCKR,C7833,SN74LVC1G125DCKR
+power board,U12,top,smt,SN65HVD230,C12084,SN65HVD230DR
+power board,U30,top,smt,TPD6S300RUKR,C2649810,TPD6S300RUKR
+power board,U31,top,smt,TPD6S300RUKR,C2649810,TPD6S300RUKR
+power board,U32,top,smt,TPD6S300RUKR,C2649810,TPD6S300RUKR
+power board,U40,top,smt,SN74CB3Q3257PWR,C397142,SN74CB3Q3257PWR
+power board,U41,top,smt,SN74CB3Q3257PWR,C397142,SN74CB3Q3257PWR
+power board,U42,top,smt,TLV810EA29DBZR,C2864432,TLV810EA29DBZR
+power board,U101,top,smt,SN74LVC1G126DCKR,C88039,SN74LVC1G126DCKR
+power board,U102,top,smt,SN74LVC1G126DCKR,C88039,SN74LVC1G126DCKR
 fpc_encoder1_to_encoder2,J1,top,contact,encoder1.J4 front fingers,,
 fpc_encoder1_to_encoder2,J2,top,contact,encoder2.J4 front fingers,,
 fpc_encoder1_to_encoder2,LOC1,top,mechanical,NPTH 1.2,,

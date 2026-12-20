@@ -1,0 +1,169 @@
+{
+  "kicad": "10.0.8",
+  "erc": 0,
+  "ignored": 0,
+  "exclusions": 0,
+  "components": 145,
+  "fitted": 141,
+  "lcsc_codes": 46,
+  "nodes": 498,
+  "nets": 108,
+  "unconnected_nc": 38,
+  "r1_delta_counts": {
+    "unchanged": 445,
+    "removed": 85,
+    "added": 45,
+    "changed": 8
+  },
+  "deliberate_net_changes": [
+    [
+      "H1",
+      "8",
+      "GND",
+      "/PICO_DET"
+    ],
+    [
+      "H2",
+      "4",
+      "/PICO_3V3_EN",
+      "unconnected-(H2-Pad4)"
+    ],
+    [
+      "U30",
+      "11",
+      "/DATA2_INT",
+      "/SAFE2"
+    ],
+    [
+      "U30",
+      "12",
+      "/DATA1_INT",
+      "/SAFE1"
+    ],
+    [
+      "U31",
+      "11",
+      "/DATA4_INT",
+      "/SAFE4"
+    ],
+    [
+      "U31",
+      "12",
+      "/DATA3_INT",
+      "/SAFE3"
+    ],
+    [
+      "U32",
+      "11",
+      "/DATA4_INT",
+      "/SAFE6"
+    ],
+    [
+      "U32",
+      "12",
+      "/DATA3_INT",
+      "/SAFE5"
+    ]
+  ],
+  "unexpected_connections": 0,
+  "removed": [
+    "C122",
+    "C126",
+    "C137",
+    "C138",
+    "C139",
+    "C140",
+    "C141",
+    "C142",
+    "D4",
+    "R150",
+    "R151",
+    "U33",
+    "U34",
+    "U35"
+  ],
+  "added": [
+    "C143",
+    "C144",
+    "C145",
+    "R152",
+    "R153",
+    "U40",
+    "U41",
+    "U42"
+  ],
+  "states": {
+    "BUS_DISABLE=0 PICO_DET=0": {
+      "/DATA1_INT": [
+        "/SAFE1"
+      ],
+      "/DATA2_INT": [
+        "/SAFE2"
+      ],
+      "/DATA3_INT": [
+        "/SAFE3"
+      ],
+      "/DATA4_INT": [
+        "/SAFE4",
+        "/SAFE5",
+        "/SAFE6"
+      ]
+    },
+    "BUS_DISABLE=0 PICO_DET=1": {
+      "/TEST1": [
+        "/SAFE1"
+      ],
+      "/TEST2": [
+        "/SAFE2"
+      ],
+      "/TEST3": [
+        "/SAFE3"
+      ],
+      "/TEST4": [
+        "/SAFE4"
+      ],
+      "/TEST5": [
+        "/SAFE5"
+      ],
+      "/TEST6": [
+        "/SAFE6"
+      ]
+    },
+    "BUS_DISABLE=1 PICO_DET=0": {},
+    "BUS_DISABLE=1 PICO_DET=1": {}
+  },
+  "local_socket_counts": [
+    3,
+    3,
+    3,
+    9
+  ],
+  "legacy_socket_counts": [
+    3,
+    3,
+    6,
+    6
+  ],
+  "notes": [
+    "U40/U41: A/B are passive bilateral FET contacts. S & OE are inputs, VCC and GND power inputs. U41 unused A-side pins are grounded per TI SCDS135F section 8.1.",
+    "U42: standard DBZ: 1 GND, 2 active-high RESET, 3 VDD. 2.93 V nominal threshold. Delay after VIT+ crossing 130/200/270 ms at specified test conditions.",
+    "The OVP faces servo connectors only. TEST1-6 lead directly to switch B2 pins; no 12 V allowed on J8. J9 and J10 share D3.",
+    "The checks establish schematic topology only. Power sequence, 1 Mbps timing with up to 12 servos on UART4, fault recovery and reverse feed require bench tests."
+  ],
+  "references": {
+    "mux": "https://www.ti.com/lit/ds/symlink/sn74cb3q3257.pdf",
+    "supervisor": "https://www.ti.com/lit/ds/symlink/tlv810e.pdf"
+  },
+  "source_sha256": {
+    "power_board.kicad_sch": "409cd3109cb46ab5ffaa806a480e3a362d291f66e41e4ea0313ba2fc4e35b564",
+    "board.xml": "17b942f2b7a9e871d4e2b2f624ee4d966736f57626a53f04566d3c63ebe80893",
+    "old_motor.xml": "9ec99c2e38e8751df148987868b8f0866b267d0b24c8ff4f8d44a7d9c3cefc1f"
+  },
+  "final_sha256": {
+    "power_board.kicad_sch": "01df054916fc19f4d867d3c9b99acfaab9e71786c38354feb53a2bae4c2df7d6",
+    "MMHand_power.kicad_sym": "ed273a580028b62f7406fec9ed38e8a62cc067dba89718bc1087de44a86e2a98",
+    "board.xml": "aad84050d4b3ea9532a8a3fbed357920cec478aa7197946ca31727d18fab79de",
+    "power_board.pdf": "fba5d2d928e352ffe9a1074306160ade177b195dea63cb8da4fd453e88af5cb1",
+    "power_board.png": "5f540891c6def83420d0a13eb57d636b2a07106a53f712dae26152c8608dec59"
+  }
+}

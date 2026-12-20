@@ -3,6 +3,13 @@
   (generator eeschema)
   (uuid "fe5ae2cc-57cc-4d26-961d-6e11686508d6")
   (paper "A4")
+  (title_block
+    (title "MM-Hand | FPC 2   /   Encoder interconnect")
+    (date "2026-12-20")
+    (rev "v1.6")
+    (company "MM-Hand")
+    (comment 1 "6 CIRCUITS     /     0.50 mm PITCH     /     ENIG")
+  )
   (lib_symbols
     (symbol "FlexContact:SixCircuit"
       (pin_names
@@ -270,7 +277,7 @@
   )
   (symbol
     (lib_id "FlexContact:SixCircuit")
-    (at 64.77 64.77 0)
+    (at 59.69 64.77 0)
     (unit 1)
     (exclude_from_sim no)
     (in_bom no)
@@ -278,23 +285,23 @@
     (dnp no)
     (uuid "f09ad9db-0967-4764-bbf4-d1d90880e4d1")
     (property "Reference" "J1"
-      (at 65 56.11 0)
+      (at 50.19 46.5 0)
       (effects
         (font
-          (size 0.9 0.9)
+          (size 1.45 1.45)
         )
       )
     )
     (property "Value" "encoder3.J4 back fingers"
-      (at 65 58.65 0)
+      (at 50.19 50.1 0)
       (effects
         (font
-          (size 0.9 0.9)
+          (size 1.17 1.17)
         )
       )
     )
     (property "Footprint" "Flex:FPC2_J1"
-      (at 65 65 0)
+      (at 59.92 65.0 0)
       (effects
         (font
           (size 0.9 0.9)
@@ -303,7 +310,7 @@
       )
     )
     (property "Datasheet" ""
-      (at 65 65 0)
+      (at 59.92 65.0 0)
       (effects
         (font
           (size 0.9 0.9)
@@ -358,8 +365,8 @@
   )
   (wire
     (pts
-      (xy 59.69 59.69)
       (xy 54.61 59.69)
+      (xy 49.53 59.69)
     )
     (stroke
       (width 0)
@@ -368,18 +375,19 @@
     (uuid "52769b8a-3d29-42b8-8e8d-ee90c11cf57c")
   )
   (label "GND"
-    (at 54.61 59.69 0)
+    (at 49.53 59.69 0)
     (effects
       (font
-        (size 0.9 0.9)
+        (size 1.1 1.1)
       )
+      (justify right bottom)
     )
     (uuid "dc21b67f-6131-4a3a-8d0b-7e0e91957a0c")
   )
   (wire
     (pts
-      (xy 59.69 62.23)
       (xy 54.61 62.23)
+      (xy 49.53 62.23)
     )
     (stroke
       (width 0)
@@ -388,18 +396,19 @@
     (uuid "518f2430-8c04-45d6-a55f-9513f3614d9a")
   )
   (label "MISO_RETURN"
-    (at 54.61 62.23 0)
+    (at 49.53 62.23 0)
     (effects
       (font
-        (size 0.9 0.9)
+        (size 1.1 1.1)
       )
+      (justify right bottom)
     )
     (uuid "75a64690-79b7-4813-ac03-86aac629ef3f")
   )
   (wire
     (pts
-      (xy 59.69 64.77)
       (xy 54.61 64.77)
+      (xy 49.53 64.77)
     )
     (stroke
       (width 0)
@@ -408,18 +417,19 @@
     (uuid "88b1a98c-9ff0-4d14-9b41-be0871c60952")
   )
   (label "CLK"
-    (at 54.61 64.77 0)
+    (at 49.53 64.77 0)
     (effects
       (font
-        (size 0.9 0.9)
+        (size 1.1 1.1)
       )
+      (justify right bottom)
     )
     (uuid "dc00d7ff-d7ee-46b9-9f3c-3a64deca87ad")
   )
   (wire
     (pts
-      (xy 59.69 67.31)
       (xy 54.61 67.31)
+      (xy 49.53 67.31)
     )
     (stroke
       (width 0)
@@ -428,18 +438,19 @@
     (uuid "839dc082-e3ec-4a68-9e77-b51253ea4fe1")
   )
   (label "MISO_LINK"
-    (at 54.61 67.31 0)
+    (at 49.53 67.31 0)
     (effects
       (font
-        (size 0.9 0.9)
+        (size 1.1 1.1)
       )
+      (justify right bottom)
     )
     (uuid "ee1abb07-14c4-4b95-bd05-b2c48507fdfa")
   )
   (wire
     (pts
-      (xy 59.69 69.85)
       (xy 54.61 69.85)
+      (xy 49.53 69.85)
     )
     (stroke
       (width 0)
@@ -448,18 +459,19 @@
     (uuid "41a26f25-dd0d-4335-9d73-013c5dad5864")
   )
   (label "CSn"
-    (at 54.61 69.85 0)
+    (at 49.53 69.85 0)
     (effects
       (font
-        (size 0.9 0.9)
+        (size 1.1 1.1)
       )
+      (justify right bottom)
     )
     (uuid "cde8dc50-7494-46aa-a1c7-7866185fe6d0")
   )
   (wire
     (pts
-      (xy 59.69 72.39)
       (xy 54.61 72.39)
+      (xy 49.53 72.39)
     )
     (stroke
       (width 0)
@@ -468,17 +480,18 @@
     (uuid "0ef532a9-4289-4055-ac03-0ca8a5eebaaa")
   )
   (label "VCC_3V3"
-    (at 54.61 72.39 0)
+    (at 49.53 72.39 0)
     (effects
       (font
-        (size 0.9 0.9)
+        (size 1.1 1.1)
       )
+      (justify right bottom)
     )
     (uuid "4d5181de-80a1-45c4-9c47-ba63366048e5")
   )
   (symbol
     (lib_id "FlexContact:SixCircuit")
-    (at 139.7 64.77 0)
+    (at 259.08 64.77 0)
     (unit 1)
     (exclude_from_sim no)
     (in_bom no)
@@ -486,23 +499,23 @@
     (dnp no)
     (uuid "614f32f4-a1ad-4c7a-a4fa-32662411a080")
     (property "Reference" "J2"
-      (at 140 56.11 0)
+      (at 249.58 46.5 0)
       (effects
         (font
-          (size 0.9 0.9)
+          (size 1.45 1.45)
         )
       )
     )
     (property "Value" "encoder2.J1 front fingers"
-      (at 140 58.65 0)
+      (at 249.58 50.1 0)
       (effects
         (font
-          (size 0.9 0.9)
+          (size 1.17 1.17)
         )
       )
     )
     (property "Footprint" "Flex:FPC2_J2"
-      (at 140 65 0)
+      (at 259.38 65.0 0)
       (effects
         (font
           (size 0.9 0.9)
@@ -511,7 +524,7 @@
       )
     )
     (property "Datasheet" ""
-      (at 140 65 0)
+      (at 259.38 65.0 0)
       (effects
         (font
           (size 0.9 0.9)
@@ -566,8 +579,8 @@
   )
   (wire
     (pts
-      (xy 134.62 59.69)
-      (xy 129.54 59.69)
+      (xy 254.0 59.69)
+      (xy 248.92 59.69)
     )
     (stroke
       (width 0)
@@ -576,18 +589,19 @@
     (uuid "de99f2ed-b848-46dd-b2f1-29473118efed")
   )
   (label "GND"
-    (at 129.54 59.69 0)
+    (at 248.92 59.69 0)
     (effects
       (font
-        (size 0.9 0.9)
+        (size 1.1 1.1)
       )
+      (justify right bottom)
     )
     (uuid "07b83d93-0e0b-4284-a1d1-4a479d8c2234")
   )
   (wire
     (pts
-      (xy 134.62 62.23)
-      (xy 129.54 62.23)
+      (xy 254.0 62.23)
+      (xy 248.92 62.23)
     )
     (stroke
       (width 0)
@@ -596,18 +610,19 @@
     (uuid "1f250d16-0b70-4a9b-b039-6cd719db318f")
   )
   (label "MISO_RETURN"
-    (at 129.54 62.23 0)
+    (at 248.92 62.23 0)
     (effects
       (font
-        (size 0.9 0.9)
+        (size 1.1 1.1)
       )
+      (justify right bottom)
     )
     (uuid "e178ba0d-9ad0-4d15-a73d-1bbd16ef2205")
   )
   (wire
     (pts
-      (xy 134.62 64.77)
-      (xy 129.54 64.77)
+      (xy 254.0 64.77)
+      (xy 248.92 64.77)
     )
     (stroke
       (width 0)
@@ -616,18 +631,19 @@
     (uuid "aa69e8e1-5fdb-4d25-9c16-cca81c3436e3")
   )
   (label "CLK"
-    (at 129.54 64.77 0)
+    (at 248.92 64.77 0)
     (effects
       (font
-        (size 0.9 0.9)
+        (size 1.1 1.1)
       )
+      (justify right bottom)
     )
     (uuid "f098a286-b9c6-4792-9bc0-62fa73c62e22")
   )
   (wire
     (pts
-      (xy 134.62 67.31)
-      (xy 129.54 67.31)
+      (xy 254.0 67.31)
+      (xy 248.92 67.31)
     )
     (stroke
       (width 0)
@@ -636,18 +652,19 @@
     (uuid "38dfa9a8-3c11-43f2-abea-d9e8eef03487")
   )
   (label "MISO_LINK"
-    (at 129.54 67.31 0)
+    (at 248.92 67.31 0)
     (effects
       (font
-        (size 0.9 0.9)
+        (size 1.1 1.1)
       )
+      (justify right bottom)
     )
     (uuid "23615eab-8a95-46ee-8701-ad5711cf9380")
   )
   (wire
     (pts
-      (xy 134.62 69.85)
-      (xy 129.54 69.85)
+      (xy 254.0 69.85)
+      (xy 248.92 69.85)
     )
     (stroke
       (width 0)
@@ -656,18 +673,19 @@
     (uuid "a5a30849-8884-415b-ad6e-735aa6e6bfa2")
   )
   (label "CSn"
-    (at 129.54 69.85 0)
+    (at 248.92 69.85 0)
     (effects
       (font
-        (size 0.9 0.9)
+        (size 1.1 1.1)
       )
+      (justify right bottom)
     )
     (uuid "cded57aa-cfe6-452f-b287-cc8807022b46")
   )
   (wire
     (pts
-      (xy 134.62 72.39)
-      (xy 129.54 72.39)
+      (xy 254.0 72.39)
+      (xy 248.92 72.39)
     )
     (stroke
       (width 0)
@@ -676,39 +694,1445 @@
     (uuid "0c673896-b627-49cf-8120-5d6737a26626")
   )
   (label "VCC_3V3"
-    (at 129.54 72.39 0)
+    (at 248.92 72.39 0)
     (effects
       (font
-        (size 0.9 0.9)
+        (size 1.1 1.1)
       )
+      (justify right bottom)
     )
     (uuid "2fa76733-9022-446e-8677-acf046dff148")
   )
-  (text "fpc_encoder2_to_encoder3 - six circuits, 0.5 mm pitch; mating pin numbers preserved"
-    (at 60 30 0)
+  (text "MM-HAND"
+    (exclude_from_sim no)
+    (at 15 20.6 0)
     (effects
       (font
-        (size 1.4 1.4)
+        (size 3.55 3.55)
+        (bold yes)
+        (color 26 56 83 1)
       )
+      (justify left)
     )
-    (uuid "13ff242b-ac80-49f0-b4ac-1b3d92ccc4b3")
+    (uuid "0d70dd3e-5578-525e-90c3-3b7c83e43f58")
   )
-  (text "Flex: 0.12 mm nominal; reinforced mating ends: 0.30 mm total. RA copper / PI."
-    (at 60 100 0)
-    (effects
-      (font
-        (size 1.1 1.1)
-      )
+  (polyline
+    (pts
+      (xy 45 17)
+      (xy 45 24.6)
     )
-    (uuid "3b390773-1ba6-4b48-988e-55dc4d22ff33")
+    (stroke
+      (width 0.32)
+      (type default)
+      (color 155 173 182 1)
+    )
+    (fill
+      (type none)
+    )
+    (uuid "e05f03eb-c114-50f7-99e8-407a3178c967")
   )
-  (text "fpc_encoder2_to_encoder3 encoder3 contact face = BACK"
-    (at 60 110 0)
+  (text "FPC 2   /   Encoder interconnect"
+    (exclude_from_sim no)
+    (at 50 20.8 0)
     (effects
       (font
-        (size 1.1 1.1)
+        (size 2.55 2.55)
+        (bold yes)
+        (color 26 56 83 1)
+      )
+      (justify left)
+    )
+    (uuid "fa77089d-dc21-5b1e-b7fe-f0b1318cda3d")
+  )
+  (text "6 CIRCUITS     /     0.50 mm PITCH     /     ENIG"
+    (exclude_from_sim no)
+    (at 282 20.8 0)
+    (effects
+      (font
+        (size 1.34 1.34)
+        (color 69 90 107 1)
+      )
+      (justify right)
+    )
+    (uuid "47a556cb-a257-54bc-8fec-96397cdbcb3f")
+  )
+  (polyline
+    (pts
+      (xy 15 28)
+      (xy 83 28)
+    )
+    (stroke
+      (width 0.68)
+      (type default)
+      (color 9 103 106 1)
+    )
+    (fill
+      (type none)
+    )
+    (uuid "66ea566e-4d80-51a3-8f50-0233fba2c4ca")
+  )
+  (polyline
+    (pts
+      (xy 86 28)
+      (xy 211 28)
+    )
+    (stroke
+      (width 0.68)
+      (type default)
+      (color 40 77 136 1)
+    )
+    (fill
+      (type none)
+    )
+    (uuid "a069763a-4527-5b11-874f-f1ff7d6b51aa")
+  )
+  (polyline
+    (pts
+      (xy 214 28)
+      (xy 282 28)
+    )
+    (stroke
+      (width 0.68)
+      (type default)
+      (color 9 103 106 1)
+    )
+    (fill
+      (type none)
+    )
+    (uuid "1ef41600-f618-5bbe-97f5-3a5e95a3b79e")
+  )
+  (rectangle
+    (start 15 32)
+    (end 83 101)
+    (stroke
+      (width 0.2)
+      (type default)
+      (color 155 173 182 1)
+    )
+    (fill
+      (type none)
+    )
+    (uuid "c8a8a79a-8fd5-53cb-bbd8-9ecccef7bc1f")
+  )
+  (rectangle
+    (start 16.2 32)
+    (end 83 39.4)
+    (stroke
+      (width 0.2)
+      (type default)
+      (color 155 173 182 1)
+    )
+    (fill
+      (type color)
+      (color 224 240 238 1)
+    )
+    (uuid "3aad901b-db82-50c0-8ff3-e078235304ce")
+  )
+  (rectangle
+    (start 15 32)
+    (end 16.2 39.4)
+    (stroke
+      (width 0.15)
+      (type default)
+      (color 9 103 106 1)
+    )
+    (fill
+      (type color)
+      (color 9 103 106 1)
+    )
+    (uuid "60b2c353-0d3f-5219-838a-861fe5292d76")
+  )
+  (text "01   /   J1   ENCODER3.J4"
+    (exclude_from_sim no)
+    (at 18.4 35.8 0)
+    (effects
+      (font
+        (size 1.65 1.65)
+        (bold yes)
+        (color 9 103 106 1)
+      )
+      (justify left)
+    )
+    (uuid "ddb63da5-4dfd-53ec-bb1d-ea2988541efd")
+  )
+  (text "BACK"
+    (exclude_from_sim no)
+    (at 79.9 35.8 0)
+    (effects
+      (font
+        (size 1.15 1.15)
+        (color 9 103 106 1)
+      )
+      (justify right)
+    )
+    (uuid "f788fcb9-4a96-5e04-abb0-95977bf556d9")
+  )
+  (polyline
+    (pts
+      (xy 20 78)
+      (xy 78 78)
+    )
+    (stroke
+      (width 0.16)
+      (type default)
+      (color 195 208 215 1)
+    )
+    (fill
+      (type none)
+    )
+    (uuid "fd0bb2da-a958-5e9c-9500-80cb3fab11e9")
+  )
+  (text "CONTACT   /   BACK"
+    (exclude_from_sim no)
+    (at 20 83.1 0)
+    (effects
+      (font
+        (size 1.36 1.36)
+        (bold yes)
+        (color 9 103 106 1)
+      )
+      (justify left)
+    )
+    (uuid "92fd6fe5-d6a4-58db-8f81-50b6f2a0f6e5")
+  )
+  (text "PI support on the front."
+    (exclude_from_sim no)
+    (at 20 88 0)
+    (effects
+      (font
+        (size 1.24 1.24)
+        (color 69 90 107 1)
+      )
+      (justify left)
+    )
+    (uuid "742050ba-c815-5bf7-9daa-4f83830cf0a7")
+  )
+  (text "End stiffener: 6.90 x 0.225 mm (L x T)"
+    (exclude_from_sim no)
+    (at 20 93.6 0)
+    (effects
+      (font
+        (size 1.13 1.13)
+        (color 69 90 107 1)
+      )
+      (justify left)
+    )
+    (uuid "2a143fb8-aef4-5ff9-a61a-2f041d5968a0")
+  )
+  (rectangle
+    (start 214 32)
+    (end 282 101)
+    (stroke
+      (width 0.2)
+      (type default)
+      (color 155 173 182 1)
+    )
+    (fill
+      (type none)
+    )
+    (uuid "a51abe08-b21e-5f6c-b3fd-ea4fa8ff3f96")
+  )
+  (rectangle
+    (start 215.2 32)
+    (end 282 39.4)
+    (stroke
+      (width 0.2)
+      (type default)
+      (color 155 173 182 1)
+    )
+    (fill
+      (type color)
+      (color 224 240 238 1)
+    )
+    (uuid "875386dc-de74-5c2e-9277-731d7338adfc")
+  )
+  (rectangle
+    (start 214 32)
+    (end 215.2 39.4)
+    (stroke
+      (width 0.15)
+      (type default)
+      (color 9 103 106 1)
+    )
+    (fill
+      (type color)
+      (color 9 103 106 1)
+    )
+    (uuid "5c8fbdd0-5e46-53b5-b275-8cad9c3ecbd3")
+  )
+  (text "03   /   J2   ENCODER2.J1"
+    (exclude_from_sim no)
+    (at 217.4 35.8 0)
+    (effects
+      (font
+        (size 1.65 1.65)
+        (bold yes)
+        (color 9 103 106 1)
+      )
+      (justify left)
+    )
+    (uuid "04b2c506-e407-5548-9420-77f30fdb701c")
+  )
+  (text "FRONT"
+    (exclude_from_sim no)
+    (at 278.9 35.8 0)
+    (effects
+      (font
+        (size 1.15 1.15)
+        (color 9 103 106 1)
+      )
+      (justify right)
+    )
+    (uuid "4ad07aba-9367-57db-87db-9609bd9e2944")
+  )
+  (polyline
+    (pts
+      (xy 219 78)
+      (xy 277 78)
+    )
+    (stroke
+      (width 0.16)
+      (type default)
+      (color 195 208 215 1)
+    )
+    (fill
+      (type none)
+    )
+    (uuid "e09cafd5-5520-5d77-a776-64f67b00fe96")
+  )
+  (text "CONTACT   /   FRONT"
+    (exclude_from_sim no)
+    (at 219 83.1 0)
+    (effects
+      (font
+        (size 1.36 1.36)
+        (bold yes)
+        (color 9 103 106 1)
+      )
+      (justify left)
+    )
+    (uuid "6b900694-f5b9-5dc4-aa63-0f5675e9ad1e")
+  )
+  (text "PI support on the back."
+    (exclude_from_sim no)
+    (at 219 88 0)
+    (effects
+      (font
+        (size 1.24 1.24)
+        (color 69 90 107 1)
+      )
+      (justify left)
+    )
+    (uuid "68bc177b-42be-58f9-83d9-e3aac342876b")
+  )
+  (text "End stiffener: 6.00 x 0.225 mm (L x T)"
+    (exclude_from_sim no)
+    (at 219 93.6 0)
+    (effects
+      (font
+        (size 1.13 1.13)
+        (color 69 90 107 1)
+      )
+      (justify left)
+    )
+    (uuid "a6d78651-7a08-55b6-b4ce-5732841c290e")
+  )
+  (rectangle
+    (start 86 32)
+    (end 211 101)
+    (stroke
+      (width 0.2)
+      (type default)
+      (color 155 173 182 1)
+    )
+    (fill
+      (type none)
+    )
+    (uuid "ca5f4b84-e07a-531e-8144-4fd8961a3126")
+  )
+  (rectangle
+    (start 87.2 32)
+    (end 211 39.4)
+    (stroke
+      (width 0.2)
+      (type default)
+      (color 155 173 182 1)
+    )
+    (fill
+      (type color)
+      (color 229 237 248 1)
+    )
+    (uuid "b7fd4f6d-3410-55c6-8a8c-6ab826b8f544")
+  )
+  (rectangle
+    (start 86 32)
+    (end 87.2 39.4)
+    (stroke
+      (width 0.15)
+      (type default)
+      (color 40 77 136 1)
+    )
+    (fill
+      (type color)
+      (color 40 77 136 1)
+    )
+    (uuid "a9b523b6-36bc-5325-82cb-26b0fb49c222")
+  )
+  (text "02   /   CONTACT MAP"
+    (exclude_from_sim no)
+    (at 89.4 35.8 0)
+    (effects
+      (font
+        (size 1.65 1.65)
+        (bold yes)
+        (color 40 77 136 1)
+      )
+      (justify left)
+    )
+    (uuid "d4101e16-4ac3-5717-888d-768beab82a4e")
+  )
+  (text "CORRESPONDING PINS"
+    (exclude_from_sim no)
+    (at 207.9 35.8 0)
+    (effects
+      (font
+        (size 1.15 1.15)
+        (color 40 77 136 1)
+      )
+      (justify right)
+    )
+    (uuid "f449bffb-b9e1-51d4-9fa6-bd6655e80e48")
+  )
+  (text "PIN"
+    (exclude_from_sim no)
+    (at 91 46.6 0)
+    (effects
+      (font
+        (size 1.18 1.18)
+        (bold yes)
+        (color 40 77 136 1)
+      )
+      (justify left)
+    )
+    (uuid "b681f42d-9570-5a32-ba61-39927e02baf3")
+  )
+  (text "ENCODER3.J4"
+    (exclude_from_sim no)
+    (at 104.5 46.6 0)
+    (effects
+      (font
+        (size 1.18 1.18)
+        (bold yes)
+        (color 40 77 136 1)
+      )
+      (justify left)
+    )
+    (uuid "918a7096-1941-5d28-a17b-868d1de9f8e4")
+  )
+  (text "FLEX NET"
+    (exclude_from_sim no)
+    (at 139.5 46.6 0)
+    (effects
+      (font
+        (size 1.18 1.18)
+        (bold yes)
+        (color 40 77 136 1)
+      )
+      (justify left)
+    )
+    (uuid "61ccca13-2273-5e4b-8b12-386d6ed263af")
+  )
+  (text "ENCODER2.J1"
+    (exclude_from_sim no)
+    (at 176.5 46.6 0)
+    (effects
+      (font
+        (size 1.18 1.18)
+        (bold yes)
+        (color 40 77 136 1)
+      )
+      (justify left)
+    )
+    (uuid "4f732af8-33f3-5a96-965c-b4ae4b868a7c")
+  )
+  (polyline
+    (pts
+      (xy 91 50.162)
+      (xy 206 50.162)
+    )
+    (stroke
+      (width 0.16)
+      (type default)
+      (color 195 208 215 1)
+    )
+    (fill
+      (type none)
+    )
+    (uuid "e7ccb1eb-545e-5e67-ae77-19df9f70edec")
+  )
+  (text "1"
+    (exclude_from_sim no)
+    (at 91 53.45 0)
+    (effects
+      (font
+        (size 1.2 1.2)
+        (color 69 90 107 1)
+      )
+      (justify left)
+    )
+    (uuid "5cc23554-b649-57f2-b055-7eb48824c103")
+  )
+  (text "GND"
+    (exclude_from_sim no)
+    (at 104.5 53.45 0)
+    (effects
+      (font
+        (size 1.2 1.2)
+        (color 69 90 107 1)
+      )
+      (justify left)
+    )
+    (uuid "eaf604ef-f987-598f-8600-f8c225e16fd4")
+  )
+  (text "GND"
+    (exclude_from_sim no)
+    (at 139.5 53.45 0)
+    (effects
+      (font
+        (size 1.2 1.2)
+        (color 69 90 107 1)
+      )
+      (justify left)
+    )
+    (uuid "496d4110-5953-5332-a706-a41a3074b3e3")
+  )
+  (text "GND"
+    (exclude_from_sim no)
+    (at 176.5 53.45 0)
+    (effects
+      (font
+        (size 1.2 1.2)
+        (color 69 90 107 1)
+      )
+      (justify left)
+    )
+    (uuid "f1629caa-a387-53e5-988a-eb8fd5fe5f6e")
+  )
+  (polyline
+    (pts
+      (xy 91 57.012)
+      (xy 206 57.012)
+    )
+    (stroke
+      (width 0.16)
+      (type default)
+      (color 195 208 215 1)
+    )
+    (fill
+      (type none)
+    )
+    (uuid "f6c57eff-edfc-530f-a236-1a25e6006012")
+  )
+  (text "2"
+    (exclude_from_sim no)
+    (at 91 60.3 0)
+    (effects
+      (font
+        (size 1.2 1.2)
+        (color 69 90 107 1)
+      )
+      (justify left)
+    )
+    (uuid "df66684c-96d6-5a94-ad36-d2ffa9839784")
+  )
+  (text "MISO_RETURN"
+    (exclude_from_sim no)
+    (at 104.5 60.3 0)
+    (effects
+      (font
+        (size 1.2 1.2)
+        (color 69 90 107 1)
+      )
+      (justify left)
+    )
+    (uuid "99833cf6-8fa3-57cd-a48e-3aa0c0d49e92")
+  )
+  (text "MISO_RETURN"
+    (exclude_from_sim no)
+    (at 139.5 60.3 0)
+    (effects
+      (font
+        (size 1.2 1.2)
+        (color 69 90 107 1)
+      )
+      (justify left)
+    )
+    (uuid "5780691e-dd4a-5c37-ba73-691c02b828d4")
+  )
+  (text "MISO"
+    (exclude_from_sim no)
+    (at 176.5 60.3 0)
+    (effects
+      (font
+        (size 1.2 1.2)
+        (color 69 90 107 1)
+      )
+      (justify left)
+    )
+    (uuid "c42ad603-9304-590e-83de-1951d3a2d7e1")
+  )
+  (polyline
+    (pts
+      (xy 91 63.862)
+      (xy 206 63.862)
+    )
+    (stroke
+      (width 0.16)
+      (type default)
+      (color 195 208 215 1)
+    )
+    (fill
+      (type none)
+    )
+    (uuid "bfabe081-9e5f-59b9-ba7e-4b782446aafe")
+  )
+  (text "3"
+    (exclude_from_sim no)
+    (at 91 67.15 0)
+    (effects
+      (font
+        (size 1.2 1.2)
+        (color 69 90 107 1)
+      )
+      (justify left)
+    )
+    (uuid "76c101e2-f9a2-5ed3-93ea-15c22acb2b2e")
+  )
+  (text "CLK"
+    (exclude_from_sim no)
+    (at 104.5 67.15 0)
+    (effects
+      (font
+        (size 1.2 1.2)
+        (color 69 90 107 1)
+      )
+      (justify left)
+    )
+    (uuid "107d455b-eb99-5dfd-91ff-4f71dc69ce8f")
+  )
+  (text "CLK"
+    (exclude_from_sim no)
+    (at 139.5 67.15 0)
+    (effects
+      (font
+        (size 1.2 1.2)
+        (color 69 90 107 1)
+      )
+      (justify left)
+    )
+    (uuid "cdd5fc52-e303-59fa-86de-3896dd350af5")
+  )
+  (text "CLK"
+    (exclude_from_sim no)
+    (at 176.5 67.15 0)
+    (effects
+      (font
+        (size 1.2 1.2)
+        (color 69 90 107 1)
+      )
+      (justify left)
+    )
+    (uuid "d3a0326d-47c7-5814-bdd1-f931aad086e2")
+  )
+  (polyline
+    (pts
+      (xy 91 70.712)
+      (xy 206 70.712)
+    )
+    (stroke
+      (width 0.16)
+      (type default)
+      (color 195 208 215 1)
+    )
+    (fill
+      (type none)
+    )
+    (uuid "a5342467-035a-51f5-8ed7-d6ab6f1945df")
+  )
+  (text "4"
+    (exclude_from_sim no)
+    (at 91 74.0 0)
+    (effects
+      (font
+        (size 1.2 1.2)
+        (color 69 90 107 1)
+      )
+      (justify left)
+    )
+    (uuid "cb30f96f-11e8-5f3b-a0f3-c3b9d4a5ec3f")
+  )
+  (text "MISO-Link"
+    (exclude_from_sim no)
+    (at 104.5 74.0 0)
+    (effects
+      (font
+        (size 1.2 1.2)
+        (color 69 90 107 1)
+      )
+      (justify left)
+    )
+    (uuid "acdb5662-735a-5a15-a68c-ba50e2735c6f")
+  )
+  (text "MISO_LINK"
+    (exclude_from_sim no)
+    (at 139.5 74.0 0)
+    (effects
+      (font
+        (size 1.2 1.2)
+        (color 69 90 107 1)
+      )
+      (justify left)
+    )
+    (uuid "734a7777-fdbc-56f7-837e-bfd5a8a536ba")
+  )
+  (text "MOSI"
+    (exclude_from_sim no)
+    (at 176.5 74.0 0)
+    (effects
+      (font
+        (size 1.2 1.2)
+        (color 69 90 107 1)
+      )
+      (justify left)
+    )
+    (uuid "e77fc9bb-1b43-5ced-a974-2a0b7824d3bb")
+  )
+  (polyline
+    (pts
+      (xy 91 77.562)
+      (xy 206 77.562)
+    )
+    (stroke
+      (width 0.16)
+      (type default)
+      (color 195 208 215 1)
+    )
+    (fill
+      (type none)
+    )
+    (uuid "527cbb68-ec05-54a5-905d-35764d0ad58a")
+  )
+  (text "5"
+    (exclude_from_sim no)
+    (at 91 80.85 0)
+    (effects
+      (font
+        (size 1.2 1.2)
+        (color 69 90 107 1)
+      )
+      (justify left)
+    )
+    (uuid "f422b86f-c56a-519e-a5fc-1a1a5d62339c")
+  )
+  (text "CSn"
+    (exclude_from_sim no)
+    (at 104.5 80.85 0)
+    (effects
+      (font
+        (size 1.2 1.2)
+        (color 69 90 107 1)
+      )
+      (justify left)
+    )
+    (uuid "f55dd918-45f1-5277-981a-9bc07a0c5ea7")
+  )
+  (text "CSn"
+    (exclude_from_sim no)
+    (at 139.5 80.85 0)
+    (effects
+      (font
+        (size 1.2 1.2)
+        (color 69 90 107 1)
+      )
+      (justify left)
+    )
+    (uuid "fa992a2e-1fbc-5c0a-8d32-e13f86242fb3")
+  )
+  (text "CSn"
+    (exclude_from_sim no)
+    (at 176.5 80.85 0)
+    (effects
+      (font
+        (size 1.2 1.2)
+        (color 69 90 107 1)
+      )
+      (justify left)
+    )
+    (uuid "2c79fdb4-9c4d-5b4c-b8c8-395130567f88")
+  )
+  (polyline
+    (pts
+      (xy 91 84.412)
+      (xy 206 84.412)
+    )
+    (stroke
+      (width 0.16)
+      (type default)
+      (color 195 208 215 1)
+    )
+    (fill
+      (type none)
+    )
+    (uuid "0e832326-f443-5c58-a3e8-7f14b81e201a")
+  )
+  (text "6"
+    (exclude_from_sim no)
+    (at 91 87.69999999999999 0)
+    (effects
+      (font
+        (size 1.2 1.2)
+        (color 69 90 107 1)
+      )
+      (justify left)
+    )
+    (uuid "5cb9214c-5286-5fbb-a6b6-35dbf12b7317")
+  )
+  (text "VCC"
+    (exclude_from_sim no)
+    (at 104.5 87.69999999999999 0)
+    (effects
+      (font
+        (size 1.2 1.2)
+        (color 69 90 107 1)
+      )
+      (justify left)
+    )
+    (uuid "ab641112-d431-5676-8d14-04facf0b2c69")
+  )
+  (text "VCC_3V3"
+    (exclude_from_sim no)
+    (at 139.5 87.69999999999999 0)
+    (effects
+      (font
+        (size 1.2 1.2)
+        (color 69 90 107 1)
+      )
+      (justify left)
+    )
+    (uuid "351fe046-3482-5848-be40-bd5e0b3aa15a")
+  )
+  (text "VCC"
+    (exclude_from_sim no)
+    (at 176.5 87.69999999999999 0)
+    (effects
+      (font
+        (size 1.2 1.2)
+        (color 69 90 107 1)
+      )
+      (justify left)
+    )
+    (uuid "e8c0c809-1ff1-55b3-bf9a-4a13255e3197")
+  )
+  (text "The names refer to the local net on each board. Pin numbers match 1:1."
+    (exclude_from_sim no)
+    (at 91 95.2 0)
+    (effects
+      (font
+        (size 1.21 1.21)
+        (bold yes)
+        (color 40 77 136 1)
+      )
+      (justify left)
+    )
+    (uuid "b7b6c273-2fb6-56be-b574-fb333fd8d817")
+  )
+  (rectangle
+    (start 15 104)
+    (end 173 161)
+    (stroke
+      (width 0.2)
+      (type default)
+      (color 155 173 182 1)
+    )
+    (fill
+      (type none)
+    )
+    (uuid "de5a92fb-417b-56f4-b871-c641a83041a9")
+  )
+  (rectangle
+    (start 16.2 104)
+    (end 173 111.4)
+    (stroke
+      (width 0.2)
+      (type default)
+      (color 155 173 182 1)
+    )
+    (fill
+      (type color)
+      (color 249 236 223 1)
+    )
+    (uuid "a3875676-52c0-561d-b9df-7ab98c558881")
+  )
+  (rectangle
+    (start 15 104)
+    (end 16.2 111.4)
+    (stroke
+      (width 0.15)
+      (type default)
+      (color 159 68 24 1)
+    )
+    (fill
+      (type color)
+      (color 159 68 24 1)
+    )
+    (uuid "b5de02d8-e328-511b-a445-b9619b51136d")
+  )
+  (text "04   /   LAYER STACK AND CONTACT FACES"
+    (exclude_from_sim no)
+    (at 18.4 107.8 0)
+    (effects
+      (font
+        (size 1.65 1.65)
+        (bold yes)
+        (color 159 68 24 1)
+      )
+      (justify left)
+    )
+    (uuid "d86e6834-cc2b-5a32-bdf8-6f230d65bf59")
+  )
+  (text "SCHEMATIC SECTION"
+    (exclude_from_sim no)
+    (at 169.9 107.8 0)
+    (effects
+      (font
+        (size 1.15 1.15)
+        (color 159 68 24 1)
+      )
+      (justify right)
+    )
+    (uuid "435351a7-54a8-56ba-b411-efde90071245")
+  )
+  (rectangle
+    (start 176 104)
+    (end 282 161)
+    (stroke
+      (width 0.2)
+      (type default)
+      (color 155 173 182 1)
+    )
+    (fill
+      (type none)
+    )
+    (uuid "0e692734-0d7e-52ee-9153-351650a08103")
+  )
+  (rectangle
+    (start 177.2 104)
+    (end 282 111.4)
+    (stroke
+      (width 0.2)
+      (type default)
+      (color 155 173 182 1)
+    )
+    (fill
+      (type color)
+      (color 231 238 242 1)
+    )
+    (uuid "bd68de40-5e3f-519a-8b4b-d179b61abe0a")
+  )
+  (rectangle
+    (start 176 104)
+    (end 177.2 111.4)
+    (stroke
+      (width 0.15)
+      (type default)
+      (color 26 56 83 1)
+    )
+    (fill
+      (type color)
+      (color 26 56 83 1)
+    )
+    (uuid "5f0720b5-defd-5b9d-8267-e56413825f6e")
+  )
+  (text "05   /   FLEX AND STIFFENERS"
+    (exclude_from_sim no)
+    (at 179.4 107.8 0)
+    (effects
+      (font
+        (size 1.65 1.65)
+        (bold yes)
+        (color 26 56 83 1)
+      )
+      (justify left)
+    )
+    (uuid "f8332ef3-333a-5a86-b28f-21feb6cb7299")
+  )
+  (text "mm"
+    (exclude_from_sim no)
+    (at 278.9 107.8 0)
+    (effects
+      (font
+        (size 1.15 1.15)
+        (color 26 56 83 1)
+      )
+      (justify right)
+    )
+    (uuid "59ad6262-7341-5edf-a1bb-0c62b041c5c8")
+  )
+  (text "J1   /   BACK"
+    (exclude_from_sim no)
+    (at 21 118 0)
+    (effects
+      (font
+        (size 1.28 1.28)
+        (bold yes)
+        (color 9 103 106 1)
+      )
+      (justify left)
+    )
+    (uuid "e38d2293-049d-5c06-b355-88196223ff17")
+  )
+  (text "J2   /   FRONT"
+    (exclude_from_sim no)
+    (at 167 118 0)
+    (effects
+      (font
+        (size 1.28 1.28)
+        (bold yes)
+        (color 9 103 106 1)
+      )
+      (justify right)
+    )
+    (uuid "08f07098-1261-5c14-aaa8-f6363f124a7a")
+  )
+  (text "CENTER   /   BACK PI"
+    (exclude_from_sim no)
+    (at 93 118 0)
+    (effects
+      (font
+        (size 1.16 1.16)
+        (bold yes)
+        (color 69 90 107 1)
       )
     )
-    (uuid "e9a145fc-c7c0-4b25-b631-c450877beccd")
+    (uuid "40891b49-af6c-579c-817d-c17725214cbd")
+  )
+  (rectangle
+    (start 21 121)
+    (end 50 124.9)
+    (stroke
+      (width 0.13)
+      (type default)
+      (color 82 116 161 1)
+    )
+    (fill
+      (type color)
+      (color 82 116 161 1)
+    )
+    (uuid "77c24576-adfe-5e00-84cd-18e094770f80")
+  )
+  (rectangle
+    (start 138 132.9)
+    (end 167 136.8)
+    (stroke
+      (width 0.13)
+      (type default)
+      (color 82 116 161 1)
+    )
+    (fill
+      (type color)
+      (color 82 116 161 1)
+    )
+    (uuid "d0ca992d-568c-5ef0-aa30-20939b39f342")
+  )
+  (rectangle
+    (start 74 132.9)
+    (end 114 134.7)
+    (stroke
+      (width 0.13)
+      (type default)
+      (color 82 116 161 1)
+    )
+    (fill
+      (type color)
+      (color 82 116 161 1)
+    )
+    (uuid "133d6b5a-62b9-5837-bc2c-95a19859d11b")
+  )
+  (rectangle
+    (start 21 128)
+    (end 167 129.6)
+    (stroke
+      (width 0.13)
+      (type default)
+      (color 191 110 37 1)
+    )
+    (fill
+      (type color)
+      (color 191 110 37 1)
+    )
+    (uuid "d4f5a8b3-d8a7-5ff2-b54a-659d1a029aa6")
+  )
+  (rectangle
+    (start 21 125.1)
+    (end 144 127.8)
+    (stroke
+      (width 0.13)
+      (type default)
+      (color 201 219 219 1)
+    )
+    (fill
+      (type color)
+      (color 201 219 219 1)
+    )
+    (uuid "6c184f74-671d-5fae-9700-776a73fc5da1")
+  )
+  (rectangle
+    (start 44 129.8)
+    (end 167 132.7)
+    (stroke
+      (width 0.13)
+      (type default)
+      (color 201 219 219 1)
+    )
+    (fill
+      (type color)
+      (color 201 219 219 1)
+    )
+    (uuid "cd682fd9-4a23-5d89-9124-6af8611506e0")
+  )
+  (text "One copper foil. The J1 rear window exposes the underside of the same foil."
+    (exclude_from_sim no)
+    (at 21 142.5 0)
+    (effects
+      (font
+        (size 1.22 1.22)
+        (bold yes)
+        (color 159 68 24 1)
+      )
+      (justify left)
+    )
+    (uuid "16e8081a-ca91-551e-bd8d-40738ea0f6c0")
+  )
+  (text "Orange: contact foil     /     Light: PI insulation     /     Blue: laminated PI stiffener"
+    (exclude_from_sim no)
+    (at 21 148.6 0)
+    (effects
+      (font
+        (size 1.16 1.16)
+        (color 69 90 107 1)
+      )
+      (justify left)
+    )
+    (uuid "33217ac0-d679-5a52-b570-19a284939f12")
+  )
+  (text "Not to scale. See the fabrication drawing for openings and layer boundaries."
+    (exclude_from_sim no)
+    (at 21 154.6 0)
+    (effects
+      (font
+        (size 1.16 1.16)
+        (color 69 90 107 1)
+      )
+      (justify left)
+    )
+    (uuid "94e56fb1-cdbd-5b1f-8189-044d269f7c7e")
+  )
+  (text "FEATURE"
+    (exclude_from_sim no)
+    (at 181 118.3 0)
+    (effects
+      (font
+        (size 1.23 1.23)
+        (bold yes)
+        (color 26 56 83 1)
+      )
+      (justify left)
+    )
+    (uuid "7e4ec297-6fd9-5663-9fbc-3e8a4d7f7368")
+  )
+  (text "DIMENSION"
+    (exclude_from_sim no)
+    (at 231 118.3 0)
+    (effects
+      (font
+        (size 1.23 1.23)
+        (bold yes)
+        (color 26 56 83 1)
+      )
+      (justify left)
+    )
+    (uuid "678e1ce5-c01a-5ee6-96b4-3579f72d5457")
+  )
+  (polyline
+    (pts
+      (xy 181 122.148)
+      (xy 277 122.148)
+    )
+    (stroke
+      (width 0.16)
+      (type default)
+      (color 195 208 215 1)
+    )
+    (fill
+      (type none)
+    )
+    (uuid "4fa2068a-570e-5e5f-96a8-332a36cb2ba5")
+  )
+  (text "Center PI (L x W x T)"
+    (exclude_from_sim no)
+    (at 181 125.7 0)
+    (effects
+      (font
+        (size 1.25 1.25)
+        (color 69 90 107 1)
+      )
+      (justify left)
+    )
+    (uuid "6711fd29-8151-5cc7-ac13-4ce6bf5b3288")
+  )
+  (text "12 x 3.50 x 0.10"
+    (exclude_from_sim no)
+    (at 231 125.7 0)
+    (effects
+      (font
+        (size 1.25 1.25)
+        (color 69 90 107 1)
+      )
+      (justify left)
+    )
+    (uuid "593c085b-7772-505e-9dea-2e120cadf17c")
+  )
+  (polyline
+    (pts
+      (xy 181 129.548)
+      (xy 277 129.548)
+    )
+    (stroke
+      (width 0.16)
+      (type default)
+      (color 195 208 215 1)
+    )
+    (fill
+      (type none)
+    )
+    (uuid "4d1db494-a916-504e-9cff-0d8d0fe04944")
+  )
+  (text "Finished contact end"
+    (exclude_from_sim no)
+    (at 181 133.1 0)
+    (effects
+      (font
+        (size 1.25 1.25)
+        (color 69 90 107 1)
+      )
+      (justify left)
+    )
+    (uuid "af0605d3-f285-5526-8393-b1ce7ba2aef8")
+  )
+  (text "0.30 ± 0.03"
+    (exclude_from_sim no)
+    (at 231 133.1 0)
+    (effects
+      (font
+        (size 1.25 1.25)
+        (color 69 90 107 1)
+      )
+      (justify left)
+    )
+    (uuid "c3f418df-8cb3-57c5-aa89-01f346f54df6")
+  )
+  (polyline
+    (pts
+      (xy 181 136.948)
+      (xy 277 136.948)
+    )
+    (stroke
+      (width 0.16)
+      (type default)
+      (color 195 208 215 1)
+    )
+    (fill
+      (type none)
+    )
+    (uuid "d9ed37fc-3f22-5d6c-a03e-9cabaf3498f9")
+  )
+  (text "Contact (W x L)"
+    (exclude_from_sim no)
+    (at 181 140.5 0)
+    (effects
+      (font
+        (size 1.25 1.25)
+        (color 69 90 107 1)
+      )
+      (justify left)
+    )
+    (uuid "3f468d90-eeb3-5a3a-9558-57ac68548edb")
+  )
+  (text "0.30 x 1.80"
+    (exclude_from_sim no)
+    (at 231 140.5 0)
+    (effects
+      (font
+        (size 1.25 1.25)
+        (color 69 90 107 1)
+      )
+      (justify left)
+    )
+    (uuid "5697a12a-658a-5f93-a29c-4e174643d744")
+  )
+  (polyline
+    (pts
+      (xy 181 144.348)
+      (xy 277 144.348)
+    )
+    (stroke
+      (width 0.16)
+      (type default)
+      (color 195 208 215 1)
+    )
+    (fill
+      (type none)
+    )
+    (uuid "e1b350f7-50d0-507f-911f-e84a4a8d9aff")
+  )
+  (text "Registration bores"
+    (exclude_from_sim no)
+    (at 181 147.9 0)
+    (effects
+      (font
+        (size 1.25 1.25)
+        (color 69 90 107 1)
+      )
+      (justify left)
+    )
+    (uuid "a9428c71-b1e5-51a5-b80c-6883765b82e5")
+  )
+  (text "4 x Ø1.20 NPTH"
+    (exclude_from_sim no)
+    (at 231 147.9 0)
+    (effects
+      (font
+        (size 1.25 1.25)
+        (color 69 90 107 1)
+      )
+      (justify left)
+    )
+    (uuid "21ccc59b-1d85-5367-95a2-859db6c6aa1b")
+  )
+  (text "Three solid PI pieces, heat laminated. No backing tape."
+    (exclude_from_sim no)
+    (at 181 155.3 0)
+    (effects
+      (font
+        (size 1.13 1.13)
+        (bold yes)
+        (color 9 103 106 1)
+      )
+      (justify left)
+    )
+    (uuid "c3489870-3d3d-5f9e-b15e-86e5a1b67c71")
+  )
+  (rectangle
+    (start 15 164)
+    (end 173 194)
+    (stroke
+      (width 0.2)
+      (type default)
+      (color 155 173 182 1)
+    )
+    (fill
+      (type none)
+    )
+    (uuid "46d25914-faff-5a48-b35c-59e949ba6f1b")
+  )
+  (rectangle
+    (start 16.2 164)
+    (end 173 171.4)
+    (stroke
+      (width 0.2)
+      (type default)
+      (color 155 173 182 1)
+    )
+    (fill
+      (type color)
+      (color 224 240 238 1)
+    )
+    (uuid "f6624ee6-5e23-5a73-8c8a-d6dd006737f9")
+  )
+  (rectangle
+    (start 15 164)
+    (end 16.2 171.4)
+    (stroke
+      (width 0.15)
+      (type default)
+      (color 9 103 106 1)
+    )
+    (fill
+      (type color)
+      (color 9 103 106 1)
+    )
+    (uuid "a035c9bd-89f1-5fe0-a757-629d9f7a3bea")
+  )
+  (text "06   /   ASSEMBLY AND CONTINUITY"
+    (exclude_from_sim no)
+    (at 18.4 167.8 0)
+    (effects
+      (font
+        (size 1.65 1.65)
+        (bold yes)
+        (color 9 103 106 1)
+      )
+      (justify left)
+    )
+    (uuid "91c173a4-ebb5-5726-867d-64d5d5874746")
+  )
+  (text "6P   /   BOTTOM-CONTACT SOCKETS"
+    (exclude_from_sim no)
+    (at 169.9 167.8 0)
+    (effects
+      (font
+        (size 1.15 1.15)
+        (color 9 103 106 1)
+      )
+      (justify right)
+    )
+    (uuid "72f2806a-f3b4-5db3-8870-1c0e57740df0")
+  )
+  (text "Check the exposed face at each end before closing the latch."
+    (exclude_from_sim no)
+    (at 20 177.7 0)
+    (effects
+      (font
+        (size 1.25 1.25)
+        (bold yes)
+        (color 26 56 83 1)
+      )
+      (justify left)
+    )
+    (uuid "6fc49a73-e351-59b1-a69b-ba8834a09fa6")
+  )
+  (text "J1.4 connects to J2.4. Do not reverse numbering when viewing the back side."
+    (exclude_from_sim no)
+    (at 20 183.3 0)
+    (effects
+      (font
+        (size 1.2 1.2)
+        (color 69 90 107 1)
+      )
+      (justify left)
+    )
+    (uuid "65709a47-1654-57fa-a8e3-1b56aee76fa0")
+  )
+  (text "Check continuity on all six circuits and isolation between adjacent contacts."
+    (exclude_from_sim no)
+    (at 20 189 0)
+    (effects
+      (font
+        (size 1.2 1.2)
+        (color 69 90 107 1)
+      )
+      (justify left)
+    )
+    (uuid "93dac769-0ba8-5eeb-adec-8931b8fdd458")
   )
 )

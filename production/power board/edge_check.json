@@ -1,0 +1,92 @@
+{
+  "slot_width": 14,
+  "depth": 6.25,
+  "corner_radius": 0.8,
+  "plug_width_max": 10.5,
+  "plug_height_max": 5.9,
+  "stop_y": 74.5,
+  "outer_to_edge": 0.5,
+  "plug_below_surface": 0.45,
+  "radial_side_gap": 1.75,
+  "plug_board_clearance": 0.75,
+  "plug_board_clearance_with_reserve": 0.45,
+  "mounting_pad_to_slot_mm": [
+    1.45,
+    1.45
+  ],
+  "J8_mounting_pad_edge": 0.595,
+  "C16_max_to_J9": 1.998006,
+  "usb_shell_centres": [
+    [
+      56.93,
+      6.29
+    ],
+    [
+      65.57,
+      6.29
+    ],
+    [
+      56.93,
+      2.115
+    ],
+    [
+      65.57,
+      2.115
+    ]
+  ],
+  "usb_slot_centre_error": {
+    "1": 0.005,
+    "2": 0.005,
+    "3": 0.007071,
+    "4": 0.007071
+  },
+  "port_intersections_to_substrate_mm3": {
+    "U3": 0.0,
+    "U1": 0.04263451,
+    "J9": 0.0,
+    "J10": 0.0,
+    "J8": 0.0
+  },
+  "XT60_guide_slots": [
+    0.85,
+    1.95
+  ],
+  "XT60_power_hole": 2.95,
+  "XT60_fork_contacts": [
+    [
+      7.95,
+      10.50104,
+      -0.0,
+      8.45,
+      10.65,
+      1.196867
+    ],
+    [
+      7.95,
+      8.65,
+      -0.0,
+      8.45,
+      8.79896,
+      1.196867
+    ],
+    [
+      21.35,
+      8.65,
+      -0.0,
+      21.85,
+      8.79896,
+      1.196867
+    ],
+    [
+      21.35,
+      10.50104,
+      -0.0,
+      21.85,
+      10.65,
+      1.196867
+    ]
+  ],
+  "XT60_manual_fit_required": true,
+  "plug_source": "https://www.china-amass.com/biao/649.html",
+  "plug_drawing": "https://www.china-amass.com/public/upload/20260911/AD7818F4-73EB-47f5-AFE3-C21FFFEAA085.png"
+}

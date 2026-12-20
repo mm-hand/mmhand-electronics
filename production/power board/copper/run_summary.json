@@ -1,0 +1,26 @@
+{
+  "mode": "merged",
+  "board_sha256": "7b16f34e895ad5df35652e8b412a6d91ec83ea00f71b734e0753e566556a723e",
+  "grids_mm": [
+    0.2,
+    0.15,
+    0.12
+  ],
+  "code_sha256": {
+    "dc.py": "ff18478436b68669c4f2c3f803acc2466aa6da66db4718c2b115d2a5393dabd3",
+    "read_board.py": "bb893a403135dcb22f8527ee8f4db7bd1b80c5d5dc05550e3b6de2c3ca60b3ca",
+    "run.py": "1de88853e3435008916e4108851da1e14b559de0ede2a75a0f63960c65c6beba"
+  },
+  "output_hashes": {
+    "report.md": "f866ad04a0461a51cb3695893e0e57f515c2389eecf7ed6fa60224a17e66c539",
+    "dc_0.20mm.json": "d0cca4b8d0a7bc9c03ac2a403fc2b81aa47296b3cf27fe7d9cdf4fcc28f1c9fe",
+    "ports_0.20mm.csv": "822a5878af2ef96add29f84d8387872a9056e1d072d3e86001399875d9fa1eb1",
+    "vias_0.20mm.csv": "eb1e343c73954f7ba992cd81498a8d675f4acb80da10847a0c0e6be3f06a7acb",
+    "dc_0.15mm.json": "20abf812ff4506e9bb4f0e979810319b95705384d8e09b45d23af69eb9a8d7ec",
+    "ports_0.15mm.csv": "c1b1faf7095772daae6504e0bbfe2af5db6782751e7e5d069d52248a9ba0b294",
+    "vias_0.15mm.csv": "bdf9ed01340e340ab983c44e08854060d106aa1d975c51246478fbcf473b2968",
+    "dc_0.12mm.json": "66ddebe0067752f617c78c6fe1b17bcc12fb5197ff57715a14fbc9b5c663b407",
+    "ports_0.12mm.csv": "443bc27caced8f7dc3549dbfad11bddcede9b2e42e388d5febe60ea5aea9d6a3",
+    "vias_0.12mm.csv": "ff3997fc7322a8c8bd26aacee9963190dcd5fb2b7a5253f85e37be8a532d86ed"
+  }
+}

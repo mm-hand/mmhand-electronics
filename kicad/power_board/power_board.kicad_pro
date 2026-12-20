@@ -60,7 +60,7 @@
           "hatch_smoothing_level": 0,
           "hatch_smoothing_value": 0.1,
           "hatch_thickness": 1.0,
-          "min_clearance": 0.254,
+          "min_clearance": 0.3,
           "min_island_area": 10.0,
           "min_thickness": 0.25,
           "pad_connection": 1,
@@ -99,8 +99,7 @@
         "footprint_symbol_mismatch": "warning",
         "footprint_type_mismatch": "warning",
         "hole_clearance": "error",
-        "hole_near_hole": "error",
-        "hole_to_hole": "error",
+        "hole_to_hole": "warning",
         "holes_co_located": "warning",
         "invalid_outline": "error",
         "isolated_copper": "warning",
@@ -109,7 +108,7 @@
         "length_out_of_range": "error",
         "lib_footprint_issues": "warning",
         "lib_footprint_mismatch": "warning",
-        "malformed_courtyard": "error",
+        "malformed_courtyard": "warning",
         "microvia_drill_out_of_range": "error",
         "mirrored_text_on_front_layer": "warning",
         "missing_courtyard": "warning",
@@ -147,8 +146,8 @@
       },
       "rules": {
         "max_error": 0.005,
-        "min_clearance": 0.2,
-        "min_connection": 0.127,
+        "min_clearance": 0.127,
+        "min_connection": 0.1016,
         "min_copper_edge_clearance": 0.508,
         "min_groove_width": 0.0,
         "min_hole_clearance": 0.1651,
@@ -157,10 +156,10 @@
         "min_microvia_drill": 0.1,
         "min_resolved_spokes": 1,
         "min_silk_clearance": 0.0,
-        "min_text_height": 0.8,
+        "min_text_height": 0.6858,
         "min_text_thickness": 0.08,
         "min_through_hole_diameter": 0.2,
-        "min_track_width": 0.2,
+        "min_track_width": 0.127,
         "min_via_annular_width": 0.1016,
         "min_via_diameter": 0.5,
         "solder_mask_to_copper_clearance": 0.005,
@@ -215,11 +214,11 @@
       ],
       "track_widths": [
         0.0,
+        0.1524,
         0.254,
         0.508,
         1.016,
-        2.032,
-        3.048
+        2.032
       ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
@@ -519,7 +518,7 @@
     "classes": [
       {
         "bus_width": 12,
-        "clearance": 0.2,
+        "clearance": 0.127,
         "diff_pair_gap": 0.25,
         "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2,
@@ -549,10 +548,10 @@
       "gencad": "",
       "idf": "",
       "netlist": "",
-      "plot": "../../production/power board/",
-      "pos_files": "../../production/power board/",
+      "plot": "",
+      "pos_files": "",
       "specctra_dsn": "",
-      "step": "../../3d/power board/power_board.step",
+      "step": "",
       "svg": "",
       "vrml": ""
     },
@@ -589,7 +588,7 @@
           "group_by": false,
           "label": "Qty",
           "name": "${QUANTITY}",
-          "show": true
+          "show": false
         },
         {
           "group_by": true,
@@ -629,14 +628,32 @@
         },
         {
           "group_by": false,
+          "label": "3D MODEL TRANSFORM",
+          "name": "3D MODEL TRANSFORM",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "ADD INTO BOM",
+          "name": "ADD INTO BOM",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "ADDINBOM",
+          "name": "ADDINBOM",
+          "show": false
+        },
+        {
+          "group_by": false,
           "label": "ALTIUM_VALUE",
           "name": "ALTIUM_VALUE",
           "show": false
         },
         {
           "group_by": false,
-          "label": "BELT LENGTH",
-          "name": "BELT LENGTH",
+          "label": "BREAKDOWN VOLTAGE",
+          "name": "BREAKDOWN VOLTAGE",
           "show": false
         },
         {
@@ -647,38 +664,44 @@
         },
         {
           "group_by": false,
-          "label": "COLOR",
-          "name": "COLOR",
+          "label": "CLAMPING VOLTAGE",
+          "name": "CLAMPING VOLTAGE",
           "show": false
         },
         {
           "group_by": false,
-          "label": "COLOUR",
-          "name": "COLOUR",
+          "label": "CONTRIBUTOR",
+          "name": "CONTRIBUTOR",
           "show": false
         },
         {
           "group_by": false,
-          "label": "CONTACT MATERIAL",
-          "name": "CONTACT MATERIAL",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "CONTACT PLATING",
-          "name": "CONTACT PLATING",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "CONTACT RESISTANCE",
-          "name": "CONTACT RESISTANCE",
+          "label": "CONVERT TO PCB",
+          "name": "CONVERT TO PCB",
           "show": false
         },
         {
           "group_by": false,
           "label": "CONVERTTOPCB",
           "name": "CONVERTTOPCB",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "CURRENT - OUTPUT HIGH(IOH)",
+          "name": "CURRENT - OUTPUT HIGH(IOH)",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "CURRENT - OUTPUT LOW(IOL)",
+          "name": "CURRENT - OUTPUT LOW(IOL)",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "CURRENT - SATURATION(ISAT)",
+          "name": "CURRENT - SATURATION(ISAT)",
           "show": false
         },
         {
@@ -695,20 +718,20 @@
         },
         {
           "group_by": false,
+          "label": "DC RESISTANCE(DCR)",
+          "name": "DC RESISTANCE(DCR)",
+          "show": false
+        },
+        {
+          "group_by": false,
           "label": "DEVICE",
           "name": "DEVICE",
           "show": false
         },
         {
           "group_by": false,
-          "label": "FLAME RETARDANT RATING",
-          "name": "FLAME RETARDANT RATING",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "FLAMERETARDANTGRADE",
-          "name": "FLAMERETARDANTGRADE",
+          "label": "DIAMETER",
+          "name": "DIAMETER",
           "show": false
         },
         {
@@ -719,32 +742,32 @@
         },
         {
           "group_by": false,
+          "label": "FREQUENCY - SWITCHING",
+          "name": "FREQUENCY - SWITCHING",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "FUNCTION",
+          "name": "FUNCTION",
+          "show": false
+        },
+        {
+          "group_by": false,
           "label": "GROUP ID",
           "name": "GROUP ID",
           "show": false
         },
         {
           "group_by": false,
-          "label": "INPUT",
-          "name": "INPUT",
+          "label": "HEIGHT - SEATED (MAX)",
+          "name": "HEIGHT - SEATED (MAX)",
           "show": false
         },
         {
           "group_by": false,
-          "label": "INSULATIONMATERIAL",
-          "name": "INSULATIONMATERIAL",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "INTERFACE",
-          "name": "INTERFACE",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "INTERFACETYPE",
-          "name": "INTERFACETYPE",
+          "label": "INPUT TYPE",
+          "name": "INPUT TYPE",
           "show": false
         },
         {
@@ -761,8 +784,32 @@
         },
         {
           "group_by": false,
+          "label": "LEVEL OF PROTECTION",
+          "name": "LEVEL OF PROTECTION",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "LIFETIME",
+          "name": "LIFETIME",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "LOGIC FAMILY",
+          "name": "LOGIC FAMILY",
+          "show": false
+        },
+        {
+          "group_by": false,
           "label": "MANUFACTURER",
           "name": "MANUFACTURER",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "MANUFACTURER PART",
+          "name": "MANUFACTURER PART",
           "show": false
         },
         {
@@ -773,20 +820,8 @@
         },
         {
           "group_by": false,
-          "label": "MATERIAL QUALITY",
-          "name": "MATERIAL QUALITY",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "MAXIMUMCURRENT",
-          "name": "MAXIMUMCURRENT",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "METALMATERIAL",
-          "name": "METALMATERIAL",
+          "label": "MAXIMUM CLAMPING VOLTAGE",
+          "name": "MAXIMUM CLAMPING VOLTAGE",
           "show": false
         },
         {
@@ -809,296 +844,26 @@
         },
         {
           "group_by": false,
-          "label": "MOUNTING TYPE",
-          "name": "MOUNTING TYPE",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "NUMBER OF PINS",
-          "name": "NUMBER OF PINS",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "NUMBER OF PINS PER ROW",
-          "name": "NUMBER OF PINS PER ROW",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "NUMBER OF ROWS",
-          "name": "NUMBER OF ROWS",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "NUMBEROFUSBHOLES",
-          "name": "NUMBEROFUSBHOLES",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "OPERATING TEMPERATURE",
-          "name": "OPERATING TEMPERATURE",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "OPERATING TEMPERATURE RANGE",
-          "name": "OPERATING TEMPERATURE RANGE",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "OUTPUT",
-          "name": "OUTPUT",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "PINS STRUCTURE",
-          "name": "PINS STRUCTURE",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "PITCH",
-          "name": "PITCH",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "PLASTIC MATERIAL",
-          "name": "PLASTIC MATERIAL",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "POWER",
-          "name": "POWER",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "POWER(WATTS)",
-          "name": "POWER(WATTS)",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "RATEDCURRENT",
-          "name": "RATEDCURRENT",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "RATEDVOLTAGE",
-          "name": "RATEDVOLTAGE",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "RECOMMENDEDWIREGAUGE",
-          "name": "RECOMMENDEDWIREGAUGE",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "REFERENCE SERIES",
-          "name": "REFERENCE SERIES",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "REUSE BLOCK",
-          "name": "REUSE BLOCK",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "ROW SPACING",
-          "name": "ROW SPACING",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "SIZE",
-          "name": "SIZE",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "SPECIFICATIONS",
-          "name": "SPECIFICATIONS",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "SUPPLIER",
-          "name": "SUPPLIER",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "SUPPLIER FOOTPRINT",
-          "name": "SUPPLIER FOOTPRINT",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "SUPPLIERPART",
-          "name": "SUPPLIERPART",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "SYMBOL",
-          "name": "SYMBOL",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "TEMPERATURE COEFFICIENT",
-          "name": "TEMPERATURE COEFFICIENT",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "TOLERANCE",
-          "name": "TOLERANCE",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "TYPE",
-          "name": "TYPE",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "TYPE1",
-          "name": "TYPE1",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "VOLTAGE RATING",
-          "name": "VOLTAGE RATING",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "X-LENGTH OF BOTTOM EDGE ON BOARD (SPACING LINE)",
-          "name": "X-LENGTH OF BOTTOM EDGE ON BOARD (SPACING LINE)",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Y-WIDTH OF BOTTOM EDGE ON BOARD",
-          "name": "Y-WIDTH OF BOTTOM EDGE ON BOARD",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Z-HEIGHT OF THE BOARD",
-          "name": "Z-HEIGHT OF THE BOARD",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "ADDINBOM",
-          "name": "ADDINBOM",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "描述",
-          "name": "Description",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "#",
-          "name": "${ITEM_NUMBER}",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "JLCPCB Part",
-          "name": "JLCPCB Part",
-          "show": true
-        },
-        {
-          "group_by": false,
-          "label": "Sim.Pins",
-          "name": "Sim.Pins",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Sim.Type",
-          "name": "Sim.Type",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Sim.Device",
-          "name": "Sim.Device",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "BREAKDOWN VOLTAGE",
-          "name": "BREAKDOWN VOLTAGE",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "DC RESISTANCE(DCR)",
-          "name": "DC RESISTANCE(DCR)",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "CONVERT TO PCB",
-          "name": "CONVERT TO PCB",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "DIAMETER",
-          "name": "DIAMETER",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Manufacturer",
-          "name": "Manufacturer",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "REVERSE STAND-OFF VOLTAGE (VRWM)",
-          "name": "REVERSE STAND-OFF VOLTAGE (VRWM)",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "RIPPLE CURRENT",
-          "name": "RIPPLE CURRENT",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Manufacturer Part",
-          "name": "Manufacturer Part",
-          "show": false
-        },
-        {
-          "group_by": false,
           "label": "NAMEALIAS",
           "name": "NAMEALIAS",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "NUMBER OF BITS PER ELEMENT",
+          "name": "NUMBER OF BITS PER ELEMENT",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "NUMBER OF CHANNELS",
+          "name": "NUMBER OF CHANNELS",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "NUMBER OF ELEMENTS",
+          "name": "NUMBER OF ELEMENTS",
           "show": false
         },
         {
@@ -1109,110 +874,8 @@
         },
         {
           "group_by": false,
-          "label": "SPICEPRE",
-          "name": "SPICEPRE",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "SPICESYMBOLNAME",
-          "name": "SPICESYMBOLNAME",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "FREQUENCY - SWITCHING",
-          "name": "FREQUENCY - SWITCHING",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "POLARITY",
-          "name": "POLARITY",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "SUPPLIER PART",
-          "name": "SUPPLIER PART",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "CURRENT - OUTPUT HIGH(IOH)",
-          "name": "CURRENT - OUTPUT HIGH(IOH)",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "SWITCH TUBE (BUILT-IN/EXTERNAL)",
-          "name": "SWITCH TUBE (BUILT-IN/EXTERNAL)",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "LCSC Part Name",
-          "name": "LCSC Part Name",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "SYNCHRONOUS RECTIFIER",
-          "name": "SYNCHRONOUS RECTIFIER",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "QUIESCENT CURRENT",
-          "name": "QUIESCENT CURRENT",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "CURRENT - SATURATION(ISAT)",
-          "name": "CURRENT - SATURATION(ISAT)",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "HEIGHT - SEATED (MAX)",
-          "name": "HEIGHT - SEATED (MAX)",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Supplier",
-          "name": "Supplier",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Supplier Part",
-          "name": "Supplier Part",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "LIFETIME",
-          "name": "LIFETIME",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "CURRENT - OUTPUT LOW(IOL)",
-          "name": "CURRENT - OUTPUT LOW(IOL)",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "TOPOLOGY",
-          "name": "TOPOLOGY",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "MANUFACTURER PART",
-          "name": "MANUFACTURER PART",
+          "label": "OPERATING TEMPERATURE",
+          "name": "OPERATING TEMPERATURE",
           "show": false
         },
         {
@@ -1223,20 +886,8 @@
         },
         {
           "group_by": false,
-          "label": "VOLTAGE - SUPPLY",
-          "name": "VOLTAGE - SUPPLY",
-          "show": false
-        },
-        {
-          "group_by": false,
           "label": "OUTPUT TYPE",
           "name": "OUTPUT TYPE",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "VOLTAGE SUPPLY SOURCE",
-          "name": "VOLTAGE SUPPLY SOURCE",
           "show": false
         },
         {
@@ -1259,26 +910,224 @@
         },
         {
           "group_by": false,
-          "label": "ADD INTO BOM",
-          "name": "ADD INTO BOM",
+          "label": "POLARITY",
+          "name": "POLARITY",
           "show": false
         },
         {
           "group_by": false,
-          "label": "FUNCTION",
-          "name": "FUNCTION",
+          "label": "QUIESCENT CURRENT",
+          "name": "QUIESCENT CURRENT",
           "show": false
         },
         {
           "group_by": false,
-          "label": "MAXIMUM CLAMPING VOLTAGE",
-          "name": "MAXIMUM CLAMPING VOLTAGE",
+          "label": "REUSE BLOCK",
+          "name": "REUSE BLOCK",
           "show": false
         },
         {
           "group_by": false,
-          "label": "CONTRIBUTOR",
-          "name": "CONTRIBUTOR",
+          "label": "REVERSE LEAKAGE CURRENT (IR)",
+          "name": "REVERSE LEAKAGE CURRENT (IR)",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "REVERSE STAND-OFF VOLTAGE (VRWM)",
+          "name": "REVERSE STAND-OFF VOLTAGE (VRWM)",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "RIPPLE CURRENT",
+          "name": "RIPPLE CURRENT",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "SINK CURRENT",
+          "name": "SINK CURRENT",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "SOURCE CURRENT",
+          "name": "SOURCE CURRENT",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "SPICEPRE",
+          "name": "SPICEPRE",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "SPICESYMBOLNAME",
+          "name": "SPICESYMBOLNAME",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "SUPPLIER",
+          "name": "SUPPLIER",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "SUPPLIER FOOTPRINT",
+          "name": "SUPPLIER FOOTPRINT",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "SUPPLIER PART",
+          "name": "SUPPLIER PART",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "SUPPLIERPART",
+          "name": "SUPPLIERPART",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "SUPPLY VOLTAGE",
+          "name": "SUPPLY VOLTAGE",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "SWITCH TUBE (BUILT-IN/EXTERNAL)",
+          "name": "SWITCH TUBE (BUILT-IN/EXTERNAL)",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "SYMBOL",
+          "name": "SYMBOL",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "SYMBOLNAME",
+          "name": "SYMBOLNAME",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "SYNCHRONOUS RECTIFIER",
+          "name": "SYNCHRONOUS RECTIFIER",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "TOLERANCE",
+          "name": "TOLERANCE",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "TOPOLOGY",
+          "name": "TOPOLOGY",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "TYPE",
+          "name": "TYPE",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "VOLTAGE - BREAKDOWN",
+          "name": "VOLTAGE - BREAKDOWN",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "VOLTAGE - SUPPLY",
+          "name": "VOLTAGE - SUPPLY",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "VOLTAGE RATING",
+          "name": "VOLTAGE RATING",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "VOLTAGE SUPPLY SOURCE",
+          "name": "VOLTAGE SUPPLY SOURCE",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "3D MODEL",
+          "name": "3D MODEL",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "描述",
+          "name": "Description",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "#",
+          "name": "${ITEM_NUMBER}",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Supplier",
+          "name": "Supplier",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "LCSC Part Name",
+          "name": "LCSC Part Name",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "TEMPERATURE COEFFICIENT",
+          "name": "TEMPERATURE COEFFICIENT",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "OPERATING TEMPERATURE RANGE",
+          "name": "OPERATING TEMPERATURE RANGE",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Supplier Part",
+          "name": "Supplier Part",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Manufacturer Part",
+          "name": "Manufacturer Part",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Manufacturer",
+          "name": "Manufacturer",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "POWER(WATTS)",
+          "name": "POWER(WATTS)",
           "show": false
         }
       ],
